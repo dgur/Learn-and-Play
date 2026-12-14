@@ -165,11 +165,26 @@ window.showLoginOverlay = function() {
 };
 window.dismissLoginOverlay = function() {
   document.getElementById('loginOverlay').classList.remove('visible');
+  const errEl = document.getElementById('loginOverlayError');
+  if (errEl) { errEl.style.display = 'none'; errEl.textContent = ''; }
 };
 window.doOverlayLogin = async function() {
-  if (window._loginWithGoogle) {
-    const user = await window._loginWithGoogle();
-    if (user) window.dismissLoginOverlay();
+  if (!window._loginWithGoogle) return;
+  const errEl = document.getElementById('loginOverlayError');
+  const btn = document.querySelector('#loginOverlay .google-btn');
+  if (errEl) { errEl.style.display = 'none'; errEl.textContent = ''; }
+  if (btn) btn.textContent = UI.loginConnecting;
+  const user = await window._loginWithGoogle();
+  if (user) {
+    window.dismissLoginOverlay();
+    return;
+  }
+  // If no user and no error, a redirect to Google is in progress (page will navigate away).
+  if (btn) btn.textContent = UI.loginGoogle;
+  const detail = window._getLastLoginError ? window._getLastLoginError() : null;
+  if (detail && errEl) {
+    errEl.textContent = UI.loginFailed;
+    errEl.style.display = '';
   }
 };
 
@@ -941,10 +956,12 @@ renderStageGrid();
 (async function initFirebase() {
   try {
     const fb = await import('/lang-shared/firebase-config.js');
-    const { userReadyPromise, loginWithGoogle, isLoggedIn, loadCloudProgress, saveCloudProgress, loadPremiumStatus, trackEvent } = fb;
+    const { userReadyPromise, loginWithGoogle, getLastLoginError, isLoggedIn, logoutGoogle, loadCloudProgress, saveCloudProgress, loadPremiumStatus, trackEvent } = fb;
     window._trackEvent = trackEvent;
     window._isLoggedIn = isLoggedIn;
     window._loginWithGoogle = loginWithGoogle;
+    window._getLastLoginError = getLastLoginError;
+    window._logoutGoogle = logoutGoogle;
 
     async function syncProgress() {
       const cloudData = await loadCloudProgress(LANG.firebaseGameId);

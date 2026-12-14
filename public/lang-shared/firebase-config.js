@@ -1,5 +1,5 @@
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js';
-import { getAuth, signInAnonymously, signInWithPopup, GoogleAuthProvider, onAuthStateChanged, linkWithPopup }
+import { getAuth, signInAnonymously, signInWithPopup, signInWithRedirect, GoogleAuthProvider, onAuthStateChanged, getRedirectResult, signOut }
   from 'https://www.gstatic.com/firebasejs/11.4.0/firebase-auth.js';
 import { getFirestore, doc, getDoc, setDoc }
   from 'https://www.gstatic.com/firebasejs/11.4.0/firebase-firestore.js';
@@ -29,44 +29,129 @@ const googleProvider = new GoogleAuthProvider();
 
 let currentUser = null;
 let onUserReady = null;
+let userReadySettled = false;
 
 const userReadyPromise = new Promise(resolve => { onUserReady = resolve; });
 
-onAuthStateChanged(auth, async (user) => {
-  if (user) {
-    currentUser = user;
+function settleUserReady(user) {
+  currentUser = user;
+  if (!userReadySettled) {
+    userReadySettled = true;
     onUserReady(user);
-  } else {
-    try {
-      await signInAnonymously(auth);
-    } catch (e) {
-      console.error('Anonymous auth failed:', e);
-      onUserReady(null);
-    }
   }
-});
+}
 
-async function loginWithGoogle() {
+let lastLoginError = null;
+
+function shortLoginError(e) {
+  if (!e) return 'Login failed. Try again.';
+  if (e.code === 'auth/network-request-failed') return 'Network error. Check your connection.';
+  if (e.code === 'auth/internal-error') return 'Login failed. Try again.';
+  return e.message || e.code || 'Login failed. Try again.';
+}
+
+const POPUP_FALLBACK_CODES = new Set([
+  'auth/popup-blocked',
+  'auth/operation-not-supported-in-this-environment',
+  'auth/web-storage-unsupported',
+  'auth/internal-error'
+]);
+const POPUP_CANCEL_CODES = new Set([
+  'auth/popup-closed-by-user',
+  'auth/cancelled-popup-request'
+]);
+const POPUP_TIMEOUT_MS = 20000;
+
+function withTimeout(promise, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => {
+      const err = new Error('Login timed out');
+      err.code = 'auth/timeout';
+      reject(err);
+    }, ms);
+    promise.then(
+      (v) => { clearTimeout(timer); resolve(v); },
+      (e) => { clearTimeout(timer); reject(e); }
+    );
+  });
+}
+
+// Process redirect result BEFORE registering onAuthStateChanged, so that
+// anonymous sign-in does not race with a returning Google redirect session.
+async function initAuth() {
   try {
-    if (currentUser && currentUser.isAnonymous) {
-      const result = await linkWithPopup(currentUser, googleProvider);
-      return result.user;
-    } else {
-      const result = await signInWithPopup(auth, googleProvider);
-      return result.user;
+    const result = await getRedirectResult(auth);
+    if (result && result.user) {
+      settleUserReady(result.user);
     }
   } catch (e) {
-    if (e.code === 'auth/credential-already-in-use' || e.code === 'auth/email-already-in-use') {
-      const result = await signInWithPopup(auth, googleProvider);
-      return result.user;
+    console.warn('Redirect result error:', e.code || e);
+    if (e.code && e.code !== 'auth/no-auth-event') {
+      lastLoginError = shortLoginError(e);
+    }
+  }
+
+  onAuthStateChanged(auth, async (user) => {
+    if (user) {
+      settleUserReady(user);
+    } else {
+      currentUser = null;
+      try {
+        await signInAnonymously(auth);
+      } catch (e) {
+        console.error('Anonymous auth failed:', e);
+        settleUserReady(null);
+      }
+    }
+  });
+}
+
+initAuth();
+
+// Always use signInWithPopup (not linkWithPopup) so a real Google user is
+// created in Firebase. Falls back to signInWithRedirect when popup is
+// blocked or times out.
+async function loginWithGoogle() {
+  lastLoginError = null;
+  try {
+    const result = await withTimeout(signInWithPopup(auth, googleProvider), POPUP_TIMEOUT_MS);
+    settleUserReady(result.user);
+    return result.user;
+  } catch (e) {
+    if (POPUP_CANCEL_CODES.has(e.code)) {
+      return null;
+    }
+    if (POPUP_FALLBACK_CODES.has(e.code) || e.code === 'auth/timeout') {
+      try {
+        await signInWithRedirect(auth, googleProvider);
+        return null;
+      } catch (e2) {
+        console.error('Google login redirect fallback failed:', e2);
+        lastLoginError = shortLoginError(e2);
+        return null;
+      }
     }
     console.error('Google login failed:', e);
+    lastLoginError = shortLoginError(e);
     return null;
   }
 }
 
+function getLastLoginError() {
+  return lastLoginError;
+}
+
 function isLoggedIn() {
   return currentUser && !currentUser.isAnonymous;
+}
+
+async function logoutGoogle() {
+  try {
+    await signOut(auth);
+    currentUser = null;
+  } catch (e) {
+    console.error('Logout failed:', e);
+  }
 }
 
 async function loadCloudProgress(gameId) {
@@ -108,7 +193,7 @@ async function loadPremiumStatus() {
 
 export {
   auth, db, currentUser, userReadyPromise,
-  loginWithGoogle, isLoggedIn,
+  loginWithGoogle, getLastLoginError, isLoggedIn, logoutGoogle,
   loadCloudProgress, saveCloudProgress, loadPremiumStatus,
   trackEvent
 };

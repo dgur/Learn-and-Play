@@ -75,6 +75,8 @@ export const LANG = {
     "loginBody": "Sign in with Google to save your scores and continue on any device",
     "loginGoogle": "Sign in with Google",
     "loginLater": "Maybe later",
+    "loginFailed": "Login failed. Try again.",
+    "loginConnecting": "Signing in...",
     "share": "🔗 Share",
     "promo10": "The first 10 stages are unlocked!",
     "promo20": "The first 20 stages are unlocked!",

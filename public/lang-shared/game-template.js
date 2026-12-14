@@ -42,10 +42,12 @@ export const DEFAULT_UI = {
   promoPlaceholder: 'הזן קוד קופון',
   stageLocked: 'השלב נעול',
   gotIt: 'הבנתי!',
-  loginTitle: 'שמור את ההתקדמות שלך!',
-  loginBody: 'התחבר עם Google כדי לשמור את הציונים שלך ולהמשיך מכל מכשיר',
-  loginGoogle: 'התחבר עם Google',
-  loginLater: 'אולי מאוחר יותר',
+  loginTitle: 'שמור את ההתקדמות שלך! · Save your progress!',
+  loginBody: 'התחבר עם Google כדי לשמור את הציונים שלך ולהמשיך מכל מכשיר · Sign in with Google to save your scores',
+  loginGoogle: 'התחבר עם Google (Sign in)',
+  loginLater: 'אולי מאוחר יותר · Maybe later',
+  loginFailed: 'ההתחברות נכשלה · Login failed. Try again.',
+  loginConnecting: '...מתחבר · Signing in...',
   share: '🔗 שתף',
   promo10: '10 שלבים ראשונים נפתחו בהצלחה!',
   promo20: '20 שלבים ראשונים נפתחו בהצלחה!',
@@ -63,7 +65,7 @@ export const DEFAULT_UI = {
   resultGreat: '!עבודה מצוינת',
   resultOk: 'לא רע, נסה שוב!',
   resultRetry: 'בוא ננסה ללמוד שוב',
-  paymentLoginConfirm: 'כדי לבצע רכישה, יש להתחבר תחילה עם Google.\n\nלהתחבר עכשיו?',
+  paymentLoginConfirm: 'כדי לבצע רכישה, יש להתחבר תחילה עם Google.\nTo make a purchase, please sign in with Google first.\n\nלהתחבר עכשיו? · Sign in now?',
   paymentComingSoon: 'שירות התשלום יהיה זמין בקרוב!\nPayment service coming soon.\n\nנעדכן כשהשירות יהיה מוכן.',
 };
 
@@ -313,6 +315,7 @@ export function buildGameHTML(lang) {
     <h3>${ui.loginTitle}</h3>
     <p>${ui.loginBody}</p>
     <button class="google-btn" onclick="doOverlayLogin()">${ui.loginGoogle}</button>
+    <p id="loginOverlayError" style="display:none;color:var(--danger);font-size:.85rem;margin:10px 0 0"></p>
     <button class="dismiss-link" onclick="dismissLoginOverlay()">${ui.loginLater}</button>
   </div>
 </div>

@@ -49,6 +49,7 @@ body{
 }
 .login-btn:active{transform:scale(.95);opacity:.8}
 .login-btn.logged-in{border-color:var(--success);background:#d1fae5}
+.login-btn .logout-label{font-size:.7em;opacity:.6;margin-inline-start:2px}
 .user-avatar{width:24px;height:24px;border-radius:50%}
 
 .logo{text-align:center;margin:10px 0 4px}
@@ -138,7 +139,7 @@ body{
   <div class="header">
     <div></div>
     <button class="login-btn" id="loginBtn" onclick="handleLogin()">
-      <span id="loginText">התחבר עם Google</span>
+      <span id="loginText">התחבר עם Google <span class="logout-label">(Log in)</span></span>
     </button>
   </div>
 
@@ -229,7 +230,7 @@ body{
 </div>
 
 <script type="module">
-import { userReadyPromise, loginWithGoogle, isLoggedIn } from '/lang-shared/firebase-config.js';
+import { userReadyPromise, loginWithGoogle, getLastLoginError, isLoggedIn, logoutGoogle } from '/lang-shared/firebase-config.js';
 
 window.handleLogin = async function() {
   const btn = document.getElementById('loginBtn');
@@ -238,9 +239,26 @@ window.handleLogin = async function() {
   const user = await loginWithGoogle();
   if (user) {
     updateLoginUI(user);
-  } else {
-    btn.querySelector('#loginText').textContent = 'התחבר עם Google';
+    return;
   }
+  // If no user and no error, a redirect to Google is in progress (page will navigate away).
+  const err = getLastLoginError();
+  if (err) {
+    const t = btn.querySelector('#loginText');
+    if (t) t.textContent = 'ההתחברות נכשלה';
+    setTimeout(() => {
+      if (t && t.textContent === 'ההתחברות נכשלה') t.innerHTML = 'התחבר עם Google <span class="logout-label">(Log in)</span>';
+    }, 2500);
+  }
+};
+
+window.handleLogout = async function() {
+  if (!confirm('Log out?\nהתנתק?')) return;
+  await logoutGoogle();
+  const btn = document.getElementById('loginBtn');
+  btn.classList.remove('logged-in');
+  btn.innerHTML = '<span id="loginText">התחבר עם Google <span class="logout-label">(Log in)</span></span>';
+  btn.onclick = handleLogin;
 };
 
 function updateLoginUI(user) {
@@ -250,8 +268,9 @@ function updateLoginUI(user) {
     const photo = user.photoURL;
     btn.classList.add('logged-in');
     btn.innerHTML = (photo ? `<img class="user-avatar" src="${photo}" alt="">` : '') +
-      `<span id="loginText">${name.split(' ')[0]}</span>`;
-    btn.onclick = null;
+      `<span id="loginText">${name.split(' ')[0]}</span>` +
+      `<span class="logout-label">(Log out)</span>`;
+    btn.onclick = handleLogout;
   }
 }
 
