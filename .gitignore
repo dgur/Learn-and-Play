@@ -1,0 +1,20 @@
+# Firebase CLI cache & runtime files
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Node dependencies (if used)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Local environment / IDE
+.env
+.env.local
+.vscode/
+.idea/
