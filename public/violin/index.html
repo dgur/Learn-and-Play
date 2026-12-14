@@ -1513,8 +1513,28 @@ function noteToFreq(note, octave) {
 }
 
 let audioCtx;
-function playViolinTone(freq, dur) {
+function getAudioCtx() {
   if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  if (audioCtx.state === 'suspended') audioCtx.resume();
+  return audioCtx;
+}
+function unlockAudio() {
+  const c = getAudioCtx();
+  if (c && c.state === 'running') {
+    window.removeEventListener('pointerdown', unlockAudio);
+    window.removeEventListener('keydown', unlockAudio);
+  }
+}
+window.addEventListener('pointerdown', unlockAudio, { passive: true });
+window.addEventListener('keydown', unlockAudio, { passive: true });
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && audioCtx && audioCtx.state === 'suspended') {
+    audioCtx.resume();
+  }
+});
+
+function playViolinTone(freq, dur) {
+  audioCtx = getAudioCtx();
   const t = audioCtx.currentTime;
   const duration = Math.max(dur, 2.0);
   const master = audioCtx.createGain();
