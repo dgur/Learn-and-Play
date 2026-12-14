@@ -1486,6 +1486,7 @@ function endGame() {
   stats.correct += gameState.correct;
   if (gameState.bestStreak > stats.bestStreak) stats.bestStreak = gameState.bestStreak;
   localStorage.setItem('violinNotesStats', JSON.stringify(stats));
+  if (window._saveViolinToCloud) window._saveViolinToCloud(stats);
 
   const pct = gameState.correct / gameState.totalRounds;
   let emoji = '😊', label = 'לא רע!';
@@ -2064,6 +2065,39 @@ function handleGameBack() {
 }
 
 updateStats();
+
+// --- Cloud Sync ---
+(async function initFirebase() {
+  try {
+    const fb = await import('/lang-shared/firebase-config.js');
+    const { userReadyPromise, loadCloudProgress, saveCloudProgress } = fb;
+
+    window._saveViolinToCloud = async function(data) {
+      await saveCloudProgress('violin', { stats: data, updatedAt: new Date().toISOString() });
+    };
+
+    const user = await userReadyPromise;
+    if (user) {
+      const cloudData = await loadCloudProgress('violin');
+      let changed = false;
+      if (cloudData && cloudData.stats) {
+        const c = cloudData.stats;
+        if ((c.played || 0) > stats.played) { stats.played = c.played; changed = true; }
+        if ((c.correct || 0) > stats.correct) { stats.correct = c.correct; changed = true; }
+        if ((c.bestStreak || 0) > stats.bestStreak) { stats.bestStreak = c.bestStreak; changed = true; }
+      }
+      if (changed) {
+        localStorage.setItem('violinNotesStats', JSON.stringify(stats));
+        updateStats();
+      }
+      if (stats.played > 0 || changed) {
+        await saveCloudProgress('violin', { stats, updatedAt: new Date().toISOString() });
+      }
+    }
+  } catch (e) {
+    console.warn('Firebase violin sync failed, running offline:', e);
+  }
+})();
 </script>
 </body>
 </html>

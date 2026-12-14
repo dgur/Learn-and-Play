@@ -738,6 +738,7 @@ function saveScore(stageIdx, score) {
   if (score > prev) {
     scores[stageIdx] = score;
     localStorage.setItem('math_scores', JSON.stringify(scores));
+    if (window._saveMathToCloud) window._saveMathToCloud(scores);
   }
 }
 
@@ -931,6 +932,7 @@ function retryStage() {
 function resetProgress() {
   if (confirm('למחוק את כל ההתקדמות?')) {
     localStorage.removeItem('math_scores');
+    if (window._saveMathToCloud) window._saveMathToCloud({});
     goHome();
   }
 }
@@ -1048,6 +1050,45 @@ function fireConfetti() {
 
 // --- Init ---
 goHome();
+
+// --- Cloud Sync ---
+(async function initFirebase() {
+  try {
+    const fb = await import('/lang-shared/firebase-config.js');
+    const { userReadyPromise, loadCloudProgress, saveCloudProgress } = fb;
+
+    window._saveMathToCloud = async function(data) {
+      await saveCloudProgress('math', { scores: data, updatedAt: new Date().toISOString() });
+    };
+
+    const user = await userReadyPromise;
+    if (user) {
+      const cloudData = await loadCloudProgress('math');
+      const local = loadScores();
+      let merged = { ...local };
+      let changed = false;
+
+      if (cloudData && cloudData.scores) {
+        for (const [k, v] of Object.entries(cloudData.scores)) {
+          const val = parseInt(v) || 0;
+          if (!merged[k] || val > merged[k]) {
+            merged[k] = val;
+            changed = true;
+          }
+        }
+      }
+      if (changed) {
+        localStorage.setItem('math_scores', JSON.stringify(merged));
+        renderHome();
+      }
+      if (Object.keys(local).length > 0 || changed) {
+        await saveCloudProgress('math', { scores: merged, updatedAt: new Date().toISOString() });
+      }
+    }
+  } catch (e) {
+    console.warn('Firebase math sync failed, running offline:', e);
+  }
+})();
 </script>
 </body>
 </html>
