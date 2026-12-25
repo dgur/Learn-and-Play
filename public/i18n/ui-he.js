@@ -104,6 +104,7 @@ export const UI_HE = {
   "shareTextPattern": "משחק מעולה ללימוד {lang} לילדים! נסו בחינם:",
   "iWantToLearn": "אני רוצה ללמוד:",
   "cardDescPattern": "1000 מילים ב{lang} עם תרגום ומבחנים",
+  "tryAgain": "🔄 נסה שוב",
   "cheers": [
     "!נָכוֹן",
     "!יָפֶה",
