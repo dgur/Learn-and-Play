@@ -97,6 +97,12 @@ export const UI_HE = {
   "cardViolinDesc": "לימוד מיקום אצבעות, תווים ושירים",
   "cardMath": "למד חשבון",
   "cardMathDesc": "תרגול חיבור, חיסור, כפל וסדר פעולות",
+  "learnVerb": "למד",
+  "funSuffix": "בכיף",
+  "alphabetTitle": "🔤 לִמּוּד אוֹתִיּוֹת",
+  "quizWord": "מבחן",
+  "shareTextPattern": "משחק מעולה ללימוד {lang} לילדים! נסו בחינם:",
+  "iWantToLearn": "אני רוצה ללמוד:",
   "cheers": [
     "!נָכוֹן",
     "!יָפֶה",

@@ -892,9 +892,13 @@ function showSentenceQuestion() {
       .map((x) => ({ text: x.foreign, em: '' }));
     options = [{ text: s.foreign, em: '' }, ...distractors].sort(() => Math.random() - .5);
   } else {
-    const correct = { text: s.native, em: s.em };
-    options = [correct, ...s.wrong.map((w) => ({ text: w.native, em: w.em }))]
-      .sort(() => Math.random() - .5);
+    // Distractors are other sentences from the same page.
+    const distractors = SENTENCES[sentencePage]
+      .filter((x) => x.native !== s.native)
+      .sort(() => Math.random() - .5)
+      .slice(0, 3)
+      .map((x) => ({ text: x.native, em: x.em }));
+    options = [{ text: s.native, em: s.em }, ...distractors].sort(() => Math.random() - .5);
   }
   const optionsDir = sentenceReverse ? foreignDir : nativeDir;
   const container = document.getElementById('sentenceOptions');

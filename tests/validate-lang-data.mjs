@@ -8,6 +8,12 @@ import { getGameUI, buildGameHTML } from '../public/lang-shared/game-template.js
 import { UI_HE } from '../public/i18n/ui-he.js';
 import { UI_EN } from '../public/i18n/ui-en.js';
 import { getUI, languagePickerHTML, UI_LANGUAGES } from '../public/i18n/i18n.js';
+import { CONCEPTS } from '../public/data/concepts.js';
+import { CATEGORIES } from '../public/data/categories.js';
+import { SENTENCES } from '../public/data/sentences.js';
+import { ALPHABETS } from '../public/data/alphabets.js';
+import { LANGUAGES } from '../public/data/languages.js';
+import { buildLang } from '../public/data/build-lang.js';
 
 const STAGE_SIZE = 10;
 const STAGES_PER_PAGE = 10;
@@ -80,6 +86,54 @@ check(buildGameHTML(english, 'en').includes(UI_EN.reverseSentenceBtn),
   'English UI inside the English game');
 check(buildGameHTML(english, 'he').includes('lang-picker'),
   'language picker is rendered in the game');
+
+// --- Generic concept dictionary ---
+const codes = LANGUAGES.map((l) => l.code);
+check(CONCEPTS.length === 1020, `expected 1020 concepts, got ${CONCEPTS.length}`);
+check(new Set(CONCEPTS.map((c) => c.id)).size === CONCEPTS.length, 'concept ids are unique');
+for (const c of CONCEPTS) {
+  for (const code of codes) check(!!c.t[code], `concept ${c.id} missing ${code}`);
+  check(!!c.em, `concept ${c.id} missing emoji`);
+}
+check(CATEGORIES.length === 102, `expected 102 categories, got ${CATEGORIES.length}`);
+for (const [i, c] of CATEGORIES.entries()) {
+  for (const code of codes) check(!!c.t[code], `category ${i + 1} missing ${code}`);
+}
+for (const s of SENTENCES) {
+  for (const code of codes) check(!!s.t[code], `sentence page ${s.page} missing ${code}`);
+}
+for (const code of codes) {
+  check((ALPHABETS[code] || []).length >= 22, `alphabet for ${code} exists`);
+  for (const a of ALPHABETS[code] || []) {
+    for (const c of codes) {
+      check(!!a.name[c], `letter ${a.upper} (${code}) missing name in ${c}`);
+      check(!!a.example[c], `letter ${a.upper} (${code}) missing example in ${c}`);
+    }
+  }
+}
+// Equivalence with the old per-pair files for the three legacy pairs.
+for (const [from, to, old] of [['he', 'en', english], ['en', 'he', hebrew], ['he', 'ru', russian]]) {
+  const built = buildLang(from, to);
+  check(built.words.length === old.words.length, `${from}->${to} word count`);
+  check(built.words.every((w, i) => w.foreign === old.words[i].foreign && w.native === old.words[i].native),
+    `${from}->${to} words identical to old pair file`);
+  check(JSON.stringify(built.categories) === JSON.stringify(old.categories),
+    `${from}->${to} categories identical to old pair file`);
+  for (const page of Object.keys(old.sentences)) {
+    check(built.sentences[page].every((s, i) =>
+      s.foreign === old.sentences[page][i].foreign && s.native === old.sentences[page][i].native),
+      `${from}->${to} sentences page ${page} identical`);
+  }
+  check(built.storagePrefix === old.storagePrefix, `${from}->${to} keeps progress prefix`);
+}
+// New pairs that never had a data file work from the same dictionary.
+for (const [from, to] of [['en', 'ru'], ['ru', 'en'], ['ru', 'he']]) {
+  const built = buildLang(from, to);
+  check(built && built.words.length === 1020 && built.words.every((w) => w.foreign && w.native),
+    `new pair ${from}->${to} builds 1020 words`);
+  check(Object.keys(built.sentences).length === 5, `new pair ${from}->${to} has sentence pages`);
+  check(built.alphabet.length >= 22, `new pair ${from}->${to} has an alphabet`);
+}
 
 if (failures) {
   console.error(`\n${failures} check(s) failed`);

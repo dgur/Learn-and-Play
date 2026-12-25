@@ -98,6 +98,12 @@ export const UI_EN = {
   "cardViolinDesc": "Learn finger positions, notes and songs",
   "cardMath": "Learn math",
   "cardMathDesc": "Practice addition, subtraction, multiplication and order of operations",
+  "learnVerb": "Learn",
+  "funSuffix": "the fun way",
+  "alphabetTitle": "🔤 Learn the alphabet",
+  "quizWord": "Quiz",
+  "shareTextPattern": "A great game for kids to learn {lang}! Try it free:",
+  "iWantToLearn": "I want to learn:",
   "cheers": [
     "Correct!",
     "Nice!",
