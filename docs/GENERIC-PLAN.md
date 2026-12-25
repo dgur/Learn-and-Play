@@ -16,6 +16,14 @@ follows; then they pick the language they want to learn.
 
 ## Phases
 
+Status 2026-12-25: all phases implemented on stacked branches
+(`feature/sentence-quizzes-stages-21-50` → `feature/generic-i18n` →
+`feature/generic-concepts` → `feature/generic-routing` →
+`feature/generic-french` → `feature/generic-math` →
+`feature/generic-music` → `feature/generic-cleanup`), awaiting Daniel's
+local review. Nothing pushed or deployed. Promo codes are still in client
+code; moving them server-side belongs to the later payments phase.
+
 0. **Sentence quizzes branch** (`feature/sentence-quizzes-stages-21-50`):
    sentence + reverse sentence quizzes for stages 1–50. Awaiting review.
 1. **Multilingual UI infrastructure** (`feature/generic-i18n`, stacked on

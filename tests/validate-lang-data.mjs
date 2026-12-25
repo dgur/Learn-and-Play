@@ -1,9 +1,6 @@
 // Validates the language data files: word/category counts and the
 // sentence-quiz structure the game engine expects.
 // Run: node tests/validate-lang-data.mjs
-import { LANG as english } from '../public/lang-data/english.js';
-import { LANG as hebrew } from '../public/lang-data/hebrew.js';
-import { LANG as russian } from '../public/lang-data/russian.js';
 import { getGameUI, buildGameHTML } from '../public/lang-shared/game-template.js';
 import { UI_HE } from '../public/i18n/ui-he.js';
 import { UI_EN } from '../public/i18n/ui-en.js';
@@ -28,7 +25,12 @@ function check(cond, msg) {
   }
 }
 
-for (const [name, lang] of Object.entries({ english, hebrew, russian })) {
+const legacyPairs = {
+  'he->en': buildLang('he', 'en'),
+  'en->he': buildLang('en', 'he'),
+  'he->ru': buildLang('he', 'ru'),
+};
+for (const [name, lang] of Object.entries(legacyPairs)) {
   const ui = getGameUI(lang);
   for (const key of ['sentenceQuizStages', 'reverseSentenceQuizStages', 'reverseSentenceQuizTitle']) {
     check(!!ui[key], `${name}: missing UI string ${key}`);
@@ -51,13 +53,9 @@ for (const [name, lang] of Object.entries({ english, hebrew, russian })) {
       check(s.foreign && s.native && s.em, `${name} page ${page}: sentence missing fields`);
       check(!seen.has(s.foreign), `${name} page ${page}: duplicate sentence "${s.foreign}"`);
       seen.add(s.foreign);
-      check(Array.isArray(s.wrong) && s.wrong.length === 3,
-        `${name} page ${page}: "${s.foreign}" must have exactly 3 wrong options`);
-      const options = new Set([s.native, ...(s.wrong || []).map((w) => w.native)]);
-      check(options.size === 4,
-        `${name} page ${page}: "${s.foreign}" options must all be different`);
-      (s.wrong || []).forEach((w) =>
-        check(w.native && w.em, `${name} page ${page}: wrong option missing fields`));
+      const distractors = new Set(list.filter((x) => x.native !== s.native).map((x) => x.native));
+      check(distractors.size >= 3,
+        `${name} page ${page}: "${s.foreign}" needs 3 same-page distractors`);
     }
   }
   const totalPages = Math.ceil(stages / STAGES_PER_PAGE);
@@ -85,11 +83,11 @@ for (const l of UI_LANGUAGES) {
 }
 // The interface follows the chosen UI language, not the pair being learned:
 // Hebrew interface inside the Hebrew game, English inside the English game.
-check(buildGameHTML(hebrew, 'he').includes(UI_HE.reverseSentenceBtn),
+check(buildGameHTML(buildLang('en', 'he'), 'he').includes(UI_HE.reverseSentenceBtn),
   'Hebrew UI inside the Hebrew game');
-check(buildGameHTML(english, 'en').includes(UI_EN.reverseSentenceBtn),
+check(buildGameHTML(buildLang('he', 'en'), 'en').includes(UI_EN.reverseSentenceBtn),
   'English UI inside the English game');
-check(buildGameHTML(english, 'he').includes('lang-picker'),
+check(buildGameHTML(buildLang('he', 'en'), 'he').includes('lang-picker'),
   'language picker is rendered in the game');
 
 // --- Generic concept dictionary ---
@@ -116,21 +114,20 @@ for (const code of codes) {
     }
   }
 }
-// Equivalence with the old per-pair files for the three legacy pairs.
-for (const [from, to, old] of [['he', 'en', english], ['en', 'he', hebrew], ['he', 'ru', russian]]) {
+// Legacy pairs keep their storage prefix and cloud game id, so progress
+// saved before the generic model is preserved.
+for (const [from, to, prefix, gameId] of [
+  ['he', 'en', 'eng', 'english'],
+  ['en', 'he', 'heb', 'hebrew'],
+  ['he', 'ru', 'rus', 'russian'],
+]) {
   const built = buildLang(from, to);
-  check(built.words.length === old.words.length, `${from}->${to} word count`);
-  check(built.words.every((w, i) => w.foreign === old.words[i].foreign && w.native === old.words[i].native),
-    `${from}->${to} words identical to old pair file`);
-  check(JSON.stringify(built.categories) === JSON.stringify(old.categories),
-    `${from}->${to} categories identical to old pair file`);
-  for (const page of Object.keys(old.sentences)) {
-    check(built.sentences[page].every((s, i) =>
-      s.foreign === old.sentences[page][i].foreign && s.native === old.sentences[page][i].native),
-      `${from}->${to} sentences page ${page} identical`);
-  }
-  check(built.storagePrefix === old.storagePrefix, `${from}->${to} keeps progress prefix`);
+  check(built.storagePrefix === prefix, `${from}->${to} keeps progress prefix ${prefix}`);
+  check(built.firebaseGameId === gameId, `${from}->${to} keeps cloud game id ${gameId}`);
 }
+check(CONCEPTS[0].t.en === 'mother' && CONCEPTS[0].t.fr === 'la mère',
+  'first concept spot check');
+check(SENTENCES.length === 75, `expected 75 sentences, got ${SENTENCES.length}`);
 // New pairs that never had a data file work from the same dictionary.
 for (const [from, to] of [['en', 'ru'], ['ru', 'en'], ['ru', 'he'], ['he', 'fr'], ['en', 'fr'], ['fr', 'en'], ['fr', 'he'], ['ru', 'fr'], ['fr', 'ru']]) {
   const built = buildLang(from, to);
