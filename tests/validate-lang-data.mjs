@@ -7,6 +7,7 @@ import { LANG as russian } from '../public/lang-data/russian.js';
 import { getGameUI, buildGameHTML } from '../public/lang-shared/game-template.js';
 import { UI_HE } from '../public/i18n/ui-he.js';
 import { UI_EN } from '../public/i18n/ui-en.js';
+import { UI_FR } from '../public/i18n/ui-fr.js';
 import { getUI, languagePickerHTML, UI_LANGUAGES } from '../public/i18n/i18n.js';
 import { CONCEPTS } from '../public/data/concepts.js';
 import { CATEGORIES } from '../public/data/categories.js';
@@ -73,7 +74,10 @@ check(JSON.stringify(heKeys) === JSON.stringify(enKeys),
   `en-only ${enKeys.filter((k) => !heKeys.includes(k))}`);
 check(getUI('he').sentenceBtn.includes('מִבְחָן'), 'Hebrew UI strings load');
 check(getUI('en').sentenceBtn.includes('Sentence'), 'English UI strings load');
-check(getUI('fr').sentenceBtn === UI_EN.sentenceBtn,
+check(getUI('fr').sentenceBtn === UI_FR.sentenceBtn, 'French UI strings load');
+check(JSON.stringify(Object.keys(UI_FR).sort()) === JSON.stringify(enKeys),
+  'French UI keys match English');
+check(getUI('de').sentenceBtn === UI_EN.sentenceBtn,
   'unknown UI language falls back to English');
 for (const l of UI_LANGUAGES) {
   check(languagePickerHTML(l.code).includes(l.flag), `picker shows ${l.code} flag`);
@@ -127,7 +131,7 @@ for (const [from, to, old] of [['he', 'en', english], ['en', 'he', hebrew], ['he
   check(built.storagePrefix === old.storagePrefix, `${from}->${to} keeps progress prefix`);
 }
 // New pairs that never had a data file work from the same dictionary.
-for (const [from, to] of [['en', 'ru'], ['ru', 'en'], ['ru', 'he']]) {
+for (const [from, to] of [['en', 'ru'], ['ru', 'en'], ['ru', 'he'], ['he', 'fr'], ['en', 'fr'], ['fr', 'en'], ['fr', 'he'], ['ru', 'fr'], ['fr', 'ru']]) {
   const built = buildLang(from, to);
   check(built && built.words.length === 1020 && built.words.every((w) => w.foreign && w.native),
     `new pair ${from}->${to} builds 1020 words`);

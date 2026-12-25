@@ -5,7 +5,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מִשְׁפָּחָה",
    "en": "Family",
-   "ru": "Семья"
+   "ru": "Семья",
+   "fr": "Famille"
   }
  },
  {
@@ -13,7 +14,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חַיּוֹת",
    "en": "Animals",
-   "ru": "Животные"
+   "ru": "Животные",
+   "fr": "Animaux"
   }
  },
  {
@@ -21,7 +23,8 @@ export const CATEGORIES = [
   "t": {
    "he": "צְבָעִים",
    "en": "Colors",
-   "ru": "Цвета"
+   "ru": "Цвета",
+   "fr": "Couleurs"
   }
  },
  {
@@ -29,7 +32,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מִסְפָּרִים",
    "en": "Numbers",
-   "ru": "Числа"
+   "ru": "Числа",
+   "fr": "Nombres"
   }
  },
  {
@@ -37,7 +41,8 @@ export const CATEGORIES = [
   "t": {
    "he": "גּוּף",
    "en": "Body",
-   "ru": "Тело"
+   "ru": "Тело",
+   "fr": "Corps"
   }
  },
  {
@@ -45,7 +50,8 @@ export const CATEGORIES = [
   "t": {
    "he": "אוֹכֶל",
    "en": "Food",
-   "ru": "Еда"
+   "ru": "Еда",
+   "fr": "Nourriture"
   }
  },
  {
@@ -53,7 +59,8 @@ export const CATEGORIES = [
   "t": {
    "he": "עוֹד אוֹכֶל",
    "en": "More Food",
-   "ru": "Ещё еда"
+   "ru": "Ещё еда",
+   "fr": "Plus de nourriture"
   }
  },
  {
@@ -61,7 +68,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בַּיִת",
    "en": "Home",
-   "ru": "Дом"
+   "ru": "Дом",
+   "fr": "Maison"
   }
  },
  {
@@ -69,7 +77,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בְּגָדִים",
    "en": "Clothes",
-   "ru": "Одежда"
+   "ru": "Одежда",
+   "fr": "Vêtements"
   }
  },
  {
@@ -77,7 +86,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בֵּית סֵפֶר",
    "en": "School",
-   "ru": "Школа"
+   "ru": "Школа",
+   "fr": "École"
   }
  },
  {
@@ -85,7 +95,8 @@ export const CATEGORIES = [
   "t": {
    "he": "כִּנּוּיֵי גוּף",
    "en": "Pronouns",
-   "ru": "Местоимения"
+   "ru": "Местоимения",
+   "fr": "Pronoms"
   }
  },
  {
@@ -93,7 +104,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מִלּוֹת יַחַס",
    "en": "Prepositions",
-   "ru": "Предлоги"
+   "ru": "Предлоги",
+   "fr": "Prépositions"
   }
  },
  {
@@ -101,7 +113,8 @@ export const CATEGORIES = [
   "t": {
    "he": "טֶבַע",
    "en": "Nature",
-   "ru": "Природа"
+   "ru": "Природа",
+   "fr": "Nature"
   }
  },
  {
@@ -109,7 +122,8 @@ export const CATEGORIES = [
   "t": {
    "he": "עוֹד טֶבַע",
    "en": "More Nature",
-   "ru": "Ещё природа"
+   "ru": "Ещё природа",
+   "fr": "Plus de nature"
   }
  },
  {
@@ -117,7 +131,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת",
    "en": "Actions",
-   "ru": "Действия"
+   "ru": "Действия",
+   "fr": "Actions"
   }
  },
  {
@@ -125,7 +140,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת",
    "en": "Actions",
-   "ru": "Действия"
+   "ru": "Действия",
+   "fr": "Actions"
   }
  },
  {
@@ -133,7 +149,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת",
    "en": "Actions",
-   "ru": "Действия"
+   "ru": "Действия",
+   "fr": "Actions"
   }
  },
  {
@@ -141,7 +158,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת",
    "en": "Actions",
-   "ru": "Действия"
+   "ru": "Действия",
+   "fr": "Actions"
   }
  },
  {
@@ -149,7 +167,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים",
    "en": "Adjectives",
-   "ru": "Прилагательные"
+   "ru": "Прилагательные",
+   "fr": "Adjectifs"
   }
  },
  {
@@ -157,7 +176,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים",
    "en": "Adjectives",
-   "ru": "Прилагательные"
+   "ru": "Прилагательные",
+   "fr": "Adjectifs"
   }
  },
  {
@@ -165,7 +185,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים",
    "en": "Adjectives",
-   "ru": "Прилагательные"
+   "ru": "Прилагательные",
+   "fr": "Adjectifs"
   }
  },
  {
@@ -173,7 +194,8 @@ export const CATEGORIES = [
   "t": {
    "he": "זְמַן",
    "en": "Time",
-   "ru": "Время"
+   "ru": "Время",
+   "fr": "Temps"
   }
  },
  {
@@ -181,7 +203,8 @@ export const CATEGORIES = [
   "t": {
    "he": "יָמִים",
    "en": "Days",
-   "ru": "Дни"
+   "ru": "Дни",
+   "fr": "Jours"
   }
  },
  {
@@ -189,7 +212,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מְקוֹמוֹת",
    "en": "Places",
-   "ru": "Места"
+   "ru": "Места",
+   "fr": "Lieux"
   }
  },
  {
@@ -197,7 +221,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תַּחְבּוּרָה",
    "en": "Transport",
-   "ru": "Транспорт"
+   "ru": "Транспорт",
+   "fr": "Transport"
   }
  },
  {
@@ -205,7 +230,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מֶזֶג אֲוִיר",
    "en": "Weather",
-   "ru": "Погода"
+   "ru": "Погода",
+   "fr": "Météo"
   }
  },
  {
@@ -213,7 +239,8 @@ export const CATEGORIES = [
   "t": {
    "he": "עוֹנוֹת",
    "en": "Seasons",
-   "ru": "Времена года"
+   "ru": "Времена года",
+   "fr": "Saisons"
   }
  },
  {
@@ -221,7 +248,8 @@ export const CATEGORIES = [
   "t": {
    "he": "יְרָקוֹת וּפֵרוֹת",
    "en": "Vegetables and Fruit",
-   "ru": "Овощи и фрукты"
+   "ru": "Овощи и фрукты",
+   "fr": "Légumes et fruits"
   }
  },
  {
@@ -229,7 +257,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חַיּוֹת בָּר",
    "en": "Wild Animals",
-   "ru": "Дикие животные"
+   "ru": "Дикие животные",
+   "fr": "Animaux sauvages"
   }
  },
  {
@@ -237,7 +266,8 @@ export const CATEGORIES = [
   "t": {
    "he": "רְגָשׁוֹת",
    "en": "Feelings",
-   "ru": "Чувства"
+   "ru": "Чувства",
+   "fr": "Sentiments"
   }
  },
  {
@@ -245,7 +275,8 @@ export const CATEGORIES = [
   "t": {
    "he": "גּוּף 2",
    "en": "Body 2",
-   "ru": "Тело 2"
+   "ru": "Тело 2",
+   "fr": "Corps 2"
   }
  },
  {
@@ -253,7 +284,8 @@ export const CATEGORIES = [
   "t": {
    "he": "כִּוּוּנִים",
    "en": "Directions",
-   "ru": "Направления"
+   "ru": "Направления",
+   "fr": "Directions"
   }
  },
  {
@@ -261,7 +293,8 @@ export const CATEGORIES = [
   "t": {
    "he": "שְׁאֵלוֹת",
    "en": "Questions",
-   "ru": "Вопросы"
+   "ru": "Вопросы",
+   "fr": "Questions"
   }
  },
  {
@@ -269,7 +302,8 @@ export const CATEGORIES = [
   "t": {
    "he": "אֲנָשִׁים",
    "en": "People",
-   "ru": "Люди"
+   "ru": "Люди",
+   "fr": "Gens"
   }
  },
  {
@@ -277,7 +311,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בַּיִת 2",
    "en": "Home 2",
-   "ru": "Дом 2"
+   "ru": "Дом 2",
+   "fr": "Maison 2"
   }
  },
  {
@@ -285,7 +320,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מִטְבָּח",
    "en": "Kitchen",
-   "ru": "Кухня"
+   "ru": "Кухня",
+   "fr": "Cuisine"
   }
  },
  {
@@ -293,7 +329,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת",
    "en": "Actions",
-   "ru": "Действия"
+   "ru": "Действия",
+   "fr": "Actions"
   }
  },
  {
@@ -301,7 +338,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת",
    "en": "Actions",
-   "ru": "Действия"
+   "ru": "Действия",
+   "fr": "Actions"
   }
  },
  {
@@ -309,7 +347,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חוֹמָרִים",
    "en": "Materials",
-   "ru": "Материалы"
+   "ru": "Материалы",
+   "fr": "Matériaux"
   }
  },
  {
@@ -317,7 +356,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מִקְצוֹעוֹת",
    "en": "Jobs",
-   "ru": "Профессии"
+   "ru": "Профессии",
+   "fr": "Métiers"
   }
  },
  {
@@ -325,7 +365,8 @@ export const CATEGORIES = [
   "t": {
    "he": "עוֹד מִקְצוֹעוֹת",
    "en": "More Jobs",
-   "ru": "Ещё профессии"
+   "ru": "Ещё профессии",
+   "fr": "Plus de métiers"
   }
  },
  {
@@ -333,7 +374,8 @@ export const CATEGORIES = [
   "t": {
    "he": "סְפּוֹרְט",
    "en": "Sports",
-   "ru": "Спорт"
+   "ru": "Спорт",
+   "fr": "Sport"
   }
  },
  {
@@ -341,7 +383,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מוּזִיקָה",
    "en": "Music",
-   "ru": "Музыка"
+   "ru": "Музыка",
+   "fr": "Musique"
   }
  },
  {
@@ -349,7 +392,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מִסְפָּרִים 2",
    "en": "Numbers 2",
-   "ru": "Числа 2"
+   "ru": "Числа 2",
+   "fr": "Nombres 2"
   }
  },
  {
@@ -357,7 +401,8 @@ export const CATEGORIES = [
   "t": {
    "he": "צוּרוֹת",
    "en": "Shapes",
-   "ru": "Фигуры"
+   "ru": "Фигуры",
+   "fr": "Formes"
   }
  },
  {
@@ -365,7 +410,8 @@ export const CATEGORIES = [
   "t": {
    "he": "שׁוֹנוֹת",
    "en": "Miscellaneous",
-   "ru": "Разное"
+   "ru": "Разное",
+   "fr": "Divers"
   }
  },
  {
@@ -373,7 +419,8 @@ export const CATEGORIES = [
   "t": {
    "he": "עוֹלָם",
    "en": "World",
-   "ru": "Мир"
+   "ru": "Мир",
+   "fr": "Monde"
   }
  },
  {
@@ -381,7 +428,8 @@ export const CATEGORIES = [
   "t": {
    "he": "טֶכְנוֹלוֹגְיָה",
    "en": "Technology",
-   "ru": "Технологии"
+   "ru": "Технологии",
+   "fr": "Technologie"
   }
  },
  {
@@ -389,7 +437,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בְּרִיאוּת",
    "en": "Health",
-   "ru": "Здоровье"
+   "ru": "Здоровье",
+   "fr": "Santé"
   }
  },
  {
@@ -397,7 +446,8 @@ export const CATEGORIES = [
   "t": {
    "he": "כֵּלִים",
    "en": "Tools",
-   "ru": "Вещи"
+   "ru": "Вещи",
+   "fr": "Objets"
   }
  },
  {
@@ -405,7 +455,8 @@ export const CATEGORIES = [
   "t": {
    "he": "טְעָמִים",
    "en": "Tastes",
-   "ru": "Вкусы"
+   "ru": "Вкусы",
+   "fr": "Goûts"
   }
  },
  {
@@ -413,7 +464,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים סוֹף",
    "en": "Adjectives End",
-   "ru": "Прилагательные: конец"
+   "ru": "Прилагательные: конец",
+   "fr": "Adjectifs : fin"
   }
  },
  {
@@ -421,7 +473,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חַיּוֹת יָם",
    "en": "Sea Animals",
-   "ru": "Морские животные"
+   "ru": "Морские животные",
+   "fr": "Animaux marins"
   }
  },
  {
@@ -429,7 +482,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חַיּוֹת סַפָארִי",
    "en": "Safari Animals",
-   "ru": "Животные сафари"
+   "ru": "Животные сафари",
+   "fr": "Animaux de safari"
   }
  },
  {
@@ -437,7 +491,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פֵּרוֹת 2",
    "en": "Fruit 2",
-   "ru": "Фрукты 2"
+   "ru": "Фрукты 2",
+   "fr": "Fruits 2"
   }
  },
  {
@@ -445,7 +500,8 @@ export const CATEGORIES = [
   "t": {
    "he": "יְרָקוֹת 2",
    "en": "Vegetables 2",
-   "ru": "Овощи 2"
+   "ru": "Овощи 2",
+   "fr": "Légumes 2"
   }
  },
  {
@@ -453,7 +509,8 @@ export const CATEGORIES = [
   "t": {
    "he": "אֲרוּחוֹת",
    "en": "Meals",
-   "ru": "Приёмы пищи"
+   "ru": "Приёмы пищи",
+   "fr": "Repas"
   }
  },
  {
@@ -461,7 +518,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חֲדָרִים",
    "en": "Rooms",
-   "ru": "Комнаты"
+   "ru": "Комнаты",
+   "fr": "Pièces"
   }
  },
  {
@@ -469,7 +527,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בַּיִת 3",
    "en": "Home 3",
-   "ru": "Дом 3"
+   "ru": "Дом 3",
+   "fr": "Maison 3"
   }
  },
  {
@@ -477,7 +536,8 @@ export const CATEGORIES = [
   "t": {
    "he": "אַבִּיזָרִים",
    "en": "Accessories",
-   "ru": "Аксессуары"
+   "ru": "Аксессуары",
+   "fr": "Accessoires"
   }
  },
  {
@@ -485,7 +545,8 @@ export const CATEGORIES = [
   "t": {
    "he": "טִפּוּחַ",
    "en": "Grooming",
-   "ru": "Уход за собой"
+   "ru": "Уход за собой",
+   "fr": "Soin du corps"
   }
  },
  {
@@ -493,7 +554,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בֵּית סֵפֶר 2",
    "en": "School 2",
-   "ru": "Школа 2"
+   "ru": "Школа 2",
+   "fr": "École 2"
   }
  },
  {
@@ -501,7 +563,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מַקְצוֹעוֹת לִמּוּד",
    "en": "School Subjects",
-   "ru": "Школьные предметы"
+   "ru": "Школьные предметы",
+   "fr": "Matières scolaires"
   }
  },
  {
@@ -509,7 +572,8 @@ export const CATEGORIES = [
   "t": {
    "he": "נוֹף",
    "en": "Landscape",
-   "ru": "Пейзаж"
+   "ru": "Пейзаж",
+   "fr": "Paysage"
   }
  },
  {
@@ -517,7 +581,8 @@ export const CATEGORIES = [
   "t": {
    "he": "צְמָחִים",
    "en": "Plants",
-   "ru": "Растения"
+   "ru": "Растения",
+   "fr": "Plantes"
   }
  },
  {
@@ -525,7 +590,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת 7",
    "en": "Actions 7",
-   "ru": "Действия 7"
+   "ru": "Действия 7",
+   "fr": "Actions 7"
   }
  },
  {
@@ -533,7 +599,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת 8",
    "en": "Actions 8",
-   "ru": "Действия 8"
+   "ru": "Действия 8",
+   "fr": "Actions 8"
   }
  },
  {
@@ -541,7 +608,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת 9",
    "en": "Actions 9",
-   "ru": "Действия 9"
+   "ru": "Действия 9",
+   "fr": "Actions 9"
   }
  },
  {
@@ -549,7 +617,8 @@ export const CATEGORIES = [
   "t": {
    "he": "פְּעוּלוֹת 10",
    "en": "Actions 10",
-   "ru": "Действия 10"
+   "ru": "Действия 10",
+   "fr": "Actions 10"
   }
  },
  {
@@ -557,7 +626,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים 4",
    "en": "Adjectives 4",
-   "ru": "Прилагательные 4"
+   "ru": "Прилагательные 4",
+   "fr": "Adjectifs 4"
   }
  },
  {
@@ -565,7 +635,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים 5",
    "en": "Adjectives 5",
-   "ru": "Прилагательные 5"
+   "ru": "Прилагательные 5",
+   "fr": "Adjectifs 5"
   }
  },
  {
@@ -573,7 +644,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים 6",
    "en": "Adjectives 6",
-   "ru": "Прилагательные 6"
+   "ru": "Прилагательные 6",
+   "fr": "Adjectifs 6"
   }
  },
  {
@@ -581,7 +653,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים 7",
    "en": "Adjectives 7",
-   "ru": "Прилагательные 7"
+   "ru": "Прилагательные 7",
+   "fr": "Adjectifs 7"
   }
  },
  {
@@ -589,7 +662,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מְקוֹמוֹת 2",
    "en": "Places 2",
-   "ru": "Места 2"
+   "ru": "Места 2",
+   "fr": "Lieux 2"
   }
  },
  {
@@ -597,7 +671,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מְקוֹמוֹת 3",
    "en": "Places 3",
-   "ru": "Места 3"
+   "ru": "Места 3",
+   "fr": "Lieux 3"
   }
  },
  {
@@ -605,7 +680,8 @@ export const CATEGORIES = [
   "t": {
    "he": "כְּלֵי רֶכֶב 2",
    "en": "Vehicles 2",
-   "ru": "Транспорт 2"
+   "ru": "Транспорт 2",
+   "fr": "Véhicules 2"
   }
  },
  {
@@ -613,7 +689,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּנוּעָה",
    "en": "Traffic",
-   "ru": "Движение"
+   "ru": "Движение",
+   "fr": "Circulation"
   }
  },
  {
@@ -621,7 +698,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מֶזֶג אֲוִיר 2",
    "en": "Weather 2",
-   "ru": "Погода 2"
+   "ru": "Погода 2",
+   "fr": "Météo 2"
   }
  },
  {
@@ -629,7 +707,8 @@ export const CATEGORIES = [
   "t": {
    "he": "רְגָשׁוֹת 2",
    "en": "Feelings 2",
-   "ru": "Чувства 2"
+   "ru": "Чувства 2",
+   "fr": "Sentiments 2"
   }
  },
  {
@@ -637,7 +716,8 @@ export const CATEGORIES = [
   "t": {
    "he": "גּוּף 3",
    "en": "Body 3",
-   "ru": "Тело 3"
+   "ru": "Тело 3",
+   "fr": "Corps 3"
   }
  },
  {
@@ -645,7 +725,8 @@ export const CATEGORIES = [
   "t": {
    "he": "גּוּף 4",
    "en": "Body 4",
-   "ru": "Тело 4"
+   "ru": "Тело 4",
+   "fr": "Corps 4"
   }
  },
  {
@@ -653,7 +734,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מִלּוֹת יַחַס",
    "en": "Prepositions",
-   "ru": "Предлоги"
+   "ru": "Предлоги",
+   "fr": "Prépositions"
   }
  },
  {
@@ -661,7 +743,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תוֹאָרֵי זְמַן",
    "en": "Time Adverbs",
-   "ru": "Наречия времени"
+   "ru": "Наречия времени",
+   "fr": "Adverbes de temps"
   }
  },
  {
@@ -669,7 +752,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תוֹאָרֵי אוֹפֶן",
    "en": "Manner",
-   "ru": "Образ действия"
+   "ru": "Образ действия",
+   "fr": "Manière"
   }
  },
  {
@@ -677,7 +761,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מִשְׁפָּחָה 2",
    "en": "Family 2",
-   "ru": "Семья 2"
+   "ru": "Семья 2",
+   "fr": "Famille 2"
   }
  },
  {
@@ -685,7 +770,8 @@ export const CATEGORIES = [
   "t": {
    "he": "אֵרוּעִים",
    "en": "Events",
-   "ru": "События"
+   "ru": "События",
+   "fr": "Événements"
   }
  },
  {
@@ -693,7 +779,8 @@ export const CATEGORIES = [
   "t": {
    "he": "טֶכְנוֹלוֹגְיָה 2",
    "en": "Technology 2",
-   "ru": "Технологии 2"
+   "ru": "Технологии 2",
+   "fr": "Technologie 2"
   }
  },
  {
@@ -701,7 +788,8 @@ export const CATEGORIES = [
   "t": {
    "he": "מֵדְיָה",
    "en": "Media",
-   "ru": "Медиа"
+   "ru": "Медиа",
+   "fr": "Médias"
   }
  },
  {
@@ -709,7 +797,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בְּרִיאוּת 2",
    "en": "Health 2",
-   "ru": "Здоровье 2"
+   "ru": "Здоровье 2",
+   "fr": "Santé 2"
   }
  },
  {
@@ -717,7 +806,8 @@ export const CATEGORIES = [
   "t": {
    "he": "בְּרִיאוּת 3",
    "en": "Health 3",
-   "ru": "Здоровье 3"
+   "ru": "Здоровье 3",
+   "fr": "Santé 3"
   }
  },
  {
@@ -725,7 +815,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חֲפָצִים",
    "en": "Objects",
-   "ru": "Предметы"
+   "ru": "Предметы",
+   "fr": "Objets"
   }
  },
  {
@@ -733,7 +824,8 @@ export const CATEGORIES = [
   "t": {
    "he": "טְעָמִים 2",
    "en": "Tastes 2",
-   "ru": "Вкусы 2"
+   "ru": "Вкусы 2",
+   "fr": "Goûts 2"
   }
  },
  {
@@ -741,7 +833,8 @@ export const CATEGORIES = [
   "t": {
    "he": "תְּאָרִים 8",
    "en": "Adjectives 8",
-   "ru": "Прилагательные 8"
+   "ru": "Прилагательные 8",
+   "fr": "Adjectifs 8"
   }
  },
  {
@@ -749,7 +842,8 @@ export const CATEGORIES = [
   "t": {
    "he": "דְּמוּיוֹת",
    "en": "Characters",
-   "ru": "Персонажи"
+   "ru": "Персонажи",
+   "fr": "Personnages"
   }
  },
  {
@@ -757,7 +851,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חָלָל",
    "en": "Space",
-   "ru": "Космос"
+   "ru": "Космос",
+   "fr": "Espace"
   }
  },
  {
@@ -765,7 +860,8 @@ export const CATEGORIES = [
   "t": {
    "he": "סְפּוֹרְט 2",
    "en": "Sports 2",
-   "ru": "Спорт 2"
+   "ru": "Спорт 2",
+   "fr": "Sport 2"
   }
  },
  {
@@ -773,7 +869,8 @@ export const CATEGORIES = [
   "t": {
    "he": "כְּלֵי נְגִינָה",
    "en": "Instruments",
-   "ru": "Музыкальные инструменты"
+   "ru": "Музыкальные инструменты",
+   "fr": "Instruments"
   }
  },
  {
@@ -781,7 +878,8 @@ export const CATEGORIES = [
   "t": {
    "he": "טִיּוּלִים",
    "en": "Travel",
-   "ru": "Путешествия"
+   "ru": "Путешествия",
+   "fr": "Voyages"
   }
  },
  {
@@ -789,7 +887,8 @@ export const CATEGORIES = [
   "t": {
    "he": "סְבִיבָה",
    "en": "Environment",
-   "ru": "Окружающая среда"
+   "ru": "Окружающая среда",
+   "fr": "Environnement"
   }
  },
  {
@@ -797,7 +896,8 @@ export const CATEGORIES = [
   "t": {
    "he": "חֶשְׁבּוֹן",
    "en": "Math",
-   "ru": "Математика"
+   "ru": "Математика",
+   "fr": "Mathématiques"
   }
  },
  {
@@ -805,7 +905,8 @@ export const CATEGORIES = [
   "t": {
    "he": "יְצִירָה",
    "en": "Art",
-   "ru": "Творчество"
+   "ru": "Творчество",
+   "fr": "Création"
   }
  },
  {
@@ -813,7 +914,8 @@ export const CATEGORIES = [
   "t": {
    "he": "עֲרָכִים",
    "en": "Values",
-   "ru": "Ценности"
+   "ru": "Ценности",
+   "fr": "Valeurs"
   }
  }
 ];

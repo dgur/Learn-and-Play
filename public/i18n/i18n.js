@@ -8,13 +8,15 @@
 // Missing keys fall back to English, so a partial translation never breaks.
 import { UI_HE } from './ui-he.js';
 import { UI_EN } from './ui-en.js';
+import { UI_FR } from './ui-fr.js';
 
 export const UI_LANGUAGES = [
   { code: 'he', flag: '🇮🇱', name: 'עברית', dir: 'rtl' },
   { code: 'en', flag: '🇺🇸', name: 'English', dir: 'ltr' },
+  { code: 'fr', flag: '🇫🇷', name: 'Français', dir: 'ltr' },
 ];
 
-const UI_STRINGS = { he: UI_HE, en: UI_EN };
+const UI_STRINGS = { he: UI_HE, en: UI_EN, fr: UI_FR };
 export const FALLBACK_UI_LANG = 'en';
 const STORAGE_KEY = 'lp_ui_lang';
 

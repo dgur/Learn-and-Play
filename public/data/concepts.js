@@ -8,7 +8,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mother",
    "he": "אִמָּא",
-   "ru": "мама"
+   "ru": "мама",
+   "fr": "la mère"
   }
  },
  {
@@ -17,7 +18,8 @@ export const CONCEPTS = [
   "t": {
    "en": "father",
    "he": "אַבָּא",
-   "ru": "папа"
+   "ru": "папа",
+   "fr": "le père"
   }
  },
  {
@@ -26,7 +28,8 @@ export const CONCEPTS = [
   "t": {
    "en": "brother",
    "he": "אָח",
-   "ru": "брат"
+   "ru": "брат",
+   "fr": "le frère"
   }
  },
  {
@@ -35,7 +38,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sister",
    "he": "אָחוֹת",
-   "ru": "сестра"
+   "ru": "сестра",
+   "fr": "la sœur"
   }
  },
  {
@@ -44,7 +48,8 @@ export const CONCEPTS = [
   "t": {
    "en": "baby",
    "he": "תִּינוֹק",
-   "ru": "малыш"
+   "ru": "малыш",
+   "fr": "le bébé"
   }
  },
  {
@@ -53,7 +58,8 @@ export const CONCEPTS = [
   "t": {
    "en": "family",
    "he": "מִשְׁפָּחָה",
-   "ru": "семья"
+   "ru": "семья",
+   "fr": "la famille"
   }
  },
  {
@@ -62,7 +68,8 @@ export const CONCEPTS = [
   "t": {
    "en": "son",
    "he": "בֵּן",
-   "ru": "сын"
+   "ru": "сын",
+   "fr": "le fils"
   }
  },
  {
@@ -71,7 +78,8 @@ export const CONCEPTS = [
   "t": {
    "en": "daughter",
    "he": "בַּת",
-   "ru": "дочь"
+   "ru": "дочь",
+   "fr": "la fille"
   }
  },
  {
@@ -80,7 +88,8 @@ export const CONCEPTS = [
   "t": {
    "en": "grandfather",
    "he": "סָבָא",
-   "ru": "дедушка"
+   "ru": "дедушка",
+   "fr": "le grand-père"
   }
  },
  {
@@ -89,7 +98,8 @@ export const CONCEPTS = [
   "t": {
    "en": "grandmother",
    "he": "סָבְתָא",
-   "ru": "бабушка"
+   "ru": "бабушка",
+   "fr": "la grand-mère"
   }
  },
  {
@@ -98,7 +108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dog",
    "he": "כֶּלֶב",
-   "ru": "собака"
+   "ru": "собака",
+   "fr": "le chien"
   }
  },
  {
@@ -107,7 +118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cat",
    "he": "חָתוּל",
-   "ru": "кошка"
+   "ru": "кошка",
+   "fr": "le chat"
   }
  },
  {
@@ -116,7 +128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bird",
    "he": "צִפּוֹר",
-   "ru": "птица"
+   "ru": "птица",
+   "fr": "l'oiseau"
   }
  },
  {
@@ -125,7 +138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fish",
    "he": "דָּג",
-   "ru": "рыба"
+   "ru": "рыба",
+   "fr": "le poisson"
   }
  },
  {
@@ -134,7 +148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "horse",
    "he": "סוּס",
-   "ru": "лошадь"
+   "ru": "лошадь",
+   "fr": "le cheval"
   }
  },
  {
@@ -143,7 +158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cow",
    "he": "פָּרָה",
-   "ru": "корова"
+   "ru": "корова",
+   "fr": "la vache"
   }
  },
  {
@@ -152,7 +168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sheep",
    "he": "כִּבְשָׂה",
-   "ru": "овца"
+   "ru": "овца",
+   "fr": "le mouton"
   }
  },
  {
@@ -161,7 +178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "chicken",
    "he": "תַּרְנְגוֹלֶת",
-   "ru": "курица"
+   "ru": "курица",
+   "fr": "la poule"
   }
  },
  {
@@ -170,7 +188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rabbit",
    "he": "אַרְנָב",
-   "ru": "кролик"
+   "ru": "кролик",
+   "fr": "le lapin"
   }
  },
  {
@@ -179,7 +198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mouse",
    "he": "עַכְבָּר",
-   "ru": "мышь"
+   "ru": "мышь",
+   "fr": "la souris"
   }
  },
  {
@@ -188,7 +208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "red",
    "he": "אָדוֹם",
-   "ru": "красный"
+   "ru": "красный",
+   "fr": "rouge"
   }
  },
  {
@@ -197,7 +218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "blue",
    "he": "כָּחוֹל",
-   "ru": "синий"
+   "ru": "синий",
+   "fr": "bleu"
   }
  },
  {
@@ -206,7 +228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "green",
    "he": "יָרוֹק",
-   "ru": "зелёный"
+   "ru": "зелёный",
+   "fr": "vert"
   }
  },
  {
@@ -215,7 +238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "yellow",
    "he": "צָהוֹב",
-   "ru": "жёлтый"
+   "ru": "жёлтый",
+   "fr": "jaune"
   }
  },
  {
@@ -224,7 +248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "white",
    "he": "לָבָן",
-   "ru": "белый"
+   "ru": "белый",
+   "fr": "blanc"
   }
  },
  {
@@ -233,7 +258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "black",
    "he": "שָׁחוֹר",
-   "ru": "чёрный"
+   "ru": "чёрный",
+   "fr": "noir"
   }
  },
  {
@@ -242,7 +268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "orange",
    "he": "כָּתוֹם",
-   "ru": "оранжевый"
+   "ru": "оранжевый",
+   "fr": "orange"
   }
  },
  {
@@ -251,7 +278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pink",
    "he": "וָרוֹד",
-   "ru": "розовый"
+   "ru": "розовый",
+   "fr": "rose"
   }
  },
  {
@@ -260,7 +288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "purple",
    "he": "סָגוֹל",
-   "ru": "фиолетовый"
+   "ru": "фиолетовый",
+   "fr": "violet"
   }
  },
  {
@@ -269,7 +298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "brown",
    "he": "חוּם",
-   "ru": "коричневый"
+   "ru": "коричневый",
+   "fr": "marron"
   }
  },
  {
@@ -278,7 +308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "one",
    "he": "אֶחָד",
-   "ru": "один"
+   "ru": "один",
+   "fr": "un"
   }
  },
  {
@@ -287,7 +318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "two",
    "he": "שְׁנַיִם",
-   "ru": "два"
+   "ru": "два",
+   "fr": "deux"
   }
  },
  {
@@ -296,7 +328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "three",
    "he": "שְׁלוֹשָׁה",
-   "ru": "три"
+   "ru": "три",
+   "fr": "trois"
   }
  },
  {
@@ -305,7 +338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "four",
    "he": "אַרְבָּעָה",
-   "ru": "четыре"
+   "ru": "четыре",
+   "fr": "quatre"
   }
  },
  {
@@ -314,7 +348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "five",
    "he": "חֲמִשָּׁה",
-   "ru": "пять"
+   "ru": "пять",
+   "fr": "cinq"
   }
  },
  {
@@ -323,7 +358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "six",
    "he": "שִׁשָּׁה",
-   "ru": "шесть"
+   "ru": "шесть",
+   "fr": "six"
   }
  },
  {
@@ -332,7 +368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "seven",
    "he": "שִׁבְעָה",
-   "ru": "семь"
+   "ru": "семь",
+   "fr": "sept"
   }
  },
  {
@@ -341,7 +378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "eight",
    "he": "שְׁמוֹנָה",
-   "ru": "восемь"
+   "ru": "восемь",
+   "fr": "huit"
   }
  },
  {
@@ -350,7 +388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "nine",
    "he": "תִּשְׁעָה",
-   "ru": "девять"
+   "ru": "девять",
+   "fr": "neuf"
   }
  },
  {
@@ -359,7 +398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ten",
    "he": "עֲשָׂרָה",
-   "ru": "десять"
+   "ru": "десять",
+   "fr": "dix"
   }
  },
  {
@@ -368,7 +408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "head",
    "he": "רֹאשׁ",
-   "ru": "голова"
+   "ru": "голова",
+   "fr": "la tête"
   }
  },
  {
@@ -377,7 +418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hand",
    "he": "יָד",
-   "ru": "рука"
+   "ru": "рука",
+   "fr": "la main"
   }
  },
  {
@@ -386,7 +428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "eye",
    "he": "עַיִן",
-   "ru": "глаз"
+   "ru": "глаз",
+   "fr": "l'œil"
   }
  },
  {
@@ -395,7 +438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ear",
    "he": "אוֹזֶן",
-   "ru": "ухо"
+   "ru": "ухо",
+   "fr": "l'oreille"
   }
  },
  {
@@ -404,7 +448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "nose",
    "he": "אַף",
-   "ru": "нос"
+   "ru": "нос",
+   "fr": "le nez"
   }
  },
  {
@@ -413,7 +458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mouth",
    "he": "פֶּה",
-   "ru": "рот"
+   "ru": "рот",
+   "fr": "la bouche"
   }
  },
  {
@@ -422,7 +468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tooth",
    "he": "שֵׁן",
-   "ru": "зуб"
+   "ru": "зуб",
+   "fr": "la dent"
   }
  },
  {
@@ -431,7 +478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hair",
    "he": "שֵׂעָר",
-   "ru": "волосы"
+   "ru": "волосы",
+   "fr": "les cheveux"
   }
  },
  {
@@ -440,7 +488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "leg",
    "he": "רֶגֶל",
-   "ru": "нога"
+   "ru": "нога",
+   "fr": "la jambe"
   }
  },
  {
@@ -449,7 +498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "finger",
    "he": "אֶצְבַּע",
-   "ru": "палец"
+   "ru": "палец",
+   "fr": "le doigt"
   }
  },
  {
@@ -458,7 +508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bread",
    "he": "לֶחֶם",
-   "ru": "хлеб"
+   "ru": "хлеб",
+   "fr": "le pain"
   }
  },
  {
@@ -467,7 +518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "water",
    "he": "מַיִם",
-   "ru": "вода"
+   "ru": "вода",
+   "fr": "l'eau"
   }
  },
  {
@@ -476,7 +528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "milk",
    "he": "חָלָב",
-   "ru": "молоко"
+   "ru": "молоко",
+   "fr": "le lait"
   }
  },
  {
@@ -485,7 +538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "egg",
    "he": "בֵּיצָה",
-   "ru": "яйцо"
+   "ru": "яйцо",
+   "fr": "l'œuf"
   }
  },
  {
@@ -494,7 +548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "apple",
    "he": "תַּפּוּחַ",
-   "ru": "яблоко"
+   "ru": "яблоко",
+   "fr": "la pomme"
   }
  },
  {
@@ -503,7 +558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "banana",
    "he": "בָּנָנָה",
-   "ru": "банан"
+   "ru": "банан",
+   "fr": "la banane"
   }
  },
  {
@@ -512,7 +568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rice",
    "he": "אוֹרֶז",
-   "ru": "рис"
+   "ru": "рис",
+   "fr": "le riz"
   }
  },
  {
@@ -521,7 +578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "meat",
    "he": "בָּשָׂר",
-   "ru": "мясо"
+   "ru": "мясо",
+   "fr": "la viande"
   }
  },
  {
@@ -530,7 +588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cheese",
    "he": "גְּבִינָה",
-   "ru": "сыр"
+   "ru": "сыр",
+   "fr": "le fromage"
   }
  },
  {
@@ -539,7 +598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sugar",
    "he": "סוּכָּר",
-   "ru": "сахар"
+   "ru": "сахар",
+   "fr": "le sucre"
   }
  },
  {
@@ -548,7 +608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "salt",
    "he": "מֶלַח",
-   "ru": "соль"
+   "ru": "соль",
+   "fr": "le sel"
   }
  },
  {
@@ -557,7 +618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "butter",
    "he": "חֶמְאָה",
-   "ru": "масло"
+   "ru": "масло",
+   "fr": "le beurre"
   }
  },
  {
@@ -566,7 +628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cake",
    "he": "עוּגָה",
-   "ru": "торт"
+   "ru": "торт",
+   "fr": "le gâteau"
   }
  },
  {
@@ -575,7 +638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cookie",
    "he": "עוּגִיָּה",
-   "ru": "печенье"
+   "ru": "печенье",
+   "fr": "le biscuit"
   }
  },
  {
@@ -584,7 +648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "soup",
    "he": "מָרָק",
-   "ru": "суп"
+   "ru": "суп",
+   "fr": "la soupe"
   }
  },
  {
@@ -593,7 +658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "salad",
    "he": "סָלָט",
-   "ru": "салат"
+   "ru": "салат",
+   "fr": "la salade"
   }
  },
  {
@@ -602,7 +668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "juice",
    "he": "מִיץ",
-   "ru": "сок"
+   "ru": "сок",
+   "fr": "le jus"
   }
  },
  {
@@ -611,7 +678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "coffee",
    "he": "קָפֶה",
-   "ru": "кофе"
+   "ru": "кофе",
+   "fr": "le café"
   }
  },
  {
@@ -620,7 +688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tea",
    "he": "תֵּה",
-   "ru": "чай"
+   "ru": "чай",
+   "fr": "le thé"
   }
  },
  {
@@ -629,7 +698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ice cream",
    "he": "גְּלִידָה",
-   "ru": "мороженое"
+   "ru": "мороженое",
+   "fr": "la glace"
   }
  },
  {
@@ -638,7 +708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "house",
    "he": "בַּיִת",
-   "ru": "дом"
+   "ru": "дом",
+   "fr": "la maison"
   }
  },
  {
@@ -647,7 +718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "door",
    "he": "דֶּלֶת",
-   "ru": "дверь"
+   "ru": "дверь",
+   "fr": "la porte"
   }
  },
  {
@@ -656,7 +728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "window",
    "he": "חַלּוֹן",
-   "ru": "окно"
+   "ru": "окно",
+   "fr": "la fenêtre"
   }
  },
  {
@@ -665,7 +738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "room",
    "he": "חֶדֶר",
-   "ru": "комната"
+   "ru": "комната",
+   "fr": "la chambre"
   }
  },
  {
@@ -674,7 +748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "kitchen",
    "he": "מִטְבָּח",
-   "ru": "кухня"
+   "ru": "кухня",
+   "fr": "la cuisine"
   }
  },
  {
@@ -683,7 +758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bed",
    "he": "מִטָּה",
-   "ru": "кровать"
+   "ru": "кровать",
+   "fr": "le lit"
   }
  },
  {
@@ -692,7 +768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "table",
    "he": "שֻׁלְחָן",
-   "ru": "стол"
+   "ru": "стол",
+   "fr": "la table"
   }
  },
  {
@@ -701,7 +778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "chair",
    "he": "כִּסֵּא",
-   "ru": "стул"
+   "ru": "стул",
+   "fr": "la chaise"
   }
  },
  {
@@ -710,7 +788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "floor",
    "he": "רִצְפָּה",
-   "ru": "пол"
+   "ru": "пол",
+   "fr": "le sol"
   }
  },
  {
@@ -719,7 +798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wall",
    "he": "קִיר",
-   "ru": "стена"
+   "ru": "стена",
+   "fr": "le mur"
   }
  },
  {
@@ -728,7 +808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shirt",
    "he": "חוּלְצָה",
-   "ru": "рубашка"
+   "ru": "рубашка",
+   "fr": "la chemise"
   }
  },
  {
@@ -737,7 +818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pants",
    "he": "מִכְנָסַיִם",
-   "ru": "брюки"
+   "ru": "брюки",
+   "fr": "le pantalon"
   }
  },
  {
@@ -746,7 +828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shoes",
    "he": "נַעֲלַיִם",
-   "ru": "обувь"
+   "ru": "обувь",
+   "fr": "les chaussures"
   }
  },
  {
@@ -755,7 +838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hat",
    "he": "כּוֹבַע",
-   "ru": "шляпа"
+   "ru": "шляпа",
+   "fr": "le chapeau"
   }
  },
  {
@@ -764,7 +848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dress",
    "he": "שִׂמְלָה",
-   "ru": "платье"
+   "ru": "платье",
+   "fr": "la robe"
   }
  },
  {
@@ -773,7 +858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "coat",
    "he": "מְעִיל",
-   "ru": "пальто"
+   "ru": "пальто",
+   "fr": "le manteau"
   }
  },
  {
@@ -782,7 +868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "socks",
    "he": "גַּרְבַּיִם",
-   "ru": "носки"
+   "ru": "носки",
+   "fr": "les chaussettes"
   }
  },
  {
@@ -791,7 +878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bag",
    "he": "תִּיק",
-   "ru": "сумка"
+   "ru": "сумка",
+   "fr": "le sac"
   }
  },
  {
@@ -800,7 +888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "glasses",
    "he": "מִשְׁקָפַיִם",
-   "ru": "очки"
+   "ru": "очки",
+   "fr": "les lunettes"
   }
  },
  {
@@ -809,7 +898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "watch",
    "he": "שָׁעוֹן",
-   "ru": "часы"
+   "ru": "часы",
+   "fr": "la montre"
   }
  },
  {
@@ -818,7 +908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "book",
    "he": "סֵפֶר",
-   "ru": "книга"
+   "ru": "книга",
+   "fr": "le livre"
   }
  },
  {
@@ -827,7 +918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pen",
    "he": "עֵט",
-   "ru": "ручка"
+   "ru": "ручка",
+   "fr": "le stylo"
   }
  },
  {
@@ -836,7 +928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pencil",
    "he": "עִפָּרוֹן",
-   "ru": "карандаш"
+   "ru": "карандаш",
+   "fr": "le crayon"
   }
  },
  {
@@ -845,7 +938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "paper",
    "he": "נְיָר",
-   "ru": "бумага"
+   "ru": "бумага",
+   "fr": "le papier"
   }
  },
  {
@@ -854,7 +948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "school",
    "he": "בֵּית סֵפֶר",
-   "ru": "школа"
+   "ru": "школа",
+   "fr": "l'école"
   }
  },
  {
@@ -863,7 +958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "teacher",
    "he": "מוֹרָה",
-   "ru": "учитель"
+   "ru": "учитель",
+   "fr": "le professeur"
   }
  },
  {
@@ -872,7 +968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "student",
    "he": "תַּלְמִיד",
-   "ru": "ученик"
+   "ru": "ученик",
+   "fr": "l'élève"
   }
  },
  {
@@ -881,7 +978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "class",
    "he": "כִּתָּה",
-   "ru": "класс"
+   "ru": "класс",
+   "fr": "la classe"
   }
  },
  {
@@ -890,7 +988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lesson",
    "he": "שִׁעוּר",
-   "ru": "урок"
+   "ru": "урок",
+   "fr": "la leçon"
   }
  },
  {
@@ -899,7 +998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "homework",
    "he": "שִׁעוּרֵי בַּיִת",
-   "ru": "домашнее задание"
+   "ru": "домашнее задание",
+   "fr": "les devoirs"
   }
  },
  {
@@ -908,7 +1008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "I (me)",
    "he": "אֲנִי",
-   "ru": "я"
+   "ru": "я",
+   "fr": "je"
   }
  },
  {
@@ -917,7 +1018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "you",
    "he": "אַתָּה / אַתְּ",
-   "ru": "ты"
+   "ru": "ты",
+   "fr": "tu"
   }
  },
  {
@@ -926,7 +1028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "he",
    "he": "הוּא",
-   "ru": "он"
+   "ru": "он",
+   "fr": "il"
   }
  },
  {
@@ -935,7 +1038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "she",
    "he": "הִיא",
-   "ru": "она"
+   "ru": "она",
+   "fr": "elle"
   }
  },
  {
@@ -944,7 +1048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "we",
    "he": "אֲנַחְנוּ",
-   "ru": "мы"
+   "ru": "мы",
+   "fr": "nous"
   }
  },
  {
@@ -953,7 +1058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "they",
    "he": "הֵם",
-   "ru": "они"
+   "ru": "они",
+   "fr": "ils"
   }
  },
  {
@@ -962,7 +1068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "it",
    "he": "זֶה",
-   "ru": "это"
+   "ru": "это",
+   "fr": "ce"
   }
  },
  {
@@ -971,7 +1078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "my",
    "he": "שֶׁלִּי",
-   "ru": "мой"
+   "ru": "мой",
+   "fr": "mon"
   }
  },
  {
@@ -980,7 +1088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "your",
    "he": "שֶׁלְּךָ",
-   "ru": "твой"
+   "ru": "твой",
+   "fr": "ton"
   }
  },
  {
@@ -989,7 +1098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "our",
    "he": "שֶׁלָּנוּ",
-   "ru": "наш"
+   "ru": "наш",
+   "fr": "notre"
   }
  },
  {
@@ -998,7 +1108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "on",
    "he": "עַל",
-   "ru": "на"
+   "ru": "на",
+   "fr": "sur"
   }
  },
  {
@@ -1007,7 +1118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "under",
    "he": "מִתַּחַת",
-   "ru": "под"
+   "ru": "под",
+   "fr": "sous"
   }
  },
  {
@@ -1016,7 +1128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "in",
    "he": "בְּתוֹךְ",
-   "ru": "в"
+   "ru": "в",
+   "fr": "dans"
   }
  },
  {
@@ -1025,7 +1138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "at",
    "he": "בְּ",
-   "ru": "у"
+   "ru": "у",
+   "fr": "à"
   }
  },
  {
@@ -1034,7 +1148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "to",
    "he": "אֶל",
-   "ru": "к"
+   "ru": "к",
+   "fr": "vers"
   }
  },
  {
@@ -1043,7 +1158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "from",
    "he": "מִ",
-   "ru": "из"
+   "ru": "из",
+   "fr": "de"
   }
  },
  {
@@ -1052,7 +1168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "with",
    "he": "עִם",
-   "ru": "с"
+   "ru": "с",
+   "fr": "avec"
   }
  },
  {
@@ -1061,7 +1178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "for",
    "he": "בִּשְׁבִיל",
-   "ru": "для"
+   "ru": "для",
+   "fr": "pour"
   }
  },
  {
@@ -1070,7 +1188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "about",
    "he": "עַל / אוֹדוֹת",
-   "ru": "о"
+   "ru": "о",
+   "fr": "à propos de"
   }
  },
  {
@@ -1079,7 +1198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "without",
    "he": "בְּלִי",
-   "ru": "без"
+   "ru": "без",
+   "fr": "sans"
   }
  },
  {
@@ -1088,7 +1208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sun",
    "he": "שֶׁמֶשׁ",
-   "ru": "солнце"
+   "ru": "солнце",
+   "fr": "le soleil"
   }
  },
  {
@@ -1097,7 +1218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "moon",
    "he": "יָרֵחַ",
-   "ru": "луна"
+   "ru": "луна",
+   "fr": "la lune"
   }
  },
  {
@@ -1106,7 +1228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "star",
    "he": "כּוֹכָב",
-   "ru": "звезда"
+   "ru": "звезда",
+   "fr": "l'étoile"
   }
  },
  {
@@ -1115,7 +1238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sky",
    "he": "שָׁמַיִם",
-   "ru": "небо"
+   "ru": "небо",
+   "fr": "le ciel"
   }
  },
  {
@@ -1124,7 +1248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tree",
    "he": "עֵץ",
-   "ru": "дерево"
+   "ru": "дерево",
+   "fr": "l'arbre"
   }
  },
  {
@@ -1133,7 +1258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "flower",
    "he": "פֶּרַח",
-   "ru": "цветок"
+   "ru": "цветок",
+   "fr": "la fleur"
   }
  },
  {
@@ -1142,7 +1268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rain",
    "he": "גֶּשֶׁם",
-   "ru": "дождь"
+   "ru": "дождь",
+   "fr": "la pluie"
   }
  },
  {
@@ -1151,7 +1278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "snow",
    "he": "שֶׁלֶג",
-   "ru": "снег"
+   "ru": "снег",
+   "fr": "la neige"
   }
  },
  {
@@ -1160,7 +1288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wind",
    "he": "רוּחַ",
-   "ru": "ветер"
+   "ru": "ветер",
+   "fr": "le vent"
   }
  },
  {
@@ -1169,7 +1298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sea",
    "he": "יָם",
-   "ru": "море"
+   "ru": "море",
+   "fr": "la mer"
   }
  },
  {
@@ -1178,7 +1308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "river",
    "he": "נָהָר",
-   "ru": "река"
+   "ru": "река",
+   "fr": "la rivière"
   }
  },
  {
@@ -1187,7 +1318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mountain",
    "he": "הַר",
-   "ru": "гора"
+   "ru": "гора",
+   "fr": "la montagne"
   }
  },
  {
@@ -1196,7 +1328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "forest",
    "he": "יַעַר",
-   "ru": "лес"
+   "ru": "лес",
+   "fr": "la forêt"
   }
  },
  {
@@ -1205,7 +1338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "garden",
    "he": "גִּנָּה",
-   "ru": "сад"
+   "ru": "сад",
+   "fr": "le jardin"
   }
  },
  {
@@ -1214,7 +1348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "grass",
    "he": "דֶּשֶׁא",
-   "ru": "трава"
+   "ru": "трава",
+   "fr": "l'herbe"
   }
  },
  {
@@ -1223,7 +1358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "stone",
    "he": "אֶבֶן",
-   "ru": "камень"
+   "ru": "камень",
+   "fr": "la pierre"
   }
  },
  {
@@ -1232,7 +1368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sand",
    "he": "חוֹל",
-   "ru": "песок"
+   "ru": "песок",
+   "fr": "le sable"
   }
  },
  {
@@ -1241,7 +1378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fire",
    "he": "אֵשׁ",
-   "ru": "огонь"
+   "ru": "огонь",
+   "fr": "le feu"
   }
  },
  {
@@ -1250,7 +1388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cloud",
    "he": "עָנָן",
-   "ru": "облако"
+   "ru": "облако",
+   "fr": "le nuage"
   }
  },
  {
@@ -1259,7 +1398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "earth",
    "he": "אֲדָמָה",
-   "ru": "земля"
+   "ru": "земля",
+   "fr": "la terre"
   }
  },
  {
@@ -1268,7 +1408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "eat",
    "he": "לֶאֱכוֹל",
-   "ru": "есть"
+   "ru": "есть",
+   "fr": "manger"
   }
  },
  {
@@ -1277,7 +1418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "drink",
    "he": "לִשְׁתּוֹת",
-   "ru": "пить"
+   "ru": "пить",
+   "fr": "boire"
   }
  },
  {
@@ -1286,7 +1428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sleep",
    "he": "לִישׁוֹן",
-   "ru": "спать"
+   "ru": "спать",
+   "fr": "dormir"
   }
  },
  {
@@ -1295,7 +1438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "walk",
    "he": "לָלֶכֶת",
-   "ru": "ходить"
+   "ru": "ходить",
+   "fr": "marcher"
   }
  },
  {
@@ -1304,7 +1448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "run",
    "he": "לָרוּץ",
-   "ru": "бегать"
+   "ru": "бегать",
+   "fr": "courir"
   }
  },
  {
@@ -1313,7 +1458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "jump",
    "he": "לִקְפּוֹץ",
-   "ru": "прыгать"
+   "ru": "прыгать",
+   "fr": "sauter"
   }
  },
  {
@@ -1322,7 +1468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sit",
    "he": "לָשֶׁבֶת",
-   "ru": "сидеть"
+   "ru": "сидеть",
+   "fr": "s'asseoir"
   }
  },
  {
@@ -1331,7 +1478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "stand",
    "he": "לַעֲמוֹד",
-   "ru": "стоять"
+   "ru": "стоять",
+   "fr": "se lever"
   }
  },
  {
@@ -1340,7 +1488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "read",
    "he": "לִקְרוֹא",
-   "ru": "читать"
+   "ru": "читать",
+   "fr": "lire"
   }
  },
  {
@@ -1349,7 +1498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "write",
    "he": "לִכְתּוֹב",
-   "ru": "писать"
+   "ru": "писать",
+   "fr": "écrire"
   }
  },
  {
@@ -1358,7 +1508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "speak",
    "he": "לְדַבֵּר",
-   "ru": "говорить"
+   "ru": "говорить",
+   "fr": "parler"
   }
  },
  {
@@ -1367,7 +1518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "listen",
    "he": "לְהַקְשִׁיב",
-   "ru": "слушать"
+   "ru": "слушать",
+   "fr": "écouter"
   }
  },
  {
@@ -1376,7 +1528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "see",
    "he": "לִרְאוֹת",
-   "ru": "видеть"
+   "ru": "видеть",
+   "fr": "voir"
   }
  },
  {
@@ -1385,7 +1538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "think",
    "he": "לַחְשׁוֹב",
-   "ru": "думать"
+   "ru": "думать",
+   "fr": "penser"
   }
  },
  {
@@ -1394,7 +1548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "play",
    "he": "לְשַׂחֵק",
-   "ru": "играть"
+   "ru": "играть",
+   "fr": "jouer"
   }
  },
  {
@@ -1403,7 +1558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sing",
    "he": "לָשִׁיר",
-   "ru": "петь"
+   "ru": "петь",
+   "fr": "chanter"
   }
  },
  {
@@ -1412,7 +1568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dance",
    "he": "לִרְקוֹד",
-   "ru": "танцевать"
+   "ru": "танцевать",
+   "fr": "danser"
   }
  },
  {
@@ -1421,7 +1578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "draw",
    "he": "לְצַיֵּר",
-   "ru": "рисовать"
+   "ru": "рисовать",
+   "fr": "dessiner"
   }
  },
  {
@@ -1430,7 +1588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cook",
    "he": "לְבַשֵּׁל",
-   "ru": "готовить"
+   "ru": "готовить",
+   "fr": "cuisiner"
   }
  },
  {
@@ -1439,7 +1598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "clean",
    "he": "לְנַקּוֹת",
-   "ru": "убирать"
+   "ru": "убирать",
+   "fr": "nettoyer"
   }
  },
  {
@@ -1448,7 +1608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "open",
    "he": "לִפְתּוֹחַ",
-   "ru": "открыть"
+   "ru": "открыть",
+   "fr": "ouvrir"
   }
  },
  {
@@ -1457,7 +1618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "close",
    "he": "לִסְגּוֹר",
-   "ru": "закрыть"
+   "ru": "закрыть",
+   "fr": "fermer"
   }
  },
  {
@@ -1466,7 +1628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "give",
    "he": "לָתֵת",
-   "ru": "дать"
+   "ru": "дать",
+   "fr": "donner"
   }
  },
  {
@@ -1475,7 +1638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "take",
    "he": "לָקַחַת",
-   "ru": "взять"
+   "ru": "взять",
+   "fr": "prendre"
   }
  },
  {
@@ -1484,7 +1648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "buy",
    "he": "לִקְנוֹת",
-   "ru": "купить"
+   "ru": "купить",
+   "fr": "acheter"
   }
  },
  {
@@ -1493,7 +1658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sell",
    "he": "לִמְכּוֹר",
-   "ru": "продать"
+   "ru": "продать",
+   "fr": "vendre"
   }
  },
  {
@@ -1502,7 +1668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "help",
    "he": "לַעֲזוֹר",
-   "ru": "помочь"
+   "ru": "помочь",
+   "fr": "aider"
   }
  },
  {
@@ -1511,7 +1678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "learn",
    "he": "לִלְמוֹד",
-   "ru": "учиться"
+   "ru": "учиться",
+   "fr": "apprendre"
   }
  },
  {
@@ -1520,7 +1688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "teach",
    "he": "לְלַמֵּד",
-   "ru": "учить"
+   "ru": "учить",
+   "fr": "enseigner"
   }
  },
  {
@@ -1529,7 +1698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "work",
    "he": "לַעֲבוֹד",
-   "ru": "работать"
+   "ru": "работать",
+   "fr": "travailler"
   }
  },
  {
@@ -1538,7 +1708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fly",
    "he": "לָעוּף",
-   "ru": "летать"
+   "ru": "летать",
+   "fr": "voler"
   }
  },
  {
@@ -1547,7 +1718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "swim",
    "he": "לִשְׂחוֹת",
-   "ru": "плавать"
+   "ru": "плавать",
+   "fr": "nager"
   }
  },
  {
@@ -1556,7 +1728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "drive",
    "he": "לִנְהוֹג",
-   "ru": "водить"
+   "ru": "водить",
+   "fr": "conduire"
   }
  },
  {
@@ -1565,7 +1738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cry",
    "he": "לִבְכּוֹת",
-   "ru": "плакать"
+   "ru": "плакать",
+   "fr": "pleurer"
   }
  },
  {
@@ -1574,7 +1748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "laugh",
    "he": "לִצְחוֹק",
-   "ru": "смеяться"
+   "ru": "смеяться",
+   "fr": "rire"
   }
  },
  {
@@ -1583,7 +1758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "smile",
    "he": "לְחַיֵּךְ",
-   "ru": "улыбаться"
+   "ru": "улыбаться",
+   "fr": "sourire"
   }
  },
  {
@@ -1592,7 +1768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "love",
    "he": "לֶאֱהוֹב",
-   "ru": "любить"
+   "ru": "любить",
+   "fr": "aimer"
   }
  },
  {
@@ -1601,7 +1778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "want",
    "he": "לִרְצוֹת",
-   "ru": "хотеть"
+   "ru": "хотеть",
+   "fr": "vouloir"
   }
  },
  {
@@ -1610,7 +1788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "know",
    "he": "לָדַעַת",
-   "ru": "знать"
+   "ru": "знать",
+   "fr": "savoir"
   }
  },
  {
@@ -1619,7 +1798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "feel",
    "he": "לְהַרְגִּישׁ",
-   "ru": "чувствовать"
+   "ru": "чувствовать",
+   "fr": "sentir"
   }
  },
  {
@@ -1628,7 +1808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "big",
    "he": "גָּדוֹל",
-   "ru": "большой"
+   "ru": "большой",
+   "fr": "grand"
   }
  },
  {
@@ -1637,7 +1818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "small",
    "he": "קָטָן",
-   "ru": "маленький"
+   "ru": "маленький",
+   "fr": "petit"
   }
  },
  {
@@ -1646,7 +1828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "long",
    "he": "אָרוֹךְ",
-   "ru": "длинный"
+   "ru": "длинный",
+   "fr": "long"
   }
  },
  {
@@ -1655,7 +1838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "short",
    "he": "קָצָר",
-   "ru": "короткий"
+   "ru": "короткий",
+   "fr": "court"
   }
  },
  {
@@ -1664,7 +1848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tall",
    "he": "גָּבוֹהַּ",
-   "ru": "высокий"
+   "ru": "высокий",
+   "fr": "haut"
   }
  },
  {
@@ -1673,7 +1858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "new",
    "he": "חָדָשׁ",
-   "ru": "новый"
+   "ru": "новый",
+   "fr": "nouveau"
   }
  },
  {
@@ -1682,7 +1868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "old",
    "he": "יָשָׁן",
-   "ru": "старый"
+   "ru": "старый",
+   "fr": "vieux"
   }
  },
  {
@@ -1691,7 +1878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "good",
    "he": "טוֹב",
-   "ru": "хороший"
+   "ru": "хороший",
+   "fr": "bon"
   }
  },
  {
@@ -1700,7 +1888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bad",
    "he": "רַע",
-   "ru": "плохой"
+   "ru": "плохой",
+   "fr": "mauvais"
   }
  },
  {
@@ -1709,7 +1898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "happy",
    "he": "שָׂמֵחַ",
-   "ru": "счастливый"
+   "ru": "счастливый",
+   "fr": "heureux"
   }
  },
  {
@@ -1718,7 +1908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sad",
    "he": "עָצוּב",
-   "ru": "грустный"
+   "ru": "грустный",
+   "fr": "triste"
   }
  },
  {
@@ -1727,7 +1918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fast",
    "he": "מָהִיר",
-   "ru": "быстрый"
+   "ru": "быстрый",
+   "fr": "rapide"
   }
  },
  {
@@ -1736,7 +1928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "slow",
    "he": "אִטִּי",
-   "ru": "медленный"
+   "ru": "медленный",
+   "fr": "lent"
   }
  },
  {
@@ -1745,7 +1938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hot",
    "he": "חַם",
-   "ru": "горячий"
+   "ru": "горячий",
+   "fr": "chaud"
   }
  },
  {
@@ -1754,7 +1948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cold",
    "he": "קַר",
-   "ru": "холодный"
+   "ru": "холодный",
+   "fr": "froid"
   }
  },
  {
@@ -1763,7 +1958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "strong",
    "he": "חָזָק",
-   "ru": "сильный"
+   "ru": "сильный",
+   "fr": "fort"
   }
  },
  {
@@ -1772,7 +1968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "weak",
    "he": "חַלָּשׁ",
-   "ru": "слабый"
+   "ru": "слабый",
+   "fr": "faible"
   }
  },
  {
@@ -1781,7 +1978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "easy",
    "he": "קַל",
-   "ru": "лёгкий"
+   "ru": "лёгкий",
+   "fr": "facile"
   }
  },
  {
@@ -1790,7 +1988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hard",
    "he": "קָשֶׁה",
-   "ru": "трудный"
+   "ru": "трудный",
+   "fr": "difficile"
   }
  },
  {
@@ -1799,7 +1998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "beautiful",
    "he": "יָפֶה",
-   "ru": "красивый"
+   "ru": "красивый",
+   "fr": "beau"
   }
  },
  {
@@ -1808,7 +2008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ugly",
    "he": "מְכוֹעָר",
-   "ru": "уродливый"
+   "ru": "уродливый",
+   "fr": "laid"
   }
  },
  {
@@ -1817,7 +2018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "clean",
    "he": "נָקִי",
-   "ru": "чистый"
+   "ru": "чистый",
+   "fr": "propre"
   }
  },
  {
@@ -1826,7 +2028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dirty",
    "he": "מְלוּכְלָךְ",
-   "ru": "грязный"
+   "ru": "грязный",
+   "fr": "sale"
   }
  },
  {
@@ -1835,7 +2038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "full",
    "he": "מָלֵא",
-   "ru": "полный"
+   "ru": "полный",
+   "fr": "plein"
   }
  },
  {
@@ -1844,7 +2048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "empty",
    "he": "רֵיק",
-   "ru": "пустой"
+   "ru": "пустой",
+   "fr": "vide"
   }
  },
  {
@@ -1853,7 +2058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rich",
    "he": "עָשִׁיר",
-   "ru": "богатый"
+   "ru": "богатый",
+   "fr": "riche"
   }
  },
  {
@@ -1862,7 +2068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "poor",
    "he": "עָנִי",
-   "ru": "бедный"
+   "ru": "бедный",
+   "fr": "pauvre"
   }
  },
  {
@@ -1871,7 +2078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "thick",
    "he": "עָבֶה",
-   "ru": "толстый"
+   "ru": "толстый",
+   "fr": "épais"
   }
  },
  {
@@ -1880,7 +2088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "thin",
    "he": "דַּק",
-   "ru": "тонкий"
+   "ru": "тонкий",
+   "fr": "mince"
   }
  },
  {
@@ -1889,7 +2098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "young",
    "he": "צָעִיר",
-   "ru": "молодой"
+   "ru": "молодой",
+   "fr": "jeune"
   }
  },
  {
@@ -1898,7 +2108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "day",
    "he": "יוֹם",
-   "ru": "день"
+   "ru": "день",
+   "fr": "le jour"
   }
  },
  {
@@ -1907,7 +2118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "night",
    "he": "לַיְלָה",
-   "ru": "ночь"
+   "ru": "ночь",
+   "fr": "la nuit"
   }
  },
  {
@@ -1916,7 +2128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "morning",
    "he": "בּוֹקֶר",
-   "ru": "утро"
+   "ru": "утро",
+   "fr": "le matin"
   }
  },
  {
@@ -1925,7 +2138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "evening",
    "he": "עֶרֶב",
-   "ru": "вечер"
+   "ru": "вечер",
+   "fr": "le soir"
   }
  },
  {
@@ -1934,7 +2148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "today",
    "he": "הַיּוֹם",
-   "ru": "сегодня"
+   "ru": "сегодня",
+   "fr": "aujourd'hui"
   }
  },
  {
@@ -1943,7 +2158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tomorrow",
    "he": "מָחָר",
-   "ru": "завтра"
+   "ru": "завтра",
+   "fr": "demain"
   }
  },
  {
@@ -1952,7 +2168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "yesterday",
    "he": "אֶתְמוֹל",
-   "ru": "вчера"
+   "ru": "вчера",
+   "fr": "hier"
   }
  },
  {
@@ -1961,7 +2178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "week",
    "he": "שָׁבוּעַ",
-   "ru": "неделя"
+   "ru": "неделя",
+   "fr": "la semaine"
   }
  },
  {
@@ -1970,7 +2188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "month",
    "he": "חוֹדֶשׁ",
-   "ru": "месяц"
+   "ru": "месяц",
+   "fr": "le mois"
   }
  },
  {
@@ -1979,7 +2198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "year",
    "he": "שָׁנָה",
-   "ru": "год"
+   "ru": "год",
+   "fr": "l'année"
   }
  },
  {
@@ -1988,7 +2208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "Sunday",
    "he": "רִאשׁוֹן",
-   "ru": "воскресенье"
+   "ru": "воскресенье",
+   "fr": "dimanche"
   }
  },
  {
@@ -1997,7 +2218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "Monday",
    "he": "שֵׁנִי",
-   "ru": "понедельник"
+   "ru": "понедельник",
+   "fr": "lundi"
   }
  },
  {
@@ -2006,7 +2228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "Tuesday",
    "he": "שְׁלִישִׁי",
-   "ru": "вторник"
+   "ru": "вторник",
+   "fr": "mardi"
   }
  },
  {
@@ -2015,7 +2238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "Wednesday",
    "he": "רְבִיעִי",
-   "ru": "среда"
+   "ru": "среда",
+   "fr": "mercredi"
   }
  },
  {
@@ -2024,7 +2248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "Thursday",
    "he": "חֲמִישִׁי",
-   "ru": "четверг"
+   "ru": "четверг",
+   "fr": "jeudi"
   }
  },
  {
@@ -2033,7 +2258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "Friday",
    "he": "שִׁשִּׁי",
-   "ru": "пятница"
+   "ru": "пятница",
+   "fr": "vendredi"
   }
  },
  {
@@ -2042,7 +2268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "Saturday",
    "he": "שַׁבָּת",
-   "ru": "суббота"
+   "ru": "суббота",
+   "fr": "samedi"
   }
  },
  {
@@ -2051,7 +2278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hour",
    "he": "שָׁעָה",
-   "ru": "час"
+   "ru": "час",
+   "fr": "l'heure"
   }
  },
  {
@@ -2060,7 +2288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "minute",
    "he": "דַּקָּה",
-   "ru": "минута"
+   "ru": "минута",
+   "fr": "la minute"
   }
  },
  {
@@ -2069,7 +2298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "second",
    "he": "שְׁנִיָּה",
-   "ru": "секунда"
+   "ru": "секунда",
+   "fr": "la seconde"
   }
  },
  {
@@ -2078,7 +2308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "city",
    "he": "עִיר",
-   "ru": "город"
+   "ru": "город",
+   "fr": "la ville"
   }
  },
  {
@@ -2087,7 +2318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "street",
    "he": "רְחוֹב",
-   "ru": "улица"
+   "ru": "улица",
+   "fr": "la rue"
   }
  },
  {
@@ -2096,7 +2328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "park",
    "he": "פָּארְק",
-   "ru": "парк"
+   "ru": "парк",
+   "fr": "le parc"
   }
  },
  {
@@ -2105,7 +2338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "store",
    "he": "חֲנוּת",
-   "ru": "магазин"
+   "ru": "магазин",
+   "fr": "le magasin"
   }
  },
  {
@@ -2114,7 +2348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hospital",
    "he": "בֵּית חוֹלִים",
-   "ru": "больница"
+   "ru": "больница",
+   "fr": "l'hôpital"
   }
  },
  {
@@ -2123,7 +2358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "restaurant",
    "he": "מִסְעָדָה",
-   "ru": "ресторан"
+   "ru": "ресторан",
+   "fr": "le restaurant"
   }
  },
  {
@@ -2132,7 +2368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "airport",
    "he": "שְׂדֵה תְעוּפָה",
-   "ru": "аэропорт"
+   "ru": "аэропорт",
+   "fr": "l'aéroport"
   }
  },
  {
@@ -2141,7 +2378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "beach",
    "he": "חוֹף",
-   "ru": "пляж"
+   "ru": "пляж",
+   "fr": "la plage"
   }
  },
  {
@@ -2150,7 +2388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "library",
    "he": "סִפְרִיָּה",
-   "ru": "библиотека"
+   "ru": "библиотека",
+   "fr": "la bibliothèque"
   }
  },
  {
@@ -2159,7 +2398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "museum",
    "he": "מוּזֵיאוֹן",
-   "ru": "музей"
+   "ru": "музей",
+   "fr": "le musée"
   }
  },
  {
@@ -2168,7 +2408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "car",
    "he": "מְכוֹנִית",
-   "ru": "машина"
+   "ru": "машина",
+   "fr": "la voiture"
   }
  },
  {
@@ -2177,7 +2418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bus",
    "he": "אוֹטוֹבּוּס",
-   "ru": "автобус"
+   "ru": "автобус",
+   "fr": "le bus"
   }
  },
  {
@@ -2186,7 +2428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "train",
    "he": "רַכֶּבֶת",
-   "ru": "поезд"
+   "ru": "поезд",
+   "fr": "le train"
   }
  },
  {
@@ -2195,7 +2438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "airplane",
    "he": "מָטוֹס",
-   "ru": "самолёт"
+   "ru": "самолёт",
+   "fr": "l'avion"
   }
  },
  {
@@ -2204,7 +2448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bicycle",
    "he": "אוֹפַנַּיִם",
-   "ru": "велосипед"
+   "ru": "велосипед",
+   "fr": "le vélo"
   }
  },
  {
@@ -2213,7 +2458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "boat",
    "he": "סִירָה",
-   "ru": "лодка"
+   "ru": "лодка",
+   "fr": "le bateau"
   }
  },
  {
@@ -2222,7 +2468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "road",
    "he": "כְּבִישׁ",
-   "ru": "дорога"
+   "ru": "дорога",
+   "fr": "la route"
   }
  },
  {
@@ -2231,7 +2478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bridge",
    "he": "גֶּשֶׁר",
-   "ru": "мост"
+   "ru": "мост",
+   "fr": "le pont"
   }
  },
  {
@@ -2240,7 +2488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ticket",
    "he": "כַּרְטִיס",
-   "ru": "билет"
+   "ru": "билет",
+   "fr": "le billet"
   }
  },
  {
@@ -2249,7 +2498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "map",
    "he": "מַפָּה",
-   "ru": "карта"
+   "ru": "карта",
+   "fr": "la carte"
   }
  },
  {
@@ -2258,7 +2508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "weather",
    "he": "מֶזֶג אֲוִיר",
-   "ru": "погода"
+   "ru": "погода",
+   "fr": "le temps"
   }
  },
  {
@@ -2267,7 +2518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "storm",
    "he": "סְעָרָה",
-   "ru": "шторм"
+   "ru": "шторм",
+   "fr": "la tempête"
   }
  },
  {
@@ -2276,7 +2528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rainbow",
    "he": "קֶשֶׁת",
-   "ru": "радуга"
+   "ru": "радуга",
+   "fr": "l'arc-en-ciel"
   }
  },
  {
@@ -2285,7 +2538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ice",
    "he": "קֶרַח",
-   "ru": "лёд"
+   "ru": "лёд",
+   "fr": "le glaçon"
   }
  },
  {
@@ -2294,7 +2548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fog",
    "he": "עֲרָפֶל",
-   "ru": "туман"
+   "ru": "туман",
+   "fr": "le brouillard"
   }
  },
  {
@@ -2303,7 +2558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "thunder",
    "he": "רַעַם",
-   "ru": "гром"
+   "ru": "гром",
+   "fr": "le tonnerre"
   }
  },
  {
@@ -2312,7 +2568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lightning",
    "he": "בָּרָק",
-   "ru": "молния"
+   "ru": "молния",
+   "fr": "l'éclair"
   }
  },
  {
@@ -2321,7 +2578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "spring",
    "he": "אָבִיב",
-   "ru": "весна"
+   "ru": "весна",
+   "fr": "le printemps"
   }
  },
  {
@@ -2330,7 +2588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "summer",
    "he": "קַיִץ",
-   "ru": "лето"
+   "ru": "лето",
+   "fr": "l'été"
   }
  },
  {
@@ -2339,7 +2598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "autumn",
    "he": "סְתָיו",
-   "ru": "осень"
+   "ru": "осень",
+   "fr": "l'automne"
   }
  },
  {
@@ -2348,7 +2608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "winter",
    "he": "חוֹרֶף",
-   "ru": "зима"
+   "ru": "зима",
+   "fr": "l'hiver"
   }
  },
  {
@@ -2357,7 +2618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "warm",
    "he": "חַמִּים",
-   "ru": "тёплый"
+   "ru": "тёплый",
+   "fr": "doux"
   }
  },
  {
@@ -2366,7 +2628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cool",
    "he": "קָרִיר",
-   "ru": "прохладный"
+   "ru": "прохладный",
+   "fr": "frais"
   }
  },
  {
@@ -2375,7 +2638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dry",
    "he": "יָבֵשׁ",
-   "ru": "сухой"
+   "ru": "сухой",
+   "fr": "sec"
   }
  },
  {
@@ -2384,7 +2648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wet",
    "he": "רָטוֹב",
-   "ru": "мокрый"
+   "ru": "мокрый",
+   "fr": "mouillé"
   }
  },
  {
@@ -2393,7 +2658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sunny",
    "he": "שִׁמְשִׁי",
-   "ru": "солнечный"
+   "ru": "солнечный",
+   "fr": "ensoleillé"
   }
  },
  {
@@ -2402,7 +2668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cloudy",
    "he": "מְעוּנָּן",
-   "ru": "облачный"
+   "ru": "облачный",
+   "fr": "nuageux"
   }
  },
  {
@@ -2411,7 +2678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rainy",
    "he": "גָּשׁוּם",
-   "ru": "дождливый"
+   "ru": "дождливый",
+   "fr": "pluvieux"
   }
  },
  {
@@ -2420,7 +2688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "snowy",
    "he": "מוּשְׁלָג",
-   "ru": "снежный"
+   "ru": "снежный",
+   "fr": "neigeux"
   }
  },
  {
@@ -2429,7 +2698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "windy",
    "he": "סוֹעֵר",
-   "ru": "ветреный"
+   "ru": "ветреный",
+   "fr": "venteux"
   }
  },
  {
@@ -2438,7 +2708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tomato",
    "he": "עַגְבָנִיָּה",
-   "ru": "помидор"
+   "ru": "помидор",
+   "fr": "la tomate"
   }
  },
  {
@@ -2447,7 +2718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "potato",
    "he": "תַּפּוּחַ אֲדָמָה",
-   "ru": "картофель"
+   "ru": "картофель",
+   "fr": "la pomme de terre"
   }
  },
  {
@@ -2456,7 +2728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "carrot",
    "he": "גֶּזֶר",
-   "ru": "морковь"
+   "ru": "морковь",
+   "fr": "la carotte"
   }
  },
  {
@@ -2465,7 +2738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "onion",
    "he": "בָּצָל",
-   "ru": "лук"
+   "ru": "лук",
+   "fr": "l'oignon"
   }
  },
  {
@@ -2474,7 +2748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cucumber",
    "he": "מְלָפְפוֹן",
-   "ru": "огурец"
+   "ru": "огурец",
+   "fr": "le concombre"
   }
  },
  {
@@ -2483,7 +2758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "grape",
    "he": "עֵנָב",
-   "ru": "виноград"
+   "ru": "виноград",
+   "fr": "le raisin"
   }
  },
  {
@@ -2492,7 +2768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "strawberry",
    "he": "תּוּת",
-   "ru": "клубника"
+   "ru": "клубника",
+   "fr": "la fraise"
   }
  },
  {
@@ -2501,7 +2778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "watermelon",
    "he": "אֲבַטִּיחַ",
-   "ru": "арбуз"
+   "ru": "арбуз",
+   "fr": "la pastèque"
   }
  },
  {
@@ -2510,7 +2788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lemon",
    "he": "לִימוֹן",
-   "ru": "лимон"
+   "ru": "лимон",
+   "fr": "le citron"
   }
  },
  {
@@ -2519,7 +2798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "peach",
    "he": "אֲפַרְסֵק",
-   "ru": "персик"
+   "ru": "персик",
+   "fr": "la pêche"
   }
  },
  {
@@ -2528,7 +2808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lion",
    "he": "אַרְיֵה",
-   "ru": "лев"
+   "ru": "лев",
+   "fr": "le lion"
   }
  },
  {
@@ -2537,7 +2818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "elephant",
    "he": "פִּיל",
-   "ru": "слон"
+   "ru": "слон",
+   "fr": "l'éléphant"
   }
  },
  {
@@ -2546,7 +2828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "monkey",
    "he": "קוֹף",
-   "ru": "обезьяна"
+   "ru": "обезьяна",
+   "fr": "le singe"
   }
  },
  {
@@ -2555,7 +2838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bear",
    "he": "דֹּב",
-   "ru": "медведь"
+   "ru": "медведь",
+   "fr": "l'ours"
   }
  },
  {
@@ -2564,7 +2848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "snake",
    "he": "נָחָשׁ",
-   "ru": "змея"
+   "ru": "змея",
+   "fr": "le serpent"
   }
  },
  {
@@ -2573,7 +2858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "frog",
    "he": "צְפַרְדֵּעַ",
-   "ru": "лягушка"
+   "ru": "лягушка",
+   "fr": "la grenouille"
   }
  },
  {
@@ -2582,7 +2868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "turtle",
    "he": "צָב",
-   "ru": "черепаха"
+   "ru": "черепаха",
+   "fr": "la tortue"
   }
  },
  {
@@ -2591,7 +2878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "butterfly",
    "he": "פַּרְפַּר",
-   "ru": "бабочка"
+   "ru": "бабочка",
+   "fr": "le papillon"
   }
  },
  {
@@ -2600,7 +2888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ant",
    "he": "נְמָלָה",
-   "ru": "муравей"
+   "ru": "муравей",
+   "fr": "la fourmi"
   }
  },
  {
@@ -2609,7 +2898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bee",
    "he": "דְּבוֹרָה",
-   "ru": "пчела"
+   "ru": "пчела",
+   "fr": "l'abeille"
   }
  },
  {
@@ -2618,7 +2908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "angry",
    "he": "כּוֹעֵס",
-   "ru": "злой"
+   "ru": "злой",
+   "fr": "en colère"
   }
  },
  {
@@ -2627,7 +2918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "scared",
    "he": "מְפַחֵד",
-   "ru": "испуганный"
+   "ru": "испуганный",
+   "fr": "effrayé"
   }
  },
  {
@@ -2636,7 +2928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tired",
    "he": "עָיֵף",
-   "ru": "усталый"
+   "ru": "усталый",
+   "fr": "fatigué"
   }
  },
  {
@@ -2645,7 +2938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hungry",
    "he": "רָעֵב",
-   "ru": "голодный"
+   "ru": "голодный",
+   "fr": "affamé"
   }
  },
  {
@@ -2654,7 +2948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "thirsty",
    "he": "צָמֵא",
-   "ru": "жаждущий"
+   "ru": "жаждущий",
+   "fr": "assoiffé"
   }
  },
  {
@@ -2663,7 +2958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "surprised",
    "he": "מוּפְתָע",
-   "ru": "удивлённый"
+   "ru": "удивлённый",
+   "fr": "surpris"
   }
  },
  {
@@ -2672,7 +2968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "excited",
    "he": "נִרְגָּשׁ",
-   "ru": "взволнованный"
+   "ru": "взволнованный",
+   "fr": "excité"
   }
  },
  {
@@ -2681,7 +2978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "proud",
    "he": "גֵּאֶה",
-   "ru": "гордый"
+   "ru": "гордый",
+   "fr": "fier"
   }
  },
  {
@@ -2690,7 +2988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "jealous",
    "he": "מְקַנֵּא",
-   "ru": "ревнивый"
+   "ru": "ревнивый",
+   "fr": "jaloux"
   }
  },
  {
@@ -2699,7 +2998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "brave",
    "he": "אַמִּיץ",
-   "ru": "храбрый"
+   "ru": "храбрый",
+   "fr": "courageux"
   }
  },
  {
@@ -2708,7 +3008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "face",
    "he": "פָּנִים",
-   "ru": "лицо"
+   "ru": "лицо",
+   "fr": "le visage"
   }
  },
  {
@@ -2717,7 +3018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "neck",
    "he": "צַוָּאר",
-   "ru": "шея"
+   "ru": "шея",
+   "fr": "le cou"
   }
  },
  {
@@ -2726,7 +3028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shoulder",
    "he": "כָּתֵף",
-   "ru": "плечо"
+   "ru": "плечо",
+   "fr": "l'épaule"
   }
  },
  {
@@ -2735,7 +3038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "arm",
    "he": "זְרוֹעַ",
-   "ru": "рука"
+   "ru": "рука",
+   "fr": "le bras"
   }
  },
  {
@@ -2744,7 +3048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "back",
    "he": "גַּב",
-   "ru": "спина"
+   "ru": "спина",
+   "fr": "le dos"
   }
  },
  {
@@ -2753,7 +3058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "stomach",
    "he": "בֶּטֶן",
-   "ru": "живот"
+   "ru": "живот",
+   "fr": "le ventre"
   }
  },
  {
@@ -2762,7 +3068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "knee",
    "he": "בֶּרֶךְ",
-   "ru": "колено"
+   "ru": "колено",
+   "fr": "le genou"
   }
  },
  {
@@ -2771,7 +3078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "heart",
    "he": "לֵב",
-   "ru": "сердце"
+   "ru": "сердце",
+   "fr": "le cœur"
   }
  },
  {
@@ -2780,7 +3088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "blood",
    "he": "דָּם",
-   "ru": "кровь"
+   "ru": "кровь",
+   "fr": "le sang"
   }
  },
  {
@@ -2789,7 +3098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "skin",
    "he": "עוֹר",
-   "ru": "кожа"
+   "ru": "кожа",
+   "fr": "la peau"
   }
  },
  {
@@ -2798,7 +3108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "up",
    "he": "לְמַעְלָה",
-   "ru": "вверх"
+   "ru": "вверх",
+   "fr": "en haut"
   }
  },
  {
@@ -2807,7 +3118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "down",
    "he": "לְמַטָּה",
-   "ru": "вниз"
+   "ru": "вниз",
+   "fr": "en bas"
   }
  },
  {
@@ -2816,7 +3128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "left",
    "he": "שְׂמֹאל",
-   "ru": "влево"
+   "ru": "влево",
+   "fr": "à gauche"
   }
  },
  {
@@ -2825,7 +3138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "right",
    "he": "יָמִין",
-   "ru": "вправо"
+   "ru": "вправо",
+   "fr": "à droite"
   }
  },
  {
@@ -2834,7 +3148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "inside",
    "he": "בִּפְנִים",
-   "ru": "внутри"
+   "ru": "внутри",
+   "fr": "dedans"
   }
  },
  {
@@ -2843,7 +3158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "outside",
    "he": "בַּחוּץ",
-   "ru": "снаружи"
+   "ru": "снаружи",
+   "fr": "dehors"
   }
  },
  {
@@ -2852,7 +3168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "near",
    "he": "קָרוֹב",
-   "ru": "близко"
+   "ru": "близко",
+   "fr": "près"
   }
  },
  {
@@ -2861,7 +3178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "far",
    "he": "רָחוֹק",
-   "ru": "далеко"
+   "ru": "далеко",
+   "fr": "loin"
   }
  },
  {
@@ -2870,7 +3188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "between",
    "he": "בֵּין",
-   "ru": "между"
+   "ru": "между",
+   "fr": "entre"
   }
  },
  {
@@ -2879,7 +3198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "behind",
    "he": "מֵאָחוֹרֵי",
-   "ru": "позади"
+   "ru": "позади",
+   "fr": "derrière"
   }
  },
  {
@@ -2888,7 +3208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "what",
    "he": "מָה",
-   "ru": "что"
+   "ru": "что",
+   "fr": "quoi"
   }
  },
  {
@@ -2897,7 +3218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "who",
    "he": "מִי",
-   "ru": "кто"
+   "ru": "кто",
+   "fr": "qui"
   }
  },
  {
@@ -2906,7 +3228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "where",
    "he": "אֵיפֹה",
-   "ru": "где"
+   "ru": "где",
+   "fr": "où"
   }
  },
  {
@@ -2915,7 +3238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "when",
    "he": "מָתַי",
-   "ru": "когда"
+   "ru": "когда",
+   "fr": "quand"
   }
  },
  {
@@ -2924,7 +3248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "why",
    "he": "לָמָּה",
-   "ru": "почему"
+   "ru": "почему",
+   "fr": "pourquoi"
   }
  },
  {
@@ -2933,7 +3258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "how",
    "he": "אֵיךְ",
-   "ru": "как"
+   "ru": "как",
+   "fr": "comment"
   }
  },
  {
@@ -2942,7 +3268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "yes",
    "he": "כֵּן",
-   "ru": "да"
+   "ru": "да",
+   "fr": "oui"
   }
  },
  {
@@ -2951,7 +3278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "no",
    "he": "לֹא",
-   "ru": "нет"
+   "ru": "нет",
+   "fr": "non"
   }
  },
  {
@@ -2960,7 +3288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "please",
    "he": "בְּבַקָּשָׁה",
-   "ru": "пожалуйста"
+   "ru": "пожалуйста",
+   "fr": "s'il vous plaît"
   }
  },
  {
@@ -2969,7 +3298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "thank you",
    "he": "תּוֹדָה",
-   "ru": "спасибо"
+   "ru": "спасибо",
+   "fr": "merci"
   }
  },
  {
@@ -2978,7 +3308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hello",
    "he": "שָׁלוֹם",
-   "ru": "привет"
+   "ru": "привет",
+   "fr": "bonjour"
   }
  },
  {
@@ -2987,7 +3318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "goodbye",
    "he": "לְהִתְרָאוֹת",
-   "ru": "до свидания"
+   "ru": "до свидания",
+   "fr": "au revoir"
   }
  },
  {
@@ -2996,7 +3328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sorry",
    "he": "סְלִיחָה",
-   "ru": "извините"
+   "ru": "извините",
+   "fr": "pardon"
   }
  },
  {
@@ -3005,7 +3338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "friend",
    "he": "חָבֵר",
-   "ru": "друг"
+   "ru": "друг",
+   "fr": "l'ami"
   }
  },
  {
@@ -3014,7 +3348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "name",
    "he": "שֵׁם",
-   "ru": "имя"
+   "ru": "имя",
+   "fr": "le nom"
   }
  },
  {
@@ -3023,7 +3358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "boy",
    "he": "יֶלֶד",
-   "ru": "мальчик"
+   "ru": "мальчик",
+   "fr": "le garçon"
   }
  },
  {
@@ -3032,7 +3368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "girl",
    "he": "יַלְדָּה",
-   "ru": "девочка"
+   "ru": "девочка",
+   "fr": "la fille"
   }
  },
  {
@@ -3041,7 +3378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "man",
    "he": "אִישׁ",
-   "ru": "мужчина"
+   "ru": "мужчина",
+   "fr": "l'homme"
   }
  },
  {
@@ -3050,7 +3388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "woman",
    "he": "אִשָּׁה",
-   "ru": "женщина"
+   "ru": "женщина",
+   "fr": "la femme"
   }
  },
  {
@@ -3059,7 +3398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "people",
    "he": "אֲנָשִׁים",
-   "ru": "люди"
+   "ru": "люди",
+   "fr": "les gens"
   }
  },
  {
@@ -3068,7 +3408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lamp",
    "he": "מְנוֹרָה",
-   "ru": "лампа"
+   "ru": "лампа",
+   "fr": "la lampe"
   }
  },
  {
@@ -3077,7 +3418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mirror",
    "he": "מַרְאָה",
-   "ru": "зеркало"
+   "ru": "зеркало",
+   "fr": "le miroir"
   }
  },
  {
@@ -3086,7 +3428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "key",
    "he": "מַפְתֵּחַ",
-   "ru": "ключ"
+   "ru": "ключ",
+   "fr": "la clé"
   }
  },
  {
@@ -3095,7 +3438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "clock",
    "he": "שְׁעוֹן קִיר",
-   "ru": "часы"
+   "ru": "часы",
+   "fr": "l'horloge"
   }
  },
  {
@@ -3104,7 +3448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "phone",
    "he": "טֶלֶפוֹן",
-   "ru": "телефон"
+   "ru": "телефон",
+   "fr": "le téléphone"
   }
  },
  {
@@ -3113,7 +3458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "computer",
    "he": "מַחְשֵׁב",
-   "ru": "компьютер"
+   "ru": "компьютер",
+   "fr": "l'ordinateur"
   }
  },
  {
@@ -3122,7 +3468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "television",
    "he": "טֶלֶוִיזְיָה",
-   "ru": "телевизор"
+   "ru": "телевизор",
+   "fr": "la télévision"
   }
  },
  {
@@ -3131,7 +3478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "radio",
    "he": "רַדְיוֹ",
-   "ru": "радио"
+   "ru": "радио",
+   "fr": "la radio"
   }
  },
  {
@@ -3140,7 +3488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "camera",
    "he": "מַצְלֵמָה",
-   "ru": "камера"
+   "ru": "камера",
+   "fr": "l'appareil photo"
   }
  },
  {
@@ -3149,7 +3498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "picture",
    "he": "תְּמוּנָה",
-   "ru": "картина"
+   "ru": "картина",
+   "fr": "l'image"
   }
  },
  {
@@ -3158,7 +3508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "plate",
    "he": "צַלַּחַת",
-   "ru": "тарелка"
+   "ru": "тарелка",
+   "fr": "l'assiette"
   }
  },
  {
@@ -3167,7 +3518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cup",
    "he": "כּוֹס",
-   "ru": "чашка"
+   "ru": "чашка",
+   "fr": "la tasse"
   }
  },
  {
@@ -3176,7 +3528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "spoon",
    "he": "כַּפִּית",
-   "ru": "ложка"
+   "ru": "ложка",
+   "fr": "la cuillère"
   }
  },
  {
@@ -3185,7 +3538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fork",
    "he": "מַזְלֵג",
-   "ru": "вилка"
+   "ru": "вилка",
+   "fr": "la fourchette"
   }
  },
  {
@@ -3194,7 +3548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "knife",
    "he": "סַכִּין",
-   "ru": "нож"
+   "ru": "нож",
+   "fr": "le couteau"
   }
  },
  {
@@ -3203,7 +3558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bottle",
    "he": "בַּקְבּוּק",
-   "ru": "бутылка"
+   "ru": "бутылка",
+   "fr": "la bouteille"
   }
  },
  {
@@ -3212,7 +3568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bowl",
    "he": "קְעָרָה",
-   "ru": "миска"
+   "ru": "миска",
+   "fr": "le bol"
   }
  },
  {
@@ -3221,7 +3578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pot",
    "he": "סִיר",
-   "ru": "кастрюля"
+   "ru": "кастрюля",
+   "fr": "la casserole"
   }
  },
  {
@@ -3230,7 +3588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "refrigerator",
    "he": "מְקָרֵר",
-   "ru": "холодильник"
+   "ru": "холодильник",
+   "fr": "le réfrigérateur"
   }
  },
  {
@@ -3239,7 +3598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "oven",
    "he": "תַּנּוּר",
-   "ru": "духовка"
+   "ru": "духовка",
+   "fr": "le four"
   }
  },
  {
@@ -3248,7 +3608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "push",
    "he": "לִדְחוֹף",
-   "ru": "толкать"
+   "ru": "толкать",
+   "fr": "pousser"
   }
  },
  {
@@ -3257,7 +3618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pull",
    "he": "לִמְשׁוֹךְ",
-   "ru": "тянуть"
+   "ru": "тянуть",
+   "fr": "tirer"
   }
  },
  {
@@ -3266,7 +3628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "carry",
    "he": "לָשֵׂאת",
-   "ru": "нести"
+   "ru": "нести",
+   "fr": "porter"
   }
  },
  {
@@ -3275,7 +3638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "throw",
    "he": "לִזְרוֹק",
-   "ru": "бросать"
+   "ru": "бросать",
+   "fr": "jeter"
   }
  },
  {
@@ -3284,7 +3648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "catch",
    "he": "לִתְפּוֹס",
-   "ru": "ловить"
+   "ru": "ловить",
+   "fr": "attraper"
   }
  },
  {
@@ -3293,7 +3658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "break",
    "he": "לִשְׁבּוֹר",
-   "ru": "ломать"
+   "ru": "ломать",
+   "fr": "casser"
   }
  },
  {
@@ -3302,7 +3668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fix",
    "he": "לְתַקֵּן",
-   "ru": "чинить"
+   "ru": "чинить",
+   "fr": "réparer"
   }
  },
  {
@@ -3311,7 +3678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "build",
    "he": "לִבְנוֹת",
-   "ru": "строить"
+   "ru": "строить",
+   "fr": "construire"
   }
  },
  {
@@ -3320,7 +3688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cut",
    "he": "לַחְתּוֹךְ",
-   "ru": "резать"
+   "ru": "резать",
+   "fr": "couper"
   }
  },
  {
@@ -3329,7 +3698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wash",
    "he": "לִשְׁטוֹף",
-   "ru": "мыть"
+   "ru": "мыть",
+   "fr": "laver"
   }
  },
  {
@@ -3338,7 +3708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wear",
    "he": "לִלְבּוֹשׁ",
-   "ru": "носить"
+   "ru": "носить",
+   "fr": "porter"
   }
  },
  {
@@ -3347,7 +3718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "put",
    "he": "לָשִׂים",
-   "ru": "класть"
+   "ru": "класть",
+   "fr": "mettre"
   }
  },
  {
@@ -3356,7 +3728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "find",
    "he": "לִמְצוֹא",
-   "ru": "найти"
+   "ru": "найти",
+   "fr": "trouver"
   }
  },
  {
@@ -3365,7 +3738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lose",
    "he": "לְאַבֵּד",
-   "ru": "терять"
+   "ru": "терять",
+   "fr": "perdre"
   }
  },
  {
@@ -3374,7 +3748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wait",
    "he": "לְחַכּוֹת",
-   "ru": "ждать"
+   "ru": "ждать",
+   "fr": "attendre"
   }
  },
  {
@@ -3383,7 +3758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "send",
    "he": "לִשְׁלוֹחַ",
-   "ru": "отправить"
+   "ru": "отправить",
+   "fr": "envoyer"
   }
  },
  {
@@ -3392,7 +3768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "call",
    "he": "לְהִתְקַשֵּׁר",
-   "ru": "звонить"
+   "ru": "звонить",
+   "fr": "appeler"
   }
  },
  {
@@ -3401,7 +3778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "answer",
    "he": "לַעֲנוֹת",
-   "ru": "отвечать"
+   "ru": "отвечать",
+   "fr": "répondre"
   }
  },
  {
@@ -3410,7 +3788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ask",
    "he": "לִשְׁאוֹל",
-   "ru": "спрашивать"
+   "ru": "спрашивать",
+   "fr": "demander"
   }
  },
  {
@@ -3419,7 +3798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tell",
    "he": "לְסַפֵּר",
-   "ru": "рассказывать"
+   "ru": "рассказывать",
+   "fr": "dire"
   }
  },
  {
@@ -3428,7 +3808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wood",
    "he": "עֵץ",
-   "ru": "дерево"
+   "ru": "дерево",
+   "fr": "le bois"
   }
  },
  {
@@ -3437,7 +3818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "metal",
    "he": "מַתֶּכֶת",
-   "ru": "металл"
+   "ru": "металл",
+   "fr": "le métal"
   }
  },
  {
@@ -3446,7 +3828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "glass",
    "he": "זְכוּכִית",
-   "ru": "стекло"
+   "ru": "стекло",
+   "fr": "le verre"
   }
  },
  {
@@ -3455,7 +3838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "plastic",
    "he": "פְּלַסְטִיק",
-   "ru": "пластик"
+   "ru": "пластик",
+   "fr": "le plastique"
   }
  },
  {
@@ -3464,7 +3848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cotton",
    "he": "כֻּתְנָה",
-   "ru": "хлопок"
+   "ru": "хлопок",
+   "fr": "le coton"
   }
  },
  {
@@ -3473,7 +3858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "gold",
    "he": "זָהָב",
-   "ru": "золото"
+   "ru": "золото",
+   "fr": "l'or"
   }
  },
  {
@@ -3482,7 +3868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "silver",
    "he": "כֶּסֶף",
-   "ru": "серебро"
+   "ru": "серебро",
+   "fr": "l'argent"
   }
  },
  {
@@ -3491,7 +3878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "diamond",
    "he": "יַהֲלוֹם",
-   "ru": "бриллиант"
+   "ru": "бриллиант",
+   "fr": "le diamant"
   }
  },
  {
@@ -3500,7 +3888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "oil",
    "he": "שֶׁמֶן",
-   "ru": "масло"
+   "ru": "масло",
+   "fr": "l'huile"
   }
  },
  {
@@ -3509,7 +3898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "soap",
    "he": "סַבּוֹן",
-   "ru": "мыло"
+   "ru": "мыло",
+   "fr": "le savon"
   }
  },
  {
@@ -3518,7 +3908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "doctor",
    "he": "רוֹפֵא",
-   "ru": "врач"
+   "ru": "врач",
+   "fr": "le médecin"
   }
  },
  {
@@ -3527,7 +3918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "nurse",
    "he": "אָחוֹת",
-   "ru": "медсестра"
+   "ru": "медсестра",
+   "fr": "l'infirmière"
   }
  },
  {
@@ -3536,7 +3928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "police",
    "he": "שׁוֹטֵר",
-   "ru": "полицейский"
+   "ru": "полицейский",
+   "fr": "le policier"
   }
  },
  {
@@ -3545,7 +3938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "firefighter",
    "he": "כַּבַּאי",
-   "ru": "пожарный"
+   "ru": "пожарный",
+   "fr": "le pompier"
   }
  },
  {
@@ -3554,7 +3948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "driver",
    "he": "נַהָג",
-   "ru": "водитель"
+   "ru": "водитель",
+   "fr": "le chauffeur"
   }
  },
  {
@@ -3563,7 +3958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "farmer",
    "he": "חַקְלַאי",
-   "ru": "фермер"
+   "ru": "фермер",
+   "fr": "le fermier"
   }
  },
  {
@@ -3572,7 +3968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pilot",
    "he": "טַיָּס",
-   "ru": "пилот"
+   "ru": "пилот",
+   "fr": "le pilote"
   }
  },
  {
@@ -3581,7 +3978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "soldier",
    "he": "חַיָּל",
-   "ru": "солдат"
+   "ru": "солдат",
+   "fr": "le soldat"
   }
  },
  {
@@ -3590,7 +3988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "artist",
    "he": "אָמָּן",
-   "ru": "художник"
+   "ru": "художник",
+   "fr": "l'artiste"
   }
  },
  {
@@ -3599,7 +3998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "singer",
    "he": "זַמָּר",
-   "ru": "певец"
+   "ru": "певец",
+   "fr": "le chanteur"
   }
  },
  {
@@ -3608,7 +4008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "actor",
    "he": "שַׂחְקָן",
-   "ru": "актёр"
+   "ru": "актёр",
+   "fr": "l'acteur"
   }
  },
  {
@@ -3617,7 +4018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "writer",
    "he": "סוֹפֵר",
-   "ru": "писатель"
+   "ru": "писатель",
+   "fr": "l'écrivain"
   }
  },
  {
@@ -3626,7 +4028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "scientist",
    "he": "מַדְעָן",
-   "ru": "учёный"
+   "ru": "учёный",
+   "fr": "le scientifique"
   }
  },
  {
@@ -3635,7 +4038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "engineer",
    "he": "מְהַנְדֵּס",
-   "ru": "инженер"
+   "ru": "инженер",
+   "fr": "l'ingénieur"
   }
  },
  {
@@ -3644,7 +4048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lawyer",
    "he": "עוֹרֵךְ דִּין",
-   "ru": "адвокат"
+   "ru": "адвокат",
+   "fr": "l'avocat"
   }
  },
  {
@@ -3653,7 +4058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dentist",
    "he": "רוֹפֵא שִׁנַּיִם",
-   "ru": "стоматолог"
+   "ru": "стоматолог",
+   "fr": "le dentiste"
   }
  },
  {
@@ -3662,7 +4068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "baker",
    "he": "אוֹפֶה",
-   "ru": "пекарь"
+   "ru": "пекарь",
+   "fr": "le boulanger"
   }
  },
  {
@@ -3671,7 +4078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "waiter",
    "he": "מֶלְצָר",
-   "ru": "официант"
+   "ru": "официант",
+   "fr": "le serveur"
   }
  },
  {
@@ -3680,7 +4088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "king",
    "he": "מֶלֶךְ",
-   "ru": "король"
+   "ru": "король",
+   "fr": "le roi"
   }
  },
  {
@@ -3689,7 +4098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "queen",
    "he": "מַלְכָּה",
-   "ru": "королева"
+   "ru": "королева",
+   "fr": "la reine"
   }
  },
  {
@@ -3698,7 +4108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ball",
    "he": "כַּדּוּר",
-   "ru": "мяч"
+   "ru": "мяч",
+   "fr": "le ballon"
   }
  },
  {
@@ -3707,7 +4118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "game",
    "he": "מִשְׂחָק",
-   "ru": "игра"
+   "ru": "игра",
+   "fr": "le jeu"
   }
  },
  {
@@ -3716,7 +4128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "team",
    "he": "קְבוּצָה",
-   "ru": "команда"
+   "ru": "команда",
+   "fr": "l'équipe"
   }
  },
  {
@@ -3725,7 +4138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "winner",
    "he": "מְנַצֵּחַ",
-   "ru": "победитель"
+   "ru": "победитель",
+   "fr": "le gagnant"
   }
  },
  {
@@ -3734,7 +4148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "goal",
    "he": "שַׁעַר",
-   "ru": "гол"
+   "ru": "гол",
+   "fr": "le but"
   }
  },
  {
@@ -3743,7 +4158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "race",
    "he": "מֵרוֹץ",
-   "ru": "гонка"
+   "ru": "гонка",
+   "fr": "la course"
   }
  },
  {
@@ -3752,7 +4168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "swimming",
    "he": "שְׂחִיָּה",
-   "ru": "плавание"
+   "ru": "плавание",
+   "fr": "la natation"
   }
  },
  {
@@ -3761,7 +4178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "soccer",
    "he": "כַּדּוּרֶגֶל",
-   "ru": "футбол"
+   "ru": "футбол",
+   "fr": "le football"
   }
  },
  {
@@ -3770,7 +4188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "basketball",
    "he": "כַּדּוּרְסַל",
-   "ru": "баскетбол"
+   "ru": "баскетбол",
+   "fr": "le basket"
   }
  },
  {
@@ -3779,7 +4198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tennis",
    "he": "טֶנִיס",
-   "ru": "теннис"
+   "ru": "теннис",
+   "fr": "le tennis"
   }
  },
  {
@@ -3788,7 +4208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "music",
    "he": "מוּזִיקָה",
-   "ru": "музыка"
+   "ru": "музыка",
+   "fr": "la musique"
   }
  },
  {
@@ -3797,7 +4218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "song",
    "he": "שִׁיר",
-   "ru": "песня"
+   "ru": "песня",
+   "fr": "la chanson"
   }
  },
  {
@@ -3806,7 +4228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "piano",
    "he": "פְּסַנְתֵּר",
-   "ru": "пианино"
+   "ru": "пианино",
+   "fr": "le piano"
   }
  },
  {
@@ -3815,7 +4238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "guitar",
    "he": "גִּיטָרָה",
-   "ru": "гитара"
+   "ru": "гитара",
+   "fr": "la guitare"
   }
  },
  {
@@ -3824,7 +4248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "drum",
    "he": "תּוֹף",
-   "ru": "барабан"
+   "ru": "барабан",
+   "fr": "le tambour"
   }
  },
  {
@@ -3833,7 +4258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "color",
    "he": "צֶבַע",
-   "ru": "цвет"
+   "ru": "цвет",
+   "fr": "la couleur"
   }
  },
  {
@@ -3842,7 +4268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "paint",
    "he": "צֶבַע לְצִיּוּר",
-   "ru": "краска"
+   "ru": "краска",
+   "fr": "la peinture"
   }
  },
  {
@@ -3851,7 +4278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "story",
    "he": "סִפּוּר",
-   "ru": "рассказ"
+   "ru": "рассказ",
+   "fr": "l'histoire"
   }
  },
  {
@@ -3860,7 +4288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "poem",
    "he": "שִׁיר",
-   "ru": "стихотворение"
+   "ru": "стихотворение",
+   "fr": "le poème"
   }
  },
  {
@@ -3869,7 +4298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "movie",
    "he": "סֶרֶט",
-   "ru": "фильм"
+   "ru": "фильм",
+   "fr": "le film"
   }
  },
  {
@@ -3878,7 +4308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "twenty",
    "he": "עֶשְׂרִים",
-   "ru": "двадцать"
+   "ru": "двадцать",
+   "fr": "vingt"
   }
  },
  {
@@ -3887,7 +4318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "thirty",
    "he": "שְׁלוֹשִׁים",
-   "ru": "тридцать"
+   "ru": "тридцать",
+   "fr": "trente"
   }
  },
  {
@@ -3896,7 +4328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "forty",
    "he": "אַרְבָּעִים",
-   "ru": "сорок"
+   "ru": "сорок",
+   "fr": "quarante"
   }
  },
  {
@@ -3905,7 +4338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fifty",
    "he": "חֲמִשִּׁים",
-   "ru": "пятьдесят"
+   "ru": "пятьдесят",
+   "fr": "cinquante"
   }
  },
  {
@@ -3914,7 +4348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hundred",
    "he": "מֵאָה",
-   "ru": "сто"
+   "ru": "сто",
+   "fr": "cent"
   }
  },
  {
@@ -3923,7 +4358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "thousand",
    "he": "אֶלֶף",
-   "ru": "тысяча"
+   "ru": "тысяча",
+   "fr": "mille"
   }
  },
  {
@@ -3932,7 +4368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "first",
    "he": "רִאשׁוֹן",
-   "ru": "первый"
+   "ru": "первый",
+   "fr": "premier"
   }
  },
  {
@@ -3941,7 +4378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "last",
    "he": "אַחֲרוֹן",
-   "ru": "последний"
+   "ru": "последний",
+   "fr": "dernier"
   }
  },
  {
@@ -3950,7 +4388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "half",
    "he": "חֲצִי",
-   "ru": "половина"
+   "ru": "половина",
+   "fr": "la moitié"
   }
  },
  {
@@ -3959,7 +4398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "zero",
    "he": "אֶפֶס",
-   "ru": "ноль"
+   "ru": "ноль",
+   "fr": "zéro"
   }
  },
  {
@@ -3968,7 +4408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "circle",
    "he": "עִגּוּל",
-   "ru": "круг"
+   "ru": "круг",
+   "fr": "le cercle"
   }
  },
  {
@@ -3977,7 +4418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "square",
    "he": "רִבּוּעַ",
-   "ru": "квадрат"
+   "ru": "квадрат",
+   "fr": "le carré"
   }
  },
  {
@@ -3986,7 +4428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "triangle",
    "he": "מְשׁוּלָּשׁ",
-   "ru": "треугольник"
+   "ru": "треугольник",
+   "fr": "le triangle"
   }
  },
  {
@@ -3995,7 +4438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "line",
    "he": "קַו",
-   "ru": "линия"
+   "ru": "линия",
+   "fr": "la ligne"
   }
  },
  {
@@ -4004,7 +4448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "point",
    "he": "נְקוּדָּה",
-   "ru": "точка"
+   "ru": "точка",
+   "fr": "le point"
   }
  },
  {
@@ -4013,7 +4458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "side",
    "he": "צַד",
-   "ru": "сторона"
+   "ru": "сторона",
+   "fr": "le côté"
   }
  },
  {
@@ -4022,7 +4468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "corner",
    "he": "פִּנָּה",
-   "ru": "угол"
+   "ru": "угол",
+   "fr": "le coin"
   }
  },
  {
@@ -4031,7 +4478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "number",
    "he": "מִסְפָּר",
-   "ru": "число"
+   "ru": "число",
+   "fr": "le nombre"
   }
  },
  {
@@ -4040,7 +4488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "letter",
    "he": "אוֹת",
-   "ru": "буква"
+   "ru": "буква",
+   "fr": "la lettre"
   }
  },
  {
@@ -4049,7 +4498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "word",
    "he": "מִלָּה",
-   "ru": "слово"
+   "ru": "слово",
+   "fr": "le mot"
   }
  },
  {
@@ -4058,7 +4508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "thing",
    "he": "דָּבָר",
-   "ru": "вещь"
+   "ru": "вещь",
+   "fr": "la chose"
   }
  },
  {
@@ -4067,7 +4518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "place",
    "he": "מָקוֹם",
-   "ru": "место"
+   "ru": "место",
+   "fr": "l'endroit"
   }
  },
  {
@@ -4076,7 +4528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "time",
    "he": "זְמַן",
-   "ru": "время"
+   "ru": "время",
+   "fr": "le temps"
   }
  },
  {
@@ -4085,7 +4538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "money",
    "he": "כֶּסֶף",
-   "ru": "деньги"
+   "ru": "деньги",
+   "fr": "l'argent"
   }
  },
  {
@@ -4094,7 +4548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "price",
    "he": "מְחִיר",
-   "ru": "цена"
+   "ru": "цена",
+   "fr": "le prix"
   }
  },
  {
@@ -4103,7 +4558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "gift",
    "he": "מַתָּנָה",
-   "ru": "подарок"
+   "ru": "подарок",
+   "fr": "le cadeau"
   }
  },
  {
@@ -4112,7 +4568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "party",
    "he": "מְסִבָּה",
-   "ru": "вечеринка"
+   "ru": "вечеринка",
+   "fr": "la fête"
   }
  },
  {
@@ -4121,7 +4578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "birthday",
    "he": "יוֹם הוּלֶדֶת",
-   "ru": "день рождения"
+   "ru": "день рождения",
+   "fr": "l'anniversaire"
   }
  },
  {
@@ -4130,7 +4588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "holiday",
    "he": "חַג",
-   "ru": "праздник"
+   "ru": "праздник",
+   "fr": "le jour férié"
   }
  },
  {
@@ -4139,7 +4598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "vacation",
    "he": "חוּפְשָׁה",
-   "ru": "каникулы"
+   "ru": "каникулы",
+   "fr": "les vacances"
   }
  },
  {
@@ -4148,7 +4608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "country",
    "he": "מְדִינָה",
-   "ru": "страна"
+   "ru": "страна",
+   "fr": "le pays"
   }
  },
  {
@@ -4157,7 +4618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "flag",
    "he": "דֶּגֶל",
-   "ru": "флаг"
+   "ru": "флаг",
+   "fr": "le drapeau"
   }
  },
  {
@@ -4166,7 +4628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "language",
    "he": "שָׂפָה",
-   "ru": "язык"
+   "ru": "язык",
+   "fr": "la langue"
   }
  },
  {
@@ -4175,7 +4638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "world",
    "he": "עוֹלָם",
-   "ru": "мир"
+   "ru": "мир",
+   "fr": "le monde"
   }
  },
  {
@@ -4184,7 +4648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "king",
    "he": "מֶלֶךְ",
-   "ru": "король"
+   "ru": "король",
+   "fr": "le roi"
   }
  },
  {
@@ -4193,7 +4658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "war",
    "he": "מִלְחָמָה",
-   "ru": "война"
+   "ru": "война",
+   "fr": "la guerre"
   }
  },
  {
@@ -4202,7 +4668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "peace",
    "he": "שָׁלוֹם",
-   "ru": "мир"
+   "ru": "мир",
+   "fr": "la paix"
   }
  },
  {
@@ -4211,7 +4678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "news",
    "he": "חֲדָשׁוֹת",
-   "ru": "новости"
+   "ru": "новости",
+   "fr": "les nouvelles"
   }
  },
  {
@@ -4220,7 +4688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "government",
    "he": "מֶמְשָׁלָה",
-   "ru": "правительство"
+   "ru": "правительство",
+   "fr": "le gouvernement"
   }
  },
  {
@@ -4229,7 +4698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "law",
    "he": "חוֹק",
-   "ru": "закон"
+   "ru": "закон",
+   "fr": "la loi"
   }
  },
  {
@@ -4238,7 +4708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "internet",
    "he": "אִינְטֶרְנֶט",
-   "ru": "интернет"
+   "ru": "интернет",
+   "fr": "internet"
   }
  },
  {
@@ -4247,7 +4718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "email",
    "he": "דוֹאַר אֶלֶקְטְרוֹנִי",
-   "ru": "электронная почта"
+   "ru": "электронная почта",
+   "fr": "l'e-mail"
   }
  },
  {
@@ -4256,7 +4728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "website",
    "he": "אֲתָר",
-   "ru": "сайт"
+   "ru": "сайт",
+   "fr": "le site web"
   }
  },
  {
@@ -4265,7 +4738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "password",
    "he": "סִיסְמָה",
-   "ru": "пароль"
+   "ru": "пароль",
+   "fr": "le mot de passe"
   }
  },
  {
@@ -4274,7 +4748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "screen",
    "he": "מָסָךְ",
-   "ru": "экран"
+   "ru": "экран",
+   "fr": "l'écran"
   }
  },
  {
@@ -4283,7 +4758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "keyboard",
    "he": "מִקְלֶדֶת",
-   "ru": "клавиатура"
+   "ru": "клавиатура",
+   "fr": "le clavier"
   }
  },
  {
@@ -4292,7 +4768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "printer",
    "he": "מַדְפֶּסֶת",
-   "ru": "принтер"
+   "ru": "принтер",
+   "fr": "l'imprimante"
   }
  },
  {
@@ -4301,7 +4778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "robot",
    "he": "רוֹבּוֹט",
-   "ru": "робот"
+   "ru": "робот",
+   "fr": "le robot"
   }
  },
  {
@@ -4310,7 +4788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "battery",
    "he": "סוֹלְלָה",
-   "ru": "батарея"
+   "ru": "батарея",
+   "fr": "la batterie"
   }
  },
  {
@@ -4319,7 +4798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "button",
    "he": "כַּפְתּוֹר",
-   "ru": "кнопка"
+   "ru": "кнопка",
+   "fr": "le bouton"
   }
  },
  {
@@ -4328,7 +4808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "medicine",
    "he": "תְּרוּפָה",
-   "ru": "лекарство"
+   "ru": "лекарство",
+   "fr": "le médicament"
   }
  },
  {
@@ -4337,7 +4818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pain",
    "he": "כְּאֵב",
-   "ru": "боль"
+   "ru": "боль",
+   "fr": "la douleur"
   }
  },
  {
@@ -4346,7 +4828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fever",
    "he": "חוֹם",
-   "ru": "жар"
+   "ru": "жар",
+   "fr": "la fièvre"
   }
  },
  {
@@ -4355,7 +4838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cough",
    "he": "שִׁעוּל",
-   "ru": "кашель"
+   "ru": "кашель",
+   "fr": "la toux"
   }
  },
  {
@@ -4364,7 +4848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "headache",
    "he": "כְּאֵב רֹאשׁ",
-   "ru": "головная боль"
+   "ru": "головная боль",
+   "fr": "le mal de tête"
   }
  },
  {
@@ -4373,7 +4858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bandage",
    "he": "תַּחְבּוֹשֶׁת",
-   "ru": "бинт"
+   "ru": "бинт",
+   "fr": "le pansement"
   }
  },
  {
@@ -4382,7 +4868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "healthy",
    "he": "בָּרִיא",
-   "ru": "здоровый"
+   "ru": "здоровый",
+   "fr": "en bonne santé"
   }
  },
  {
@@ -4391,7 +4878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sick",
    "he": "חוֹלֶה",
-   "ru": "больной"
+   "ru": "больной",
+   "fr": "malade"
   }
  },
  {
@@ -4400,7 +4888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "exercise",
    "he": "תַּרְגִּיל",
-   "ru": "упражнение"
+   "ru": "упражнение",
+   "fr": "l'exercice"
   }
  },
  {
@@ -4409,7 +4898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rest",
    "he": "מְנוּחָה",
-   "ru": "отдых"
+   "ru": "отдых",
+   "fr": "le repos"
   }
  },
  {
@@ -4418,7 +4908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "box",
    "he": "קוּפְסָה",
-   "ru": "коробка"
+   "ru": "коробка",
+   "fr": "la boîte"
   }
  },
  {
@@ -4427,7 +4918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "basket",
    "he": "סַל",
-   "ru": "корзина"
+   "ru": "корзина",
+   "fr": "le panier"
   }
  },
  {
@@ -4436,7 +4928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bucket",
    "he": "דְּלִי",
-   "ru": "ведро"
+   "ru": "ведро",
+   "fr": "le seau"
   }
  },
  {
@@ -4445,7 +4938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bag",
    "he": "שַׂקִּית",
-   "ru": "пакет"
+   "ru": "пакет",
+   "fr": "le sac"
   }
  },
  {
@@ -4454,7 +4948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "piece",
    "he": "חֲתִיכָה",
-   "ru": "кусок"
+   "ru": "кусок",
+   "fr": "le morceau"
   }
  },
  {
@@ -4463,7 +4958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pair",
    "he": "זוּג",
-   "ru": "пара"
+   "ru": "пара",
+   "fr": "la paire"
   }
  },
  {
@@ -4472,7 +4968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "group",
    "he": "קְבוּצָה",
-   "ru": "группа"
+   "ru": "группа",
+   "fr": "le groupe"
   }
  },
  {
@@ -4481,7 +4978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lot",
    "he": "הַרְבֵּה",
-   "ru": "много"
+   "ru": "много",
+   "fr": "beaucoup"
   }
  },
  {
@@ -4490,7 +4988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "little",
    "he": "מְעַט",
-   "ru": "мало"
+   "ru": "мало",
+   "fr": "un peu"
   }
  },
  {
@@ -4499,7 +4998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "enough",
    "he": "מַסְפִּיק",
-   "ru": "достаточно"
+   "ru": "достаточно",
+   "fr": "assez"
   }
  },
  {
@@ -4508,7 +5008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sweet",
    "he": "מָתוֹק",
-   "ru": "сладкий"
+   "ru": "сладкий",
+   "fr": "doux"
   }
  },
  {
@@ -4517,7 +5018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sour",
    "he": "חָמוּץ",
-   "ru": "кислый"
+   "ru": "кислый",
+   "fr": "acide"
   }
  },
  {
@@ -4526,7 +5028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "spicy",
    "he": "חָרִיף",
-   "ru": "острый"
+   "ru": "острый",
+   "fr": "épicé"
   }
  },
  {
@@ -4535,7 +5038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fresh",
    "he": "טָרִי",
-   "ru": "свежий"
+   "ru": "свежий",
+   "fr": "frais"
   }
  },
  {
@@ -4544,7 +5048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "soft",
    "he": "רַךְ",
-   "ru": "мягкий"
+   "ru": "мягкий",
+   "fr": "mou"
   }
  },
  {
@@ -4553,7 +5058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "loud",
    "he": "רוֹעֵשׁ",
-   "ru": "громкий"
+   "ru": "громкий",
+   "fr": "fort"
   }
  },
  {
@@ -4562,7 +5068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "quiet",
    "he": "שָׁקֵט",
-   "ru": "тихий"
+   "ru": "тихий",
+   "fr": "calme"
   }
  },
  {
@@ -4571,7 +5078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bright",
    "he": "בָּהִיר",
-   "ru": "яркий"
+   "ru": "яркий",
+   "fr": "brillant"
   }
  },
  {
@@ -4580,7 +5088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dark",
    "he": "חָשׁוּךְ",
-   "ru": "тёмный"
+   "ru": "тёмный",
+   "fr": "sombre"
   }
  },
  {
@@ -4589,7 +5098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "heavy",
    "he": "כָּבֵד",
-   "ru": "тяжёлый"
+   "ru": "тяжёлый",
+   "fr": "lourd"
   }
  },
  {
@@ -4598,7 +5108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "light",
    "he": "קַל",
-   "ru": "лёгкий"
+   "ru": "лёгкий",
+   "fr": "léger"
   }
  },
  {
@@ -4607,7 +5118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "safe",
    "he": "בָּטוּחַ",
-   "ru": "безопасный"
+   "ru": "безопасный",
+   "fr": "sûr"
   }
  },
  {
@@ -4616,7 +5128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dangerous",
    "he": "מְסוּכָּן",
-   "ru": "опасный"
+   "ru": "опасный",
+   "fr": "dangereux"
   }
  },
  {
@@ -4625,7 +5138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "important",
    "he": "חָשׁוּב",
-   "ru": "важный"
+   "ru": "важный",
+   "fr": "important"
   }
  },
  {
@@ -4634,7 +5148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "possible",
    "he": "אֶפְשָׁרִי",
-   "ru": "возможный"
+   "ru": "возможный",
+   "fr": "possible"
   }
  },
  {
@@ -4643,7 +5158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "true",
    "he": "נָכוֹן",
-   "ru": "правда"
+   "ru": "правда",
+   "fr": "vrai"
   }
  },
  {
@@ -4652,7 +5168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "false",
    "he": "שֶׁקֶר",
-   "ru": "ложь"
+   "ru": "ложь",
+   "fr": "faux"
   }
  },
  {
@@ -4661,7 +5178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "same",
    "he": "אוֹתוֹ דָּבָר",
-   "ru": "одинаковый"
+   "ru": "одинаковый",
+   "fr": "pareil"
   }
  },
  {
@@ -4670,7 +5188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "different",
    "he": "שׁוֹנֶה",
-   "ru": "другой"
+   "ru": "другой",
+   "fr": "différent"
   }
  },
  {
@@ -4679,7 +5198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ready",
    "he": "מוּכָן",
-   "ru": "готовый"
+   "ru": "готовый",
+   "fr": "prêt"
   }
  },
  {
@@ -4688,7 +5208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "penguin",
    "he": "פִּינְגְוִין",
-   "ru": "пингвин"
+   "ru": "пингвин",
+   "fr": "le pingouin"
   }
  },
  {
@@ -4697,7 +5218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "whale",
    "he": "לִוְיָתָן",
-   "ru": "кит"
+   "ru": "кит",
+   "fr": "la baleine"
   }
  },
  {
@@ -4706,7 +5228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dolphin",
    "he": "דוֹלְפִין",
-   "ru": "дельфин"
+   "ru": "дельфин",
+   "fr": "le dauphin"
   }
  },
  {
@@ -4715,7 +5238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shark",
    "he": "כָּרִישׁ",
-   "ru": "акула"
+   "ru": "акула",
+   "fr": "le requin"
   }
  },
  {
@@ -4724,7 +5248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "octopus",
    "he": "תְּמָנוּן",
-   "ru": "осьминог"
+   "ru": "осьминог",
+   "fr": "la pieuvre"
   }
  },
  {
@@ -4733,7 +5258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "parrot",
    "he": "תּוּכִּי",
-   "ru": "попугай"
+   "ru": "попугай",
+   "fr": "le perroquet"
   }
  },
  {
@@ -4742,7 +5268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "eagle",
    "he": "נֶשֶׁר",
-   "ru": "орёл"
+   "ru": "орёл",
+   "fr": "l'aigle"
   }
  },
  {
@@ -4751,7 +5278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wolf",
    "he": "זְאֵב",
-   "ru": "волк"
+   "ru": "волк",
+   "fr": "le loup"
   }
  },
  {
@@ -4760,7 +5288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "deer",
    "he": "אַיָּל",
-   "ru": "олень"
+   "ru": "олень",
+   "fr": "le cerf"
   }
  },
  {
@@ -4769,7 +5298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fox",
    "he": "שׁוּעָל",
-   "ru": "лиса"
+   "ru": "лиса",
+   "fr": "le renard"
   }
  },
  {
@@ -4778,7 +5308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "giraffe",
    "he": "גִ'ירָפָה",
-   "ru": "жираф"
+   "ru": "жираф",
+   "fr": "la girafe"
   }
  },
  {
@@ -4787,7 +5318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "zebra",
    "he": "זֶבְּרָה",
-   "ru": "зебра"
+   "ru": "зебра",
+   "fr": "le zèbre"
   }
  },
  {
@@ -4796,7 +5328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "camel",
    "he": "גָּמָל",
-   "ru": "верблюд"
+   "ru": "верблюд",
+   "fr": "le chameau"
   }
  },
  {
@@ -4805,7 +5338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hippo",
    "he": "סוּס יְאוֹר",
-   "ru": "бегемот"
+   "ru": "бегемот",
+   "fr": "l'hippopotame"
   }
  },
  {
@@ -4814,7 +5348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "crocodile",
    "he": "תַּנִּין",
-   "ru": "крокодил"
+   "ru": "крокодил",
+   "fr": "le crocodile"
   }
  },
  {
@@ -4823,7 +5358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "gorilla",
    "he": "גוֹרִילָה",
-   "ru": "горилла"
+   "ru": "горилла",
+   "fr": "le gorille"
   }
  },
  {
@@ -4832,7 +5368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "owl",
    "he": "יַנְשׁוּף",
-   "ru": "сова"
+   "ru": "сова",
+   "fr": "le hibou"
   }
  },
  {
@@ -4841,7 +5378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "spider",
    "he": "עַכָּבִישׁ",
-   "ru": "паук"
+   "ru": "паук",
+   "fr": "l'araignée"
   }
  },
  {
@@ -4850,7 +5388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "snail",
    "he": "חִלָּזוֹן",
-   "ru": "улитка"
+   "ru": "улитка",
+   "fr": "l'escargot"
   }
  },
  {
@@ -4859,7 +5398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "worm",
    "he": "תּוֹלַעַת",
-   "ru": "червяк"
+   "ru": "червяк",
+   "fr": "le ver"
   }
  },
  {
@@ -4868,7 +5408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mango",
    "he": "מָנְגוֹ",
-   "ru": "манго"
+   "ru": "манго",
+   "fr": "la mangue"
   }
  },
  {
@@ -4877,7 +5418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pineapple",
    "he": "אֲנָנָס",
-   "ru": "ананас"
+   "ru": "ананас",
+   "fr": "l'ananas"
   }
  },
  {
@@ -4886,7 +5428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cherry",
    "he": "דוּבְדְּבָן",
-   "ru": "вишня"
+   "ru": "вишня",
+   "fr": "la cerise"
   }
  },
  {
@@ -4895,7 +5438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "coconut",
    "he": "קוֹקוֹס",
-   "ru": "кокос"
+   "ru": "кокос",
+   "fr": "la noix de coco"
   }
  },
  {
@@ -4904,7 +5448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pear",
    "he": "אַגָּס",
-   "ru": "груша"
+   "ru": "груша",
+   "fr": "la poire"
   }
  },
  {
@@ -4913,7 +5458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "avocado",
    "he": "אָבוֹקָדוֹ",
-   "ru": "авокадо"
+   "ru": "авокадо",
+   "fr": "l'avocat"
   }
  },
  {
@@ -4922,7 +5468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "corn",
    "he": "תִּירָס",
-   "ru": "кукуруза"
+   "ru": "кукуруза",
+   "fr": "le maïs"
   }
  },
  {
@@ -4931,7 +5478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pepper",
    "he": "פִּלְפֵּל",
-   "ru": "перец"
+   "ru": "перец",
+   "fr": "le poivre"
   }
  },
  {
@@ -4940,7 +5488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "garlic",
    "he": "שׁוּם",
-   "ru": "чеснок"
+   "ru": "чеснок",
+   "fr": "l'ail"
   }
  },
  {
@@ -4949,7 +5498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lettuce",
    "he": "חַסָּה",
-   "ru": "салат"
+   "ru": "салат",
+   "fr": "la laitue"
   }
  },
  {
@@ -4958,7 +5508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mushroom",
    "he": "פִּטְרִיָּה",
-   "ru": "гриб"
+   "ru": "гриб",
+   "fr": "le champignon"
   }
  },
  {
@@ -4967,7 +5518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bean",
    "he": "שְׁעוּעִית",
-   "ru": "фасоль"
+   "ru": "фасоль",
+   "fr": "le haricot"
   }
  },
  {
@@ -4976,7 +5528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pea",
    "he": "אֲפוּנָה",
-   "ru": "горох"
+   "ru": "горох",
+   "fr": "le petit pois"
   }
  },
  {
@@ -4985,7 +5538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "olive",
    "he": "זַיִת",
-   "ru": "оливка"
+   "ru": "оливка",
+   "fr": "l'olive"
   }
  },
  {
@@ -4994,7 +5548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "nut",
    "he": "אֱגוֹז",
-   "ru": "орех"
+   "ru": "орех",
+   "fr": "la noix"
   }
  },
  {
@@ -5003,7 +5558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "honey",
    "he": "דְּבַשׁ",
-   "ru": "мёд"
+   "ru": "мёд",
+   "fr": "le miel"
   }
  },
  {
@@ -5012,7 +5568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "flour",
    "he": "קֶמַח",
-   "ru": "мука"
+   "ru": "мука",
+   "fr": "la farine"
   }
  },
  {
@@ -5021,7 +5578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "chocolate",
    "he": "שׁוֹקוֹלָד",
-   "ru": "шоколад"
+   "ru": "шоколад",
+   "fr": "le chocolat"
   }
  },
  {
@@ -5030,7 +5588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pizza",
    "he": "פִּיצָה",
-   "ru": "пицца"
+   "ru": "пицца",
+   "fr": "la pizza"
   }
  },
  {
@@ -5039,7 +5598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sandwich",
    "he": "כָּרִיךְ",
-   "ru": "бутерброд"
+   "ru": "бутерброд",
+   "fr": "le sandwich"
   }
  },
  {
@@ -5048,7 +5608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "breakfast",
    "he": "אֲרוּחַת בּוֹקֶר",
-   "ru": "завтрак"
+   "ru": "завтрак",
+   "fr": "le petit-déjeuner"
   }
  },
  {
@@ -5057,7 +5618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lunch",
    "he": "אֲרוּחַת צָהֳרַיִם",
-   "ru": "обед"
+   "ru": "обед",
+   "fr": "le déjeuner"
   }
  },
  {
@@ -5066,7 +5628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dinner",
    "he": "אֲרוּחַת עֶרֶב",
-   "ru": "ужин"
+   "ru": "ужин",
+   "fr": "le dîner"
   }
  },
  {
@@ -5075,7 +5638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "snack",
    "he": "חֲטִיף",
-   "ru": "перекус"
+   "ru": "перекус",
+   "fr": "le goûter"
   }
  },
  {
@@ -5084,7 +5648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "recipe",
    "he": "מַתְכּוֹן",
-   "ru": "рецепт"
+   "ru": "рецепт",
+   "fr": "la recette"
   }
  },
  {
@@ -5093,7 +5658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "taste",
    "he": "טַעַם",
-   "ru": "вкус"
+   "ru": "вкус",
+   "fr": "le goût"
   }
  },
  {
@@ -5102,7 +5668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "smell",
    "he": "רֵיחַ",
-   "ru": "запах"
+   "ru": "запах",
+   "fr": "l'odeur"
   }
  },
  {
@@ -5111,7 +5678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hungry",
    "he": "רָעֵב",
-   "ru": "голодный"
+   "ru": "голодный",
+   "fr": "affamé"
   }
  },
  {
@@ -5120,7 +5688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "delicious",
    "he": "טָעִים",
-   "ru": "вкусный"
+   "ru": "вкусный",
+   "fr": "délicieux"
   }
  },
  {
@@ -5129,7 +5698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "menu",
    "he": "תַּפְרִיט",
-   "ru": "меню"
+   "ru": "меню",
+   "fr": "le menu"
   }
  },
  {
@@ -5138,7 +5708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bedroom",
    "he": "חֶדֶר שֵׁנָה",
-   "ru": "спальня"
+   "ru": "спальня",
+   "fr": "la chambre à coucher"
   }
  },
  {
@@ -5147,7 +5718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bathroom",
    "he": "חֶדֶר אַמְבַּטְיָה",
-   "ru": "ванная"
+   "ru": "ванная",
+   "fr": "la salle de bain"
   }
  },
  {
@@ -5156,7 +5728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "living room",
    "he": "סָלוֹן",
-   "ru": "гостиная"
+   "ru": "гостиная",
+   "fr": "le salon"
   }
  },
  {
@@ -5165,7 +5738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "roof",
    "he": "גַּג",
-   "ru": "крыша"
+   "ru": "крыша",
+   "fr": "le toit"
   }
  },
  {
@@ -5174,7 +5748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "stairs",
    "he": "מַדְרֵגוֹת",
-   "ru": "лестница"
+   "ru": "лестница",
+   "fr": "l'escalier"
   }
  },
  {
@@ -5183,7 +5758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "balcony",
    "he": "מִרְפֶּסֶת",
-   "ru": "балкон"
+   "ru": "балкон",
+   "fr": "le balcon"
   }
  },
  {
@@ -5192,7 +5768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fence",
    "he": "גָּדֵר",
-   "ru": "забор"
+   "ru": "забор",
+   "fr": "la clôture"
   }
  },
  {
@@ -5201,7 +5778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "garage",
    "he": "מוּסָךְ",
-   "ru": "гараж"
+   "ru": "гараж",
+   "fr": "le garage"
   }
  },
  {
@@ -5210,7 +5788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "carpet",
    "he": "שָׁטִיחַ",
-   "ru": "ковёр"
+   "ru": "ковёр",
+   "fr": "le tapis"
   }
  },
  {
@@ -5219,7 +5798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "curtain",
    "he": "וִילוֹן",
-   "ru": "штора"
+   "ru": "штора",
+   "fr": "le rideau"
   }
  },
  {
@@ -5228,7 +5808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "towel",
    "he": "מַגֶּבֶת",
-   "ru": "полотенце"
+   "ru": "полотенце",
+   "fr": "la serviette"
   }
  },
  {
@@ -5237,7 +5818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "blanket",
    "he": "שְׂמִיכָה",
-   "ru": "одеяло"
+   "ru": "одеяло",
+   "fr": "la couverture"
   }
  },
  {
@@ -5246,7 +5828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pillow",
    "he": "כָּרִית",
-   "ru": "подушка"
+   "ru": "подушка",
+   "fr": "l'oreiller"
   }
  },
  {
@@ -5255,7 +5838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shower",
    "he": "מִקְלַחַת",
-   "ru": "душ"
+   "ru": "душ",
+   "fr": "la douche"
   }
  },
  {
@@ -5264,7 +5848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sink",
    "he": "כִּיּוֹר",
-   "ru": "раковина"
+   "ru": "раковина",
+   "fr": "l'évier"
   }
  },
  {
@@ -5273,7 +5858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "toilet",
    "he": "שֵׁרוּתִים",
-   "ru": "туалет"
+   "ru": "туалет",
+   "fr": "les toilettes"
   }
  },
  {
@@ -5282,7 +5868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shelf",
    "he": "מָדָף",
-   "ru": "полка"
+   "ru": "полка",
+   "fr": "l'étagère"
   }
  },
  {
@@ -5291,7 +5878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "drawer",
    "he": "מְגֵרָה",
-   "ru": "ящик"
+   "ru": "ящик",
+   "fr": "le tiroir"
   }
  },
  {
@@ -5300,7 +5888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "closet",
    "he": "אָרוֹן",
-   "ru": "шкаф"
+   "ru": "шкаф",
+   "fr": "l'armoire"
   }
  },
  {
@@ -5309,7 +5898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "couch",
    "he": "סַפָּה",
-   "ru": "диван"
+   "ru": "диван",
+   "fr": "le canapé"
   }
  },
  {
@@ -5318,7 +5908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "umbrella",
    "he": "מִטְרִיָּה",
-   "ru": "зонт"
+   "ru": "зонт",
+   "fr": "le parapluie"
   }
  },
  {
@@ -5327,7 +5918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "belt",
    "he": "חֲגוֹרָה",
-   "ru": "ремень"
+   "ru": "ремень",
+   "fr": "la ceinture"
   }
  },
  {
@@ -5336,7 +5928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "scarf",
    "he": "צָעִיף",
-   "ru": "шарф"
+   "ru": "шарф",
+   "fr": "l'écharpe"
   }
  },
  {
@@ -5345,7 +5938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "gloves",
    "he": "כְּפָפוֹת",
-   "ru": "перчатки"
+   "ru": "перчатки",
+   "fr": "les gants"
   }
  },
  {
@@ -5354,7 +5948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "boots",
    "he": "מַגָּפַיִם",
-   "ru": "сапоги"
+   "ru": "сапоги",
+   "fr": "les bottes"
   }
  },
  {
@@ -5363,7 +5958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "uniform",
    "he": "מַדִּים",
-   "ru": "форма"
+   "ru": "форма",
+   "fr": "l'uniforme"
   }
  },
  {
@@ -5372,7 +5968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pocket",
    "he": "כִּיס",
-   "ru": "карман"
+   "ru": "карман",
+   "fr": "la poche"
   }
  },
  {
@@ -5381,7 +5978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "button",
    "he": "כַּפְתּוֹר",
-   "ru": "пуговица"
+   "ru": "пуговица",
+   "fr": "le bouton"
   }
  },
  {
@@ -5390,7 +5988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "zipper",
    "he": "רוֹכְסָן",
-   "ru": "молния"
+   "ru": "молния",
+   "fr": "la fermeture éclair"
   }
  },
  {
@@ -5399,7 +5998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "jewelry",
    "he": "תַּכְשִׁיטִים",
-   "ru": "украшения"
+   "ru": "украшения",
+   "fr": "les bijoux"
   }
  },
  {
@@ -5408,7 +6008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ring",
    "he": "טַבַּעַת",
-   "ru": "кольцо"
+   "ru": "кольцо",
+   "fr": "la bague"
   }
  },
  {
@@ -5417,7 +6018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "necklace",
    "he": "שַׁרְשֶׁרֶת",
-   "ru": "ожерелье"
+   "ru": "ожерелье",
+   "fr": "le collier"
   }
  },
  {
@@ -5426,7 +6028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "crown",
    "he": "כֶּתֶר",
-   "ru": "корона"
+   "ru": "корона",
+   "fr": "la couronne"
   }
  },
  {
@@ -5435,7 +6038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "brush",
    "he": "מִבְרֶשֶׁת",
-   "ru": "щётка"
+   "ru": "щётка",
+   "fr": "la brosse"
   }
  },
  {
@@ -5444,7 +6048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "comb",
    "he": "מַסְרֵק",
-   "ru": "расчёска"
+   "ru": "расчёска",
+   "fr": "le peigne"
   }
  },
  {
@@ -5453,7 +6058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "toothbrush",
    "he": "מִבְרֶשֶׁת שִׁנַּיִם",
-   "ru": "зубная щётка"
+   "ru": "зубная щётка",
+   "fr": "la brosse à dents"
   }
  },
  {
@@ -5462,7 +6068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "toothpaste",
    "he": "מִשְׁחַת שִׁנַּיִם",
-   "ru": "зубная паста"
+   "ru": "зубная паста",
+   "fr": "le dentifrice"
   }
  },
  {
@@ -5471,7 +6078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shampoo",
    "he": "שַׁמְפּוּ",
-   "ru": "шампунь"
+   "ru": "шампунь",
+   "fr": "le shampooing"
   }
  },
  {
@@ -5480,7 +6088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "scissors",
    "he": "מִסְפָּרַיִם",
-   "ru": "ножницы"
+   "ru": "ножницы",
+   "fr": "les ciseaux"
   }
  },
  {
@@ -5489,7 +6098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "needle",
    "he": "מַחַט",
-   "ru": "игла"
+   "ru": "игла",
+   "fr": "l'aiguille"
   }
  },
  {
@@ -5498,7 +6108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "exam",
    "he": "מִבְחָן",
-   "ru": "экзамен"
+   "ru": "экзамен",
+   "fr": "l'examen"
   }
  },
  {
@@ -5507,7 +6118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "question",
    "he": "שְׁאֵלָה",
-   "ru": "вопрос"
+   "ru": "вопрос",
+   "fr": "la question"
   }
  },
  {
@@ -5516,7 +6128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "answer",
    "he": "תְּשׁוּבָה",
-   "ru": "ответ"
+   "ru": "ответ",
+   "fr": "la réponse"
   }
  },
  {
@@ -5525,7 +6138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mistake",
    "he": "טָעוּת",
-   "ru": "ошибка"
+   "ru": "ошибка",
+   "fr": "l'erreur"
   }
  },
  {
@@ -5534,7 +6148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "grade",
    "he": "צִיּוּן",
-   "ru": "оценка"
+   "ru": "оценка",
+   "fr": "la note"
   }
  },
  {
@@ -5543,7 +6158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dictionary",
    "he": "מִלּוֹן",
-   "ru": "словарь"
+   "ru": "словарь",
+   "fr": "le dictionnaire"
   }
  },
  {
@@ -5552,7 +6168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sentence",
    "he": "מִשְׁפָּט",
-   "ru": "предложение"
+   "ru": "предложение",
+   "fr": "la phrase"
   }
  },
  {
@@ -5561,7 +6178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "page",
    "he": "עַמּוּד",
-   "ru": "страница"
+   "ru": "страница",
+   "fr": "la page"
   }
  },
  {
@@ -5570,7 +6188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "chapter",
    "he": "פֶּרֶק",
-   "ru": "глава"
+   "ru": "глава",
+   "fr": "le chapitre"
   }
  },
  {
@@ -5579,7 +6198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "library",
    "he": "סִפְרִיָּה",
-   "ru": "библиотека"
+   "ru": "библиотека",
+   "fr": "la bibliothèque"
   }
  },
  {
@@ -5588,7 +6208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "science",
    "he": "מַדָּע",
-   "ru": "наука"
+   "ru": "наука",
+   "fr": "la science"
   }
  },
  {
@@ -5597,7 +6218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "math",
    "he": "חֶשְׁבּוֹן",
-   "ru": "математика"
+   "ru": "математика",
+   "fr": "les mathématiques"
   }
  },
  {
@@ -5606,7 +6228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "history",
    "he": "הִיסְטוֹרְיָה",
-   "ru": "история"
+   "ru": "история",
+   "fr": "l'histoire"
   }
  },
  {
@@ -5615,7 +6238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "geography",
    "he": "גֵּאוֹגְרָפְיָה",
-   "ru": "география"
+   "ru": "география",
+   "fr": "la géographie"
   }
  },
  {
@@ -5624,7 +6248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "art",
    "he": "אָמָּנוּת",
-   "ru": "искусство"
+   "ru": "искусство",
+   "fr": "l'art"
   }
  },
  {
@@ -5633,7 +6258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sports",
    "he": "סְפּוֹרְט",
-   "ru": "спорт"
+   "ru": "спорт",
+   "fr": "le sport"
   }
  },
  {
@@ -5642,7 +6268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "recess",
    "he": "הַפְסָקָה",
-   "ru": "перемена"
+   "ru": "перемена",
+   "fr": "la récréation"
   }
  },
  {
@@ -5651,7 +6278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "principal",
    "he": "מְנַהֵל",
-   "ru": "директор"
+   "ru": "директор",
+   "fr": "le directeur"
   }
  },
  {
@@ -5660,7 +6288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "blackboard",
    "he": "לוּחַ",
-   "ru": "доска"
+   "ru": "доска",
+   "fr": "le tableau"
   }
  },
  {
@@ -5669,7 +6298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "chalk",
    "he": "גִּיר",
-   "ru": "мел"
+   "ru": "мел",
+   "fr": "la craie"
   }
  },
  {
@@ -5678,7 +6308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lake",
    "he": "אֲגַם",
-   "ru": "озеро"
+   "ru": "озеро",
+   "fr": "le lac"
   }
  },
  {
@@ -5687,7 +6318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "island",
    "he": "אִי",
-   "ru": "остров"
+   "ru": "остров",
+   "fr": "l'île"
   }
  },
  {
@@ -5696,7 +6328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "desert",
    "he": "מִדְבָּר",
-   "ru": "пустыня"
+   "ru": "пустыня",
+   "fr": "le désert"
   }
  },
  {
@@ -5705,7 +6338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "jungle",
    "he": "גוּנְגֶל",
-   "ru": "джунгли"
+   "ru": "джунгли",
+   "fr": "la jungle"
   }
  },
  {
@@ -5714,7 +6348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "valley",
    "he": "עֵמֶק",
-   "ru": "долина"
+   "ru": "долина",
+   "fr": "la vallée"
   }
  },
  {
@@ -5723,7 +6358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cave",
    "he": "מְעָרָה",
-   "ru": "пещера"
+   "ru": "пещера",
+   "fr": "la grotte"
   }
  },
  {
@@ -5732,7 +6368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "volcano",
    "he": "הַר גַּעַשׁ",
-   "ru": "вулкан"
+   "ru": "вулкан",
+   "fr": "le volcan"
   }
  },
  {
@@ -5741,7 +6378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ocean",
    "he": "אוֹקְיָנוּס",
-   "ru": "океан"
+   "ru": "океан",
+   "fr": "l'océan"
   }
  },
  {
@@ -5750,7 +6388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "waterfall",
    "he": "מַפָּל",
-   "ru": "водопад"
+   "ru": "водопад",
+   "fr": "la cascade"
   }
  },
  {
@@ -5759,7 +6398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "field",
    "he": "שָׂדֶה",
-   "ru": "поле"
+   "ru": "поле",
+   "fr": "le champ"
   }
  },
  {
@@ -5768,7 +6408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "plant",
    "he": "צֶמַח",
-   "ru": "растение"
+   "ru": "растение",
+   "fr": "la plante"
   }
  },
  {
@@ -5777,7 +6418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "leaf",
    "he": "עָלֶה",
-   "ru": "лист"
+   "ru": "лист",
+   "fr": "la feuille"
   }
  },
  {
@@ -5786,7 +6428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "branch",
    "he": "עָנָף",
-   "ru": "ветка"
+   "ru": "ветка",
+   "fr": "la branche"
   }
  },
  {
@@ -5795,7 +6438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "root",
    "he": "שׁוֹרֶשׁ",
-   "ru": "корень"
+   "ru": "корень",
+   "fr": "la racine"
   }
  },
  {
@@ -5804,7 +6448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "seed",
    "he": "זֶרַע",
-   "ru": "семя"
+   "ru": "семя",
+   "fr": "la graine"
   }
  },
  {
@@ -5813,7 +6458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "soil",
    "he": "אֲדָמָה",
-   "ru": "почва"
+   "ru": "почва",
+   "fr": "la terre"
   }
  },
  {
@@ -5822,7 +6468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pond",
    "he": "בְּרֵכָה",
-   "ru": "пруд"
+   "ru": "пруд",
+   "fr": "l'étang"
   }
  },
  {
@@ -5831,7 +6478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "nest",
    "he": "קֵן",
-   "ru": "гнездо"
+   "ru": "гнездо",
+   "fr": "le nid"
   }
  },
  {
@@ -5840,7 +6488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wave",
    "he": "גַּל",
-   "ru": "волна"
+   "ru": "волна",
+   "fr": "la vague"
   }
  },
  {
@@ -5849,7 +6498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sunset",
    "he": "שְׁקִיעָה",
-   "ru": "закат"
+   "ru": "закат",
+   "fr": "le coucher de soleil"
   }
  },
  {
@@ -5858,7 +6508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "climb",
    "he": "לְטַפֵּס",
-   "ru": "лазить"
+   "ru": "лазить",
+   "fr": "grimper"
   }
  },
  {
@@ -5867,7 +6518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shout",
    "he": "לִצְעוֹק",
-   "ru": "кричать"
+   "ru": "кричать",
+   "fr": "crier"
   }
  },
  {
@@ -5876,7 +6528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "whisper",
    "he": "לִלְחוֹשׁ",
-   "ru": "шептать"
+   "ru": "шептать",
+   "fr": "chuchoter"
   }
  },
  {
@@ -5885,7 +6538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hide",
    "he": "לְהִסְתַּתֵּר",
-   "ru": "прятаться"
+   "ru": "прятаться",
+   "fr": "se cacher"
   }
  },
  {
@@ -5894,7 +6548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "search",
    "he": "לְחַפֵּשׂ",
-   "ru": "искать"
+   "ru": "искать",
+   "fr": "chercher"
   }
  },
  {
@@ -5903,7 +6558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "choose",
    "he": "לִבְחוֹר",
-   "ru": "выбирать"
+   "ru": "выбирать",
+   "fr": "choisir"
   }
  },
  {
@@ -5912,7 +6568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "count",
    "he": "לִסְפּוֹר",
-   "ru": "считать"
+   "ru": "считать",
+   "fr": "compter"
   }
  },
  {
@@ -5921,7 +6578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "measure",
    "he": "לִמְדּוֹד",
-   "ru": "измерять"
+   "ru": "измерять",
+   "fr": "mesurer"
   }
  },
  {
@@ -5930,7 +6588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "paint",
    "he": "לִצְבּוֹעַ",
-   "ru": "красить"
+   "ru": "красить",
+   "fr": "peindre"
   }
  },
  {
@@ -5939,7 +6598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "plant",
    "he": "לִשְׁתּוֹל",
-   "ru": "сажать"
+   "ru": "сажать",
+   "fr": "planter"
   }
  },
  {
@@ -5948,7 +6608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dig",
    "he": "לַחְפּוֹר",
-   "ru": "копать"
+   "ru": "копать",
+   "fr": "creuser"
   }
  },
  {
@@ -5957,7 +6618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fill",
    "he": "לְמַלֵּא",
-   "ru": "наполнять"
+   "ru": "наполнять",
+   "fr": "remplir"
   }
  },
  {
@@ -5966,7 +6628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pour",
    "he": "לִשְׁפּוֹךְ",
-   "ru": "наливать"
+   "ru": "наливать",
+   "fr": "verser"
   }
  },
  {
@@ -5975,7 +6638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mix",
    "he": "לְעַרְבֵּב",
-   "ru": "смешивать"
+   "ru": "смешивать",
+   "fr": "mélanger"
   }
  },
  {
@@ -5984,7 +6648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "taste",
    "he": "לִטְעוֹם",
-   "ru": "пробовать"
+   "ru": "пробовать",
+   "fr": "goûter"
   }
  },
  {
@@ -5993,7 +6658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "touch",
    "he": "לָגַעַת",
-   "ru": "трогать"
+   "ru": "трогать",
+   "fr": "toucher"
   }
  },
  {
@@ -6002,7 +6668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "smell",
    "he": "לְהָרִיחַ",
-   "ru": "нюхать"
+   "ru": "нюхать",
+   "fr": "sentir"
   }
  },
  {
@@ -6011,7 +6678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hear",
    "he": "לִשְׁמוֹעַ",
-   "ru": "слышать"
+   "ru": "слышать",
+   "fr": "entendre"
   }
  },
  {
@@ -6020,7 +6688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wake up",
    "he": "לְהִתְעוֹרֵר",
-   "ru": "просыпаться"
+   "ru": "просыпаться",
+   "fr": "se réveiller"
   }
  },
  {
@@ -6029,7 +6698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fall asleep",
    "he": "לְהֵרָדֵם",
-   "ru": "засыпать"
+   "ru": "засыпать",
+   "fr": "s'endormir"
   }
  },
  {
@@ -6038,7 +6708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "remember",
    "he": "לִזְכּוֹר",
-   "ru": "помнить"
+   "ru": "помнить",
+   "fr": "se souvenir"
   }
  },
  {
@@ -6047,7 +6718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "forget",
    "he": "לִשְׁכּוֹחַ",
-   "ru": "забывать"
+   "ru": "забывать",
+   "fr": "oublier"
   }
  },
  {
@@ -6056,7 +6728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "understand",
    "he": "לְהָבִין",
-   "ru": "понимать"
+   "ru": "понимать",
+   "fr": "comprendre"
   }
  },
  {
@@ -6065,7 +6738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "explain",
    "he": "לְהַסְבִּיר",
-   "ru": "объяснять"
+   "ru": "объяснять",
+   "fr": "expliquer"
   }
  },
  {
@@ -6074,7 +6748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "promise",
    "he": "לְהַבְטִיחַ",
-   "ru": "обещать"
+   "ru": "обещать",
+   "fr": "promettre"
   }
  },
  {
@@ -6083,7 +6758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "believe",
    "he": "לְהַאֲמִין",
-   "ru": "верить"
+   "ru": "верить",
+   "fr": "croire"
   }
  },
  {
@@ -6092,7 +6768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "agree",
    "he": "לְהַסְכִּים",
-   "ru": "соглашаться"
+   "ru": "соглашаться",
+   "fr": "être d'accord"
   }
  },
  {
@@ -6101,7 +6778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "decide",
    "he": "לְהַחְלִיט",
-   "ru": "решать"
+   "ru": "решать",
+   "fr": "décider"
   }
  },
  {
@@ -6110,7 +6788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "try",
    "he": "לְנַסּוֹת",
-   "ru": "пытаться"
+   "ru": "пытаться",
+   "fr": "essayer"
   }
  },
  {
@@ -6119,7 +6798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "succeed",
    "he": "לְהַצְלִיחַ",
-   "ru": "удаваться"
+   "ru": "удаваться",
+   "fr": "réussir"
   }
  },
  {
@@ -6128,7 +6808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fail",
    "he": "לְהִכָּשֵׁל",
-   "ru": "провалиться"
+   "ru": "провалиться",
+   "fr": "échouer"
   }
  },
  {
@@ -6137,7 +6818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "begin",
    "he": "לְהַתְחִיל",
-   "ru": "начинать"
+   "ru": "начинать",
+   "fr": "commencer"
   }
  },
  {
@@ -6146,7 +6828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "finish",
    "he": "לְסַיֵּם",
-   "ru": "заканчивать"
+   "ru": "заканчивать",
+   "fr": "finir"
   }
  },
  {
@@ -6155,7 +6838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "continue",
    "he": "לְהַמְשִׁיךְ",
-   "ru": "продолжать"
+   "ru": "продолжать",
+   "fr": "continuer"
   }
  },
  {
@@ -6164,7 +6848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "stop",
    "he": "לַעֲצוֹר",
-   "ru": "останавливать"
+   "ru": "останавливать",
+   "fr": "arrêter"
   }
  },
  {
@@ -6173,7 +6858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "return",
    "he": "לַחֲזוֹר",
-   "ru": "возвращаться"
+   "ru": "возвращаться",
+   "fr": "revenir"
   }
  },
  {
@@ -6182,7 +6868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "arrive",
    "he": "לְהַגִּיעַ",
-   "ru": "прибывать"
+   "ru": "прибывать",
+   "fr": "arriver"
   }
  },
  {
@@ -6191,7 +6878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "leave",
    "he": "לַעֲזוֹב",
-   "ru": "уходить"
+   "ru": "уходить",
+   "fr": "partir"
   }
  },
  {
@@ -6200,7 +6888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "enter",
    "he": "לְהִכָּנֵס",
-   "ru": "входить"
+   "ru": "входить",
+   "fr": "entrer"
   }
  },
  {
@@ -6209,7 +6898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "exit",
    "he": "לָצֵאת",
-   "ru": "выходить"
+   "ru": "выходить",
+   "fr": "sortir"
   }
  },
  {
@@ -6218,7 +6908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wide",
    "he": "רָחָב",
-   "ru": "широкий"
+   "ru": "широкий",
+   "fr": "large"
   }
  },
  {
@@ -6227,7 +6918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "narrow",
    "he": "צַר",
-   "ru": "узкий"
+   "ru": "узкий",
+   "fr": "étroit"
   }
  },
  {
@@ -6236,7 +6928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "deep",
    "he": "עָמוֹק",
-   "ru": "глубокий"
+   "ru": "глубокий",
+   "fr": "profond"
   }
  },
  {
@@ -6245,7 +6938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shallow",
    "he": "רָדוּד",
-   "ru": "мелкий"
+   "ru": "мелкий",
+   "fr": "peu profond"
   }
  },
  {
@@ -6254,7 +6948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "round",
    "he": "עָגוֹל",
-   "ru": "круглый"
+   "ru": "круглый",
+   "fr": "rond"
   }
  },
  {
@@ -6263,7 +6958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "straight",
    "he": "יָשָׁר",
-   "ru": "прямой"
+   "ru": "прямой",
+   "fr": "droit"
   }
  },
  {
@@ -6272,7 +6968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sharp",
    "he": "חַד",
-   "ru": "острый"
+   "ru": "острый",
+   "fr": "pointu"
   }
  },
  {
@@ -6281,7 +6978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "smooth",
    "he": "חָלָק",
-   "ru": "гладкий"
+   "ru": "гладкий",
+   "fr": "lisse"
   }
  },
  {
@@ -6290,7 +6988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rough",
    "he": "מְחוּסְפָּס",
-   "ru": "шершавый"
+   "ru": "шершавый",
+   "fr": "rugueux"
   }
  },
  {
@@ -6299,7 +6998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "flat",
    "he": "שָׁטוּחַ",
-   "ru": "плоский"
+   "ru": "плоский",
+   "fr": "plat"
   }
  },
  {
@@ -6308,7 +7008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "loose",
    "he": "רָפוּי",
-   "ru": "свободный"
+   "ru": "свободный",
+   "fr": "desserré"
   }
  },
  {
@@ -6317,7 +7018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tight",
    "he": "הָדוּק",
-   "ru": "тугой"
+   "ru": "тугой",
+   "fr": "serré"
   }
  },
  {
@@ -6326,7 +7028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wet",
    "he": "רָטוֹב",
-   "ru": "мокрый"
+   "ru": "мокрый",
+   "fr": "mouillé"
   }
  },
  {
@@ -6335,7 +7038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "frozen",
    "he": "קָפוּא",
-   "ru": "замороженный"
+   "ru": "замороженный",
+   "fr": "gelé"
   }
  },
  {
@@ -6344,7 +7048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "raw",
    "he": "נָא",
-   "ru": "сырой"
+   "ru": "сырой",
+   "fr": "cru"
   }
  },
  {
@@ -6353,7 +7058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ripe",
    "he": "בָּשֵׁל",
-   "ru": "спелый"
+   "ru": "спелый",
+   "fr": "mûr"
   }
  },
  {
@@ -6362,7 +7068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rotten",
    "he": "רָקוּב",
-   "ru": "гнилой"
+   "ru": "гнилой",
+   "fr": "pourri"
   }
  },
  {
@@ -6371,7 +7078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "whole",
    "he": "שָׁלֵם",
-   "ru": "целый"
+   "ru": "целый",
+   "fr": "entier"
   }
  },
  {
@@ -6380,7 +7088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "broken",
    "he": "שָׁבוּר",
-   "ru": "сломанный"
+   "ru": "сломанный",
+   "fr": "cassé"
   }
  },
  {
@@ -6389,7 +7098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "correct",
    "he": "נָכוֹן",
-   "ru": "правильный"
+   "ru": "правильный",
+   "fr": "correct"
   }
  },
  {
@@ -6398,7 +7108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wrong",
    "he": "לֹא נָכוֹן",
-   "ru": "неправильный"
+   "ru": "неправильный",
+   "fr": "faux"
   }
  },
  {
@@ -6407,7 +7118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "polite",
    "he": "מְנוּמָּס",
-   "ru": "вежливый"
+   "ru": "вежливый",
+   "fr": "poli"
   }
  },
  {
@@ -6416,7 +7128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rude",
    "he": "גַּס",
-   "ru": "грубый"
+   "ru": "грубый",
+   "fr": "impoli"
   }
  },
  {
@@ -6425,7 +7138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "kind",
    "he": "נֶחְמָד",
-   "ru": "добрый"
+   "ru": "добрый",
+   "fr": "gentil"
   }
  },
  {
@@ -6434,7 +7148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cruel",
    "he": "אַכְזָרִי",
-   "ru": "жестокий"
+   "ru": "жестокий",
+   "fr": "cruel"
   }
  },
  {
@@ -6443,7 +7158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "honest",
    "he": "יָשָׁר",
-   "ru": "честный"
+   "ru": "честный",
+   "fr": "honnête"
   }
  },
  {
@@ -6452,7 +7168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "clever",
    "he": "פִּקֵּחַ",
-   "ru": "умный"
+   "ru": "умный",
+   "fr": "intelligent"
   }
  },
  {
@@ -6461,7 +7178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "silly",
    "he": "מְטוּפָּשׁ",
-   "ru": "глупый"
+   "ru": "глупый",
+   "fr": "bête"
   }
  },
  {
@@ -6470,7 +7188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "serious",
    "he": "רְצִינִי",
-   "ru": "серьёзный"
+   "ru": "серьёзный",
+   "fr": "sérieux"
   }
  },
  {
@@ -6479,7 +7198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "funny",
    "he": "מַצְחִיק",
-   "ru": "смешной"
+   "ru": "смешной",
+   "fr": "drôle"
   }
  },
  {
@@ -6488,7 +7208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "busy",
    "he": "עָסוּק",
-   "ru": "занятый"
+   "ru": "занятый",
+   "fr": "occupé"
   }
  },
  {
@@ -6497,7 +7218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "free",
    "he": "חוֹפְשִׁי",
-   "ru": "свободный"
+   "ru": "свободный",
+   "fr": "libre"
   }
  },
  {
@@ -6506,7 +7228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "alone",
    "he": "לְבַד",
-   "ru": "один"
+   "ru": "один",
+   "fr": "seul"
   }
  },
  {
@@ -6515,7 +7238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "together",
    "he": "בְּיַחַד",
-   "ru": "вместе"
+   "ru": "вместе",
+   "fr": "ensemble"
   }
  },
  {
@@ -6524,7 +7248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "early",
    "he": "מוּקְדָם",
-   "ru": "рано"
+   "ru": "рано",
+   "fr": "tôt"
   }
  },
  {
@@ -6533,7 +7258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "late",
    "he": "מְאוּחָר",
-   "ru": "поздно"
+   "ru": "поздно",
+   "fr": "tard"
   }
  },
  {
@@ -6542,7 +7268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "loud",
    "he": "רוֹעֵשׁ",
-   "ru": "громкий"
+   "ru": "громкий",
+   "fr": "bruyant"
   }
  },
  {
@@ -6551,7 +7278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "silent",
    "he": "דּוֹמֵם",
-   "ru": "молчаливый"
+   "ru": "молчаливый",
+   "fr": "silencieux"
   }
  },
  {
@@ -6560,7 +7288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "alive",
    "he": "חַי",
-   "ru": "живой"
+   "ru": "живой",
+   "fr": "vivant"
   }
  },
  {
@@ -6569,7 +7298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dead",
    "he": "מֵת",
-   "ru": "мёртвый"
+   "ru": "мёртвый",
+   "fr": "mort"
   }
  },
  {
@@ -6578,7 +7308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "village",
    "he": "כְּפָר",
-   "ru": "деревня"
+   "ru": "деревня",
+   "fr": "le village"
   }
  },
  {
@@ -6587,7 +7318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "town",
    "he": "עֲיָרָה",
-   "ru": "городок"
+   "ru": "городок",
+   "fr": "la ville"
   }
  },
  {
@@ -6596,7 +7328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "market",
    "he": "שׁוּק",
-   "ru": "рынок"
+   "ru": "рынок",
+   "fr": "le marché"
   }
  },
  {
@@ -6605,7 +7338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bank",
    "he": "בַּנְק",
-   "ru": "банк"
+   "ru": "банк",
+   "fr": "la banque"
   }
  },
  {
@@ -6614,7 +7348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "post office",
    "he": "דוֹאַר",
-   "ru": "почта"
+   "ru": "почта",
+   "fr": "la poste"
   }
  },
  {
@@ -6623,7 +7358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pharmacy",
    "he": "בֵּית מִרְקַחַת",
-   "ru": "аптека"
+   "ru": "аптека",
+   "fr": "la pharmacie"
   }
  },
  {
@@ -6632,7 +7368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "police station",
    "he": "תַּחֲנַת מִשְׁטָרָה",
-   "ru": "полицейский участок"
+   "ru": "полицейский участок",
+   "fr": "le commissariat"
   }
  },
  {
@@ -6641,7 +7378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fire station",
    "he": "תַּחֲנַת כִּבּוּי",
-   "ru": "пожарная станция"
+   "ru": "пожарная станция",
+   "fr": "la caserne de pompiers"
   }
  },
  {
@@ -6650,7 +7388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "zoo",
    "he": "גַּן חַיּוֹת",
-   "ru": "зоопарк"
+   "ru": "зоопарк",
+   "fr": "le zoo"
   }
  },
  {
@@ -6659,7 +7398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "playground",
    "he": "מִגְרַשׁ מִשְׂחָקִים",
-   "ru": "детская площадка"
+   "ru": "детская площадка",
+   "fr": "l'aire de jeux"
   }
  },
  {
@@ -6668,7 +7408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "theater",
    "he": "תֵּאַטְרוֹן",
-   "ru": "театр"
+   "ru": "театр",
+   "fr": "le théâtre"
   }
  },
  {
@@ -6677,7 +7418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cinema",
    "he": "קוֹלְנוֹעַ",
-   "ru": "кинотеатр"
+   "ru": "кинотеатр",
+   "fr": "le cinéma"
   }
  },
  {
@@ -6686,7 +7428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hotel",
    "he": "מָלוֹן",
-   "ru": "гостиница"
+   "ru": "гостиница",
+   "fr": "l'hôtel"
   }
  },
  {
@@ -6695,7 +7438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "church",
    "he": "כְּנֵסִיָּה",
-   "ru": "церковь"
+   "ru": "церковь",
+   "fr": "l'église"
   }
  },
  {
@@ -6704,7 +7448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mosque",
    "he": "מִסְגָּד",
-   "ru": "мечеть"
+   "ru": "мечеть",
+   "fr": "la mosquée"
   }
  },
  {
@@ -6713,7 +7458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "synagogue",
    "he": "בֵּית כְּנֶסֶת",
-   "ru": "синагога"
+   "ru": "синагога",
+   "fr": "la synagogue"
   }
  },
  {
@@ -6722,7 +7468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "factory",
    "he": "מִפְעָל",
-   "ru": "фабрика"
+   "ru": "фабрика",
+   "fr": "l'usine"
   }
  },
  {
@@ -6731,7 +7478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "office",
    "he": "מִשְׂרָד",
-   "ru": "офис"
+   "ru": "офис",
+   "fr": "le bureau"
   }
  },
  {
@@ -6740,7 +7488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "supermarket",
    "he": "סוּפֶּרְמַרְקֶט",
-   "ru": "супермаркет"
+   "ru": "супермаркет",
+   "fr": "le supermarché"
   }
  },
  {
@@ -6749,7 +7498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bakery",
    "he": "מַאֲפִיָּה",
-   "ru": "пекарня"
+   "ru": "пекарня",
+   "fr": "la boulangerie"
   }
  },
  {
@@ -6758,7 +7508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "helicopter",
    "he": "מַסּוֹק",
-   "ru": "вертолёт"
+   "ru": "вертолёт",
+   "fr": "l'hélicoptère"
   }
  },
  {
@@ -6767,7 +7518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "motorcycle",
    "he": "אוֹפַנּוֹעַ",
-   "ru": "мотоцикл"
+   "ru": "мотоцикл",
+   "fr": "la moto"
   }
  },
  {
@@ -6776,7 +7528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "truck",
    "he": "מַשָּׂאִית",
-   "ru": "грузовик"
+   "ru": "грузовик",
+   "fr": "le camion"
   }
  },
  {
@@ -6785,7 +7538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ambulance",
    "he": "אַמְבּוּלָנְס",
-   "ru": "скорая помощь"
+   "ru": "скорая помощь",
+   "fr": "l'ambulance"
   }
  },
  {
@@ -6794,7 +7548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "taxi",
    "he": "מוֹנִית",
-   "ru": "такси"
+   "ru": "такси",
+   "fr": "le taxi"
   }
  },
  {
@@ -6803,7 +7558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "subway",
    "he": "רַכֶּבֶת תַּחְתִּית",
-   "ru": "метро"
+   "ru": "метро",
+   "fr": "le métro"
   }
  },
  {
@@ -6812,7 +7568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ship",
    "he": "אוֹנִיָּה",
-   "ru": "корабль"
+   "ru": "корабль",
+   "fr": "le navire"
   }
  },
  {
@@ -6821,7 +7578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rocket",
    "he": "טִיל",
-   "ru": "ракета"
+   "ru": "ракета",
+   "fr": "la fusée"
   }
  },
  {
@@ -6830,7 +7588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wheel",
    "he": "גַּלְגַּל",
-   "ru": "колесо"
+   "ru": "колесо",
+   "fr": "la roue"
   }
  },
  {
@@ -6839,7 +7598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "engine",
    "he": "מָנוֹעַ",
-   "ru": "двигатель"
+   "ru": "двигатель",
+   "fr": "le moteur"
   }
  },
  {
@@ -6848,7 +7608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "seat",
    "he": "מוֹשָׁב",
-   "ru": "сиденье"
+   "ru": "сиденье",
+   "fr": "le siège"
   }
  },
  {
@@ -6857,7 +7618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "mirror",
    "he": "מַרְאָה",
-   "ru": "зеркало"
+   "ru": "зеркало",
+   "fr": "le rétroviseur"
   }
  },
  {
@@ -6866,7 +7628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fuel",
    "he": "דֶּלֶק",
-   "ru": "топливо"
+   "ru": "топливо",
+   "fr": "le carburant"
   }
  },
  {
@@ -6875,7 +7638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "traffic",
    "he": "תְּנוּעָה",
-   "ru": "движение"
+   "ru": "движение",
+   "fr": "la circulation"
   }
  },
  {
@@ -6884,7 +7648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "accident",
    "he": "תְּאוּנָה",
-   "ru": "авария"
+   "ru": "авария",
+   "fr": "l'accident"
   }
  },
  {
@@ -6893,7 +7658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sign",
    "he": "שֶׁלֶט",
-   "ru": "знак"
+   "ru": "знак",
+   "fr": "le panneau"
   }
  },
  {
@@ -6902,7 +7668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "crosswalk",
    "he": "מַעֲבַר חֲצִיָּה",
-   "ru": "пешеходный переход"
+   "ru": "пешеходный переход",
+   "fr": "le passage piéton"
   }
  },
  {
@@ -6911,7 +7678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "traffic light",
    "he": "רַמְזוֹר",
-   "ru": "светофор"
+   "ru": "светофор",
+   "fr": "le feu de circulation"
   }
  },
  {
@@ -6920,7 +7688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "parking",
    "he": "חֲנָיָה",
-   "ru": "парковка"
+   "ru": "парковка",
+   "fr": "le parking"
   }
  },
  {
@@ -6929,7 +7698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "speed",
    "he": "מְהִירוּת",
-   "ru": "скорость"
+   "ru": "скорость",
+   "fr": "la vitesse"
   }
  },
  {
@@ -6938,7 +7708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "degree",
    "he": "מַעֲלָה",
-   "ru": "градус"
+   "ru": "градус",
+   "fr": "le degré"
   }
  },
  {
@@ -6947,7 +7718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "temperature",
    "he": "טֶמְפֶּרָטוּרָה",
-   "ru": "температура"
+   "ru": "температура",
+   "fr": "la température"
   }
  },
  {
@@ -6956,7 +7728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "flood",
    "he": "שִׁטָּפוֹן",
-   "ru": "наводнение"
+   "ru": "наводнение",
+   "fr": "l'inondation"
   }
  },
  {
@@ -6965,7 +7738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "earthquake",
    "he": "רְעִידַת אֲדָמָה",
-   "ru": "землетрясение"
+   "ru": "землетрясение",
+   "fr": "le tremblement de terre"
   }
  },
  {
@@ -6974,7 +7748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "drought",
    "he": "בַּצּוֹרֶת",
-   "ru": "засуха"
+   "ru": "засуха",
+   "fr": "la sécheresse"
   }
  },
  {
@@ -6983,7 +7758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sunrise",
    "he": "זְרִיחָה",
-   "ru": "рассвет"
+   "ru": "рассвет",
+   "fr": "le lever du soleil"
   }
  },
  {
@@ -6992,7 +7768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sunset",
    "he": "שְׁקִיעָה",
-   "ru": "закат"
+   "ru": "закат",
+   "fr": "le coucher de soleil"
   }
  },
  {
@@ -7001,7 +7778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shade",
    "he": "צֵל",
-   "ru": "тень"
+   "ru": "тень",
+   "fr": "l'ombre"
   }
  },
  {
@@ -7010,7 +7788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "breeze",
    "he": "מְשַׁב רוּחַ",
-   "ru": "бриз"
+   "ru": "бриз",
+   "fr": "la brise"
   }
  },
  {
@@ -7019,7 +7798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "humidity",
    "he": "לַחוּת",
-   "ru": "влажность"
+   "ru": "влажность",
+   "fr": "l'humidité"
   }
  },
  {
@@ -7028,7 +7808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "shy",
    "he": "בַּיְשָׁן",
-   "ru": "застенчивый"
+   "ru": "застенчивый",
+   "fr": "timide"
   }
  },
  {
@@ -7037,7 +7818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "confident",
    "he": "בָּטוּחַ",
-   "ru": "уверенный"
+   "ru": "уверенный",
+   "fr": "confiant"
   }
  },
  {
@@ -7046,7 +7828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lonely",
    "he": "בּוֹדֵד",
-   "ru": "одинокий"
+   "ru": "одинокий",
+   "fr": "solitaire"
   }
  },
  {
@@ -7055,7 +7838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cheerful",
    "he": "עָלִיז",
-   "ru": "весёлый"
+   "ru": "весёлый",
+   "fr": "joyeux"
   }
  },
  {
@@ -7064,7 +7848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "nervous",
    "he": "עַצְבָּנִי",
-   "ru": "нервный"
+   "ru": "нервный",
+   "fr": "nerveux"
   }
  },
  {
@@ -7073,7 +7858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "calm",
    "he": "רָגוּעַ",
-   "ru": "спокойный"
+   "ru": "спокойный",
+   "fr": "calme"
   }
  },
  {
@@ -7082,7 +7868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "confused",
    "he": "מְבוּלְבָּל",
-   "ru": "растерянный"
+   "ru": "растерянный",
+   "fr": "confus"
   }
  },
  {
@@ -7091,7 +7878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "curious",
    "he": "סַקְרָן",
-   "ru": "любопытный"
+   "ru": "любопытный",
+   "fr": "curieux"
   }
  },
  {
@@ -7100,7 +7888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "grateful",
    "he": "אָסִיר תּוֹדָה",
-   "ru": "благодарный"
+   "ru": "благодарный",
+   "fr": "reconnaissant"
   }
  },
  {
@@ -7109,7 +7898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "worried",
    "he": "מוּדְאָג",
-   "ru": "обеспокоенный"
+   "ru": "обеспокоенный",
+   "fr": "inquiet"
   }
  },
  {
@@ -7118,7 +7908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tongue",
    "he": "לָשׁוֹן",
-   "ru": "язык"
+   "ru": "язык",
+   "fr": "la langue"
   }
  },
  {
@@ -7127,7 +7918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lip",
    "he": "שָׂפָה",
-   "ru": "губа"
+   "ru": "губа",
+   "fr": "la lèvre"
   }
  },
  {
@@ -7136,7 +7928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "chin",
    "he": "סָנְטֵר",
-   "ru": "подбородок"
+   "ru": "подбородок",
+   "fr": "le menton"
   }
  },
  {
@@ -7145,7 +7938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "forehead",
    "he": "מֵצַח",
-   "ru": "лоб"
+   "ru": "лоб",
+   "fr": "le front"
   }
  },
  {
@@ -7154,7 +7948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cheek",
    "he": "לֶחִי",
-   "ru": "щека"
+   "ru": "щека",
+   "fr": "la joue"
   }
  },
  {
@@ -7163,7 +7958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "elbow",
    "he": "מַרְפֵּק",
-   "ru": "локоть"
+   "ru": "локоть",
+   "fr": "le coude"
   }
  },
  {
@@ -7172,7 +7968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wrist",
    "he": "פֶּרֶק כַּף יָד",
-   "ru": "запястье"
+   "ru": "запястье",
+   "fr": "le poignet"
   }
  },
  {
@@ -7181,7 +7978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ankle",
    "he": "קַרְסוֹל",
-   "ru": "лодыжка"
+   "ru": "лодыжка",
+   "fr": "la cheville"
   }
  },
  {
@@ -7190,7 +7988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "toe",
    "he": "בֹּהֶן",
-   "ru": "палец ноги"
+   "ru": "палец ноги",
+   "fr": "l'orteil"
   }
  },
  {
@@ -7199,7 +7998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bone",
    "he": "עֶצֶם",
-   "ru": "кость"
+   "ru": "кость",
+   "fr": "l'os"
   }
  },
  {
@@ -7208,7 +8008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "muscle",
    "he": "שָׁרִיר",
-   "ru": "мышца"
+   "ru": "мышца",
+   "fr": "le muscle"
   }
  },
  {
@@ -7217,7 +8018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "brain",
    "he": "מוֹחַ",
-   "ru": "мозг"
+   "ru": "мозг",
+   "fr": "le cerveau"
   }
  },
  {
@@ -7226,7 +8028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lung",
    "he": "רֵאָה",
-   "ru": "лёгкое"
+   "ru": "лёгкое",
+   "fr": "le poumon"
   }
  },
  {
@@ -7235,7 +8038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "stomach",
    "he": "קֵבָה",
-   "ru": "желудок"
+   "ru": "желудок",
+   "fr": "l'estomac"
   }
  },
  {
@@ -7244,7 +8048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "liver",
    "he": "כָּבֵד",
-   "ru": "печень"
+   "ru": "печень",
+   "fr": "le foie"
   }
  },
  {
@@ -7253,7 +8058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tear",
    "he": "דִּמְעָה",
-   "ru": "слеза"
+   "ru": "слеза",
+   "fr": "la larme"
   }
  },
  {
@@ -7262,7 +8068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "breath",
    "he": "נְשִׁימָה",
-   "ru": "дыхание"
+   "ru": "дыхание",
+   "fr": "le souffle"
   }
  },
  {
@@ -7271,7 +8078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "voice",
    "he": "קוֹל",
-   "ru": "голос"
+   "ru": "голос",
+   "fr": "la voix"
   }
  },
  {
@@ -7280,7 +8088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "smile",
    "he": "חִיּוּךְ",
-   "ru": "улыбка"
+   "ru": "улыбка",
+   "fr": "le sourire"
   }
  },
  {
@@ -7289,7 +8098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dream",
    "he": "חֲלוֹם",
-   "ru": "мечта"
+   "ru": "мечта",
+   "fr": "le rêve"
   }
  },
  {
@@ -7298,7 +8108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "above",
    "he": "מֵעַל",
-   "ru": "над"
+   "ru": "над",
+   "fr": "au-dessus"
   }
  },
  {
@@ -7307,7 +8118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "below",
    "he": "מִתַּחַת",
-   "ru": "под"
+   "ru": "под",
+   "fr": "en dessous"
   }
  },
  {
@@ -7316,7 +8128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "across",
    "he": "מֵעֵבֶר",
-   "ru": "через"
+   "ru": "через",
+   "fr": "à travers"
   }
  },
  {
@@ -7325,7 +8138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "through",
    "he": "דֶּרֶךְ",
-   "ru": "сквозь"
+   "ru": "сквозь",
+   "fr": "par"
   }
  },
  {
@@ -7334,7 +8148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "around",
    "he": "סָבִיב",
-   "ru": "вокруг"
+   "ru": "вокруг",
+   "fr": "autour"
   }
  },
  {
@@ -7343,7 +8158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "toward",
    "he": "לְכִיוּוּן",
-   "ru": "к"
+   "ru": "к",
+   "fr": "vers"
   }
  },
  {
@@ -7352,7 +8168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "against",
    "he": "נֶגֶד",
-   "ru": "против"
+   "ru": "против",
+   "fr": "contre"
   }
  },
  {
@@ -7361,7 +8178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "along",
    "he": "לְאוֹרֶךְ",
-   "ru": "вдоль"
+   "ru": "вдоль",
+   "fr": "le long de"
   }
  },
  {
@@ -7370,7 +8188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "among",
    "he": "בְּתוֹךְ",
-   "ru": "среди"
+   "ru": "среди",
+   "fr": "parmi"
   }
  },
  {
@@ -7379,7 +8198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "except",
    "he": "חוּץ מִ",
-   "ru": "кроме"
+   "ru": "кроме",
+   "fr": "sauf"
   }
  },
  {
@@ -7388,7 +8208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "always",
    "he": "תָּמִיד",
-   "ru": "всегда"
+   "ru": "всегда",
+   "fr": "toujours"
   }
  },
  {
@@ -7397,7 +8218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "never",
    "he": "אַף פַּעַם",
-   "ru": "никогда"
+   "ru": "никогда",
+   "fr": "jamais"
   }
  },
  {
@@ -7406,7 +8228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sometimes",
    "he": "לִפְעָמִים",
-   "ru": "иногда"
+   "ru": "иногда",
+   "fr": "parfois"
   }
  },
  {
@@ -7415,7 +8238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "often",
    "he": "לְעִתִּים קְרוֹבוֹת",
-   "ru": "часто"
+   "ru": "часто",
+   "fr": "souvent"
   }
  },
  {
@@ -7424,7 +8248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "usually",
    "he": "בְּדֶרֶךְ כְּלָל",
-   "ru": "обычно"
+   "ru": "обычно",
+   "fr": "d'habitude"
   }
  },
  {
@@ -7433,7 +8258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "already",
    "he": "כְּבָר",
-   "ru": "уже"
+   "ru": "уже",
+   "fr": "déjà"
   }
  },
  {
@@ -7442,7 +8268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "still",
    "he": "עֲדַיִן",
-   "ru": "ещё"
+   "ru": "ещё",
+   "fr": "encore"
   }
  },
  {
@@ -7451,7 +8278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "soon",
    "he": "בְּקָרוֹב",
-   "ru": "скоро"
+   "ru": "скоро",
+   "fr": "bientôt"
   }
  },
  {
@@ -7460,7 +8288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "suddenly",
    "he": "פִּתְאוֹם",
-   "ru": "вдруг"
+   "ru": "вдруг",
+   "fr": "soudainement"
   }
  },
  {
@@ -7469,7 +8298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "slowly",
    "he": "לְאַט",
-   "ru": "медленно"
+   "ru": "медленно",
+   "fr": "lentement"
   }
  },
  {
@@ -7478,7 +8308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "quickly",
    "he": "מַהֵר",
-   "ru": "быстро"
+   "ru": "быстро",
+   "fr": "rapidement"
   }
  },
  {
@@ -7487,7 +8318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "carefully",
    "he": "בִּזְהִירוּת",
-   "ru": "осторожно"
+   "ru": "осторожно",
+   "fr": "avec soin"
   }
  },
  {
@@ -7496,7 +8328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "loudly",
    "he": "בְּקוֹל רָם",
-   "ru": "громко"
+   "ru": "громко",
+   "fr": "fortement"
   }
  },
  {
@@ -7505,7 +8338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "quietly",
    "he": "בְּשֶׁקֶט",
-   "ru": "тихо"
+   "ru": "тихо",
+   "fr": "doucement"
   }
  },
  {
@@ -7514,7 +8348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "happily",
    "he": "בְּשִׂמְחָה",
-   "ru": "счастливо"
+   "ru": "счастливо",
+   "fr": "joyeusement"
   }
  },
  {
@@ -7523,7 +8358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "well",
    "he": "הֵיטֵב",
-   "ru": "хорошо"
+   "ru": "хорошо",
+   "fr": "bien"
   }
  },
  {
@@ -7532,7 +8368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "badly",
    "he": "בְּצוּרָה רָעָה",
-   "ru": "плохо"
+   "ru": "плохо",
+   "fr": "mal"
   }
  },
  {
@@ -7541,7 +8378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "maybe",
    "he": "אוּלַי",
-   "ru": "может быть"
+   "ru": "может быть",
+   "fr": "peut-être"
   }
  },
  {
@@ -7550,7 +8388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "really",
    "he": "בֶּאֱמֶת",
-   "ru": "действительно"
+   "ru": "действительно",
+   "fr": "vraiment"
   }
  },
  {
@@ -7559,7 +8398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "very",
    "he": "מְאוֹד",
-   "ru": "очень"
+   "ru": "очень",
+   "fr": "très"
   }
  },
  {
@@ -7568,7 +8408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "neighbor",
    "he": "שָׁכֵן",
-   "ru": "сосед"
+   "ru": "сосед",
+   "fr": "le voisin"
   }
  },
  {
@@ -7577,7 +8418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "stranger",
    "he": "זָר",
-   "ru": "незнакомец"
+   "ru": "незнакомец",
+   "fr": "l'étranger"
   }
  },
  {
@@ -7586,7 +8428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "guest",
    "he": "אוֹרֵחַ",
-   "ru": "гость"
+   "ru": "гость",
+   "fr": "l'invité"
   }
  },
  {
@@ -7595,7 +8438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "couple",
    "he": "זוּג",
-   "ru": "пара"
+   "ru": "пара",
+   "fr": "le couple"
   }
  },
  {
@@ -7604,7 +8448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "child",
    "he": "יֶלֶד",
-   "ru": "ребёнок"
+   "ru": "ребёнок",
+   "fr": "l'enfant"
   }
  },
  {
@@ -7613,7 +8458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "adult",
    "he": "מְבוּגָּר",
-   "ru": "взрослый"
+   "ru": "взрослый",
+   "fr": "l'adulte"
   }
  },
  {
@@ -7622,7 +8468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "teenager",
    "he": "נַעַר",
-   "ru": "подросток"
+   "ru": "подросток",
+   "fr": "l'adolescent"
   }
  },
  {
@@ -7631,7 +8478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "uncle",
    "he": "דּוֹד",
-   "ru": "дядя"
+   "ru": "дядя",
+   "fr": "l'oncle"
   }
  },
  {
@@ -7640,7 +8488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "aunt",
    "he": "דּוֹדָה",
-   "ru": "тётя"
+   "ru": "тётя",
+   "fr": "la tante"
   }
  },
  {
@@ -7649,7 +8498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cousin",
    "he": "בֶּן דּוֹד",
-   "ru": "двоюродный брат"
+   "ru": "двоюродный брат",
+   "fr": "le cousin"
   }
  },
  {
@@ -7658,7 +8508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "husband",
    "he": "בַּעַל",
-   "ru": "муж"
+   "ru": "муж",
+   "fr": "le mari"
   }
  },
  {
@@ -7667,7 +8518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wife",
    "he": "אִשָּׁה",
-   "ru": "жена"
+   "ru": "жена",
+   "fr": "la femme"
   }
  },
  {
@@ -7676,7 +8528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wedding",
    "he": "חֲתוּנָה",
-   "ru": "свадьба"
+   "ru": "свадьба",
+   "fr": "le mariage"
   }
  },
  {
@@ -7685,7 +8538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "birthday",
    "he": "יוֹם הוּלֶדֶת",
-   "ru": "день рождения"
+   "ru": "день рождения",
+   "fr": "l'anniversaire"
   }
  },
  {
@@ -7694,7 +8548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "funeral",
    "he": "לְוָיָה",
-   "ru": "похороны"
+   "ru": "похороны",
+   "fr": "l'enterrement"
   }
  },
  {
@@ -7703,7 +8558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ceremony",
    "he": "טֶקֶס",
-   "ru": "церемония"
+   "ru": "церемония",
+   "fr": "la cérémonie"
   }
  },
  {
@@ -7712,7 +8568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "invitation",
    "he": "הַזְמָנָה",
-   "ru": "приглашение"
+   "ru": "приглашение",
+   "fr": "l'invitation"
   }
  },
  {
@@ -7721,7 +8578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "celebration",
    "he": "חֲגִיגָה",
-   "ru": "праздник"
+   "ru": "праздник",
+   "fr": "la célébration"
   }
  },
  {
@@ -7730,7 +8588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "surprise",
    "he": "הַפְתָּעָה",
-   "ru": "сюрприз"
+   "ru": "сюрприз",
+   "fr": "la surprise"
   }
  },
  {
@@ -7739,7 +8598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tradition",
    "he": "מָסוֹרֶת",
-   "ru": "традиция"
+   "ru": "традиция",
+   "fr": "la tradition"
   }
  },
  {
@@ -7748,7 +8608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "camera",
    "he": "מַצְלֵמָה",
-   "ru": "камера"
+   "ru": "камера",
+   "fr": "l'appareil photo"
   }
  },
  {
@@ -7757,7 +8618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "charger",
    "he": "מַטְעֵן",
-   "ru": "зарядка"
+   "ru": "зарядка",
+   "fr": "le chargeur"
   }
  },
  {
@@ -7766,7 +8628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "headphones",
    "he": "אוֹזְנִיּוֹת",
-   "ru": "наушники"
+   "ru": "наушники",
+   "fr": "les écouteurs"
   }
  },
  {
@@ -7775,7 +8638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "speaker",
    "he": "רַמְקוֹל",
-   "ru": "колонка"
+   "ru": "колонка",
+   "fr": "le haut-parleur"
   }
  },
  {
@@ -7784,7 +8648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "smartwatch",
    "he": "שָׁעוֹן חָכָם",
-   "ru": "умные часы"
+   "ru": "умные часы",
+   "fr": "la montre connectée"
   }
  },
  {
@@ -7793,7 +8658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wifi",
    "he": "וַויי פַיי",
-   "ru": "вайфай"
+   "ru": "вайфай",
+   "fr": "le wifi"
   }
  },
  {
@@ -7802,7 +8668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "app",
    "he": "אַפְּלִיקַצְיָה",
-   "ru": "приложение"
+   "ru": "приложение",
+   "fr": "l'application"
   }
  },
  {
@@ -7811,7 +8678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "message",
    "he": "הוֹדָעָה",
-   "ru": "сообщение"
+   "ru": "сообщение",
+   "fr": "le message"
   }
  },
  {
@@ -7820,7 +8688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "download",
    "he": "הוֹרָדָה",
-   "ru": "загрузка"
+   "ru": "загрузка",
+   "fr": "télécharger"
   }
  },
  {
@@ -7829,7 +8698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "search",
    "he": "חִפּוּשׂ",
-   "ru": "поиск"
+   "ru": "поиск",
+   "fr": "rechercher"
   }
  },
  {
@@ -7838,7 +8708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "video",
    "he": "וִידֵאוֹ",
-   "ru": "видео"
+   "ru": "видео",
+   "fr": "la vidéo"
   }
  },
  {
@@ -7847,7 +8718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "photo",
    "he": "תַּצְלוּם",
-   "ru": "фото"
+   "ru": "фото",
+   "fr": "la photo"
   }
  },
  {
@@ -7856,7 +8728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "social media",
    "he": "רִשְׁתוֹת חֶבְרָתִיּוֹת",
-   "ru": "соцсети"
+   "ru": "соцсети",
+   "fr": "les réseaux sociaux"
   }
  },
  {
@@ -7865,7 +8738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "username",
    "he": "שֵׁם מִשְׁתַּמֵּשׁ",
-   "ru": "имя пользователя"
+   "ru": "имя пользователя",
+   "fr": "le nom d'utilisateur"
   }
  },
  {
@@ -7874,7 +8748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "file",
    "he": "קוֹבֶץ",
-   "ru": "файл"
+   "ru": "файл",
+   "fr": "le fichier"
   }
  },
  {
@@ -7883,7 +8758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "folder",
    "he": "תִּקְיָה",
-   "ru": "папка"
+   "ru": "папка",
+   "fr": "le dossier"
   }
  },
  {
@@ -7892,7 +8768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "update",
    "he": "עִדְכּוּן",
-   "ru": "обновление"
+   "ru": "обновление",
+   "fr": "mettre à jour"
   }
  },
  {
@@ -7901,7 +8778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "delete",
    "he": "מְחִיקָה",
-   "ru": "удаление"
+   "ru": "удаление",
+   "fr": "supprimer"
   }
  },
  {
@@ -7910,7 +8788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "share",
    "he": "שִׁתּוּף",
-   "ru": "поделиться"
+   "ru": "поделиться",
+   "fr": "partager"
   }
  },
  {
@@ -7919,7 +8798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "copy",
    "he": "הַעְתָּקָה",
-   "ru": "копия"
+   "ru": "копия",
+   "fr": "copier"
   }
  },
  {
@@ -7928,7 +8808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "injection",
    "he": "זְרִיקָה",
-   "ru": "укол"
+   "ru": "укол",
+   "fr": "l'injection"
   }
  },
  {
@@ -7937,7 +8818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pill",
    "he": "כַּדּוּר",
-   "ru": "таблетка"
+   "ru": "таблетка",
+   "fr": "le comprimé"
   }
  },
  {
@@ -7946,7 +8828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "allergy",
    "he": "אָלֶרְגְיָה",
-   "ru": "аллергия"
+   "ru": "аллергия",
+   "fr": "l'allergie"
   }
  },
  {
@@ -7955,7 +8838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wound",
    "he": "פֶּצַע",
-   "ru": "рана"
+   "ru": "рана",
+   "fr": "la blessure"
   }
  },
  {
@@ -7964,7 +8848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "cast",
    "he": "גֶּבֶס",
-   "ru": "гипс"
+   "ru": "гипс",
+   "fr": "le plâtre"
   }
  },
  {
@@ -7973,7 +8858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wheelchair",
    "he": "כִּסֵּא גַּלְגַּלִּים",
-   "ru": "инвалидная коляска"
+   "ru": "инвалидная коляска",
+   "fr": "le fauteuil roulant"
   }
  },
  {
@@ -7982,7 +8868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ambulance",
    "he": "אַמְבּוּלָנְס",
-   "ru": "скорая помощь"
+   "ru": "скорая помощь",
+   "fr": "l'ambulance"
   }
  },
  {
@@ -7991,7 +8878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "operation",
    "he": "נִתּוּחַ",
-   "ru": "операция"
+   "ru": "операция",
+   "fr": "l'opération"
   }
  },
  {
@@ -8000,7 +8888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "recovery",
    "he": "הַחְלָמָה",
-   "ru": "выздоровление"
+   "ru": "выздоровление",
+   "fr": "la guérison"
   }
  },
  {
@@ -8009,7 +8898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "symptom",
    "he": "סִימְפְּטוֹם",
-   "ru": "симптом"
+   "ru": "симптом",
+   "fr": "le symptôme"
   }
  },
  {
@@ -8018,7 +8908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "vitamins",
    "he": "וִיטָמִינִים",
-   "ru": "витамины"
+   "ru": "витамины",
+   "fr": "les vitamines"
   }
  },
  {
@@ -8027,7 +8918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "diet",
    "he": "דִּיאֵטָה",
-   "ru": "диета"
+   "ru": "диета",
+   "fr": "le régime"
   }
  },
  {
@@ -8036,7 +8928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "weight",
    "he": "מִשְׁקָל",
-   "ru": "вес"
+   "ru": "вес",
+   "fr": "le poids"
   }
  },
  {
@@ -8045,7 +8938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "height",
    "he": "גוֹבַהּ",
-   "ru": "рост"
+   "ru": "рост",
+   "fr": "la taille"
   }
  },
  {
@@ -8054,7 +8948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "strength",
    "he": "כּוֹחַ",
-   "ru": "сила"
+   "ru": "сила",
+   "fr": "la force"
   }
  },
  {
@@ -8063,7 +8958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "energy",
    "he": "אֵנֶרְגְיָה",
-   "ru": "энергия"
+   "ru": "энергия",
+   "fr": "l'énergie"
   }
  },
  {
@@ -8072,7 +8968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sleep",
    "he": "שֵׁנָה",
-   "ru": "сон"
+   "ru": "сон",
+   "fr": "le sommeil"
   }
  },
  {
@@ -8081,7 +8978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hygiene",
    "he": "הִיגְיֵנָה",
-   "ru": "гигиена"
+   "ru": "гигиена",
+   "fr": "l'hygiène"
   }
  },
  {
@@ -8090,7 +8988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sunscreen",
    "he": "קְרֶם הֲגָנָה",
-   "ru": "солнцезащитный крем"
+   "ru": "солнцезащитный крем",
+   "fr": "la crème solaire"
   }
  },
  {
@@ -8099,7 +8998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "first aid",
    "he": "עֶזְרָה רִאשׁוֹנָה",
-   "ru": "первая помощь"
+   "ru": "первая помощь",
+   "fr": "les premiers secours"
   }
  },
  {
@@ -8108,7 +9008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "suitcase",
    "he": "מִזְוָדָה",
-   "ru": "чемодан"
+   "ru": "чемодан",
+   "fr": "la valise"
   }
  },
  {
@@ -8117,7 +9018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "backpack",
    "he": "תַּרְמִיל",
-   "ru": "рюкзак"
+   "ru": "рюкзак",
+   "fr": "le sac à dos"
   }
  },
  {
@@ -8126,7 +9028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wallet",
    "he": "אַרְנָק",
-   "ru": "кошелёк"
+   "ru": "кошелёк",
+   "fr": "le portefeuille"
   }
  },
  {
@@ -8135,7 +9038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "envelope",
    "he": "מַעֲטָפָה",
-   "ru": "конверт"
+   "ru": "конверт",
+   "fr": "l'enveloppe"
   }
  },
  {
@@ -8144,7 +9048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "stamp",
    "he": "בּוּל",
-   "ru": "марка"
+   "ru": "марка",
+   "fr": "le timbre"
   }
  },
  {
@@ -8153,7 +9058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "package",
    "he": "חֲבִילָה",
-   "ru": "посылка"
+   "ru": "посылка",
+   "fr": "le colis"
   }
  },
  {
@@ -8162,7 +9068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rope",
    "he": "חֶבֶל",
-   "ru": "верёвка"
+   "ru": "верёвка",
+   "fr": "la corde"
   }
  },
  {
@@ -8171,7 +9078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "chain",
    "he": "שַׁרְשֶׁרֶת",
-   "ru": "цепь"
+   "ru": "цепь",
+   "fr": "la chaîne"
   }
  },
  {
@@ -8180,7 +9088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lock",
    "he": "מַנְעוּל",
-   "ru": "замок"
+   "ru": "замок",
+   "fr": "le cadenas"
   }
  },
  {
@@ -8189,7 +9098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tape",
    "he": "סֶרֶט דָּבִיק",
-   "ru": "скотч"
+   "ru": "скотч",
+   "fr": "le ruban adhésif"
   }
  },
  {
@@ -8198,7 +9108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bitter",
    "he": "מַר",
-   "ru": "горький"
+   "ru": "горький",
+   "fr": "amer"
   }
  },
  {
@@ -8207,7 +9118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "salty",
    "he": "מָלוּחַ",
-   "ru": "солёный"
+   "ru": "солёный",
+   "fr": "salé"
   }
  },
  {
@@ -8216,7 +9128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "crunchy",
    "he": "פָּרִיךְ",
-   "ru": "хрустящий"
+   "ru": "хрустящий",
+   "fr": "croquant"
   }
  },
  {
@@ -8225,7 +9138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "smooth",
    "he": "חָלָק",
-   "ru": "гладкий"
+   "ru": "гладкий",
+   "fr": "lisse"
   }
  },
  {
@@ -8234,7 +9148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sticky",
    "he": "דָּבִיק",
-   "ru": "липкий"
+   "ru": "липкий",
+   "fr": "collant"
   }
  },
  {
@@ -8243,7 +9158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dry",
    "he": "יָבֵשׁ",
-   "ru": "сухой"
+   "ru": "сухой",
+   "fr": "sec"
   }
  },
  {
@@ -8252,7 +9168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "oily",
    "he": "שַׁמְנוּנִי",
-   "ru": "масляный"
+   "ru": "масляный",
+   "fr": "gras"
   }
  },
  {
@@ -8261,7 +9178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tasty",
    "he": "טָעִים",
-   "ru": "вкусный"
+   "ru": "вкусный",
+   "fr": "savoureux"
   }
  },
  {
@@ -8270,7 +9188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "bland",
    "he": "תָּפֵל",
-   "ru": "пресный"
+   "ru": "пресный",
+   "fr": "fade"
   }
  },
  {
@@ -8279,7 +9198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "juicy",
    "he": "עָסִיסִי",
-   "ru": "сочный"
+   "ru": "сочный",
+   "fr": "juteux"
   }
  },
  {
@@ -8288,7 +9208,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tiny",
    "he": "זָעִיר",
-   "ru": "крошечный"
+   "ru": "крошечный",
+   "fr": "minuscule"
   }
  },
  {
@@ -8297,7 +9218,8 @@ export const CONCEPTS = [
   "t": {
    "en": "huge",
    "he": "עָנָק",
-   "ru": "огромный"
+   "ru": "огромный",
+   "fr": "énorme"
   }
  },
  {
@@ -8306,7 +9228,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ordinary",
    "he": "רָגִיל",
-   "ru": "обычный"
+   "ru": "обычный",
+   "fr": "ordinaire"
   }
  },
  {
@@ -8315,7 +9238,8 @@ export const CONCEPTS = [
   "t": {
    "en": "special",
    "he": "מְיוּחָד",
-   "ru": "особенный"
+   "ru": "особенный",
+   "fr": "spécial"
   }
  },
  {
@@ -8324,7 +9248,8 @@ export const CONCEPTS = [
   "t": {
    "en": "strange",
    "he": "מוּזָר",
-   "ru": "странный"
+   "ru": "странный",
+   "fr": "étrange"
   }
  },
  {
@@ -8333,7 +9258,8 @@ export const CONCEPTS = [
   "t": {
    "en": "famous",
    "he": "מְפוּרְסָם",
-   "ru": "знаменитый"
+   "ru": "знаменитый",
+   "fr": "célèbre"
   }
  },
  {
@@ -8342,7 +9268,8 @@ export const CONCEPTS = [
   "t": {
    "en": "secret",
    "he": "סוֹדִי",
-   "ru": "секретный"
+   "ru": "секретный",
+   "fr": "secret"
   }
  },
  {
@@ -8351,7 +9278,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ancient",
    "he": "עַתִּיק",
-   "ru": "древний"
+   "ru": "древний",
+   "fr": "ancien"
   }
  },
  {
@@ -8360,7 +9288,8 @@ export const CONCEPTS = [
   "t": {
    "en": "modern",
    "he": "מוֹדֶרְנִי",
-   "ru": "современный"
+   "ru": "современный",
+   "fr": "moderne"
   }
  },
  {
@@ -8369,7 +9298,8 @@ export const CONCEPTS = [
   "t": {
    "en": "favorite",
    "he": "אָהוּב",
-   "ru": "любимый"
+   "ru": "любимый",
+   "fr": "préféré"
   }
  },
  {
@@ -8378,7 +9308,8 @@ export const CONCEPTS = [
   "t": {
    "en": "clown",
    "he": "לֵיצָן",
-   "ru": "клоун"
+   "ru": "клоун",
+   "fr": "le clown"
   }
  },
  {
@@ -8387,7 +9318,8 @@ export const CONCEPTS = [
   "t": {
    "en": "magician",
    "he": "קוֹסֵם",
-   "ru": "волшебник"
+   "ru": "волшебник",
+   "fr": "le magicien"
   }
  },
  {
@@ -8396,7 +9328,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pirate",
    "he": "שׁוֹדֵד יָם",
-   "ru": "пират"
+   "ru": "пират",
+   "fr": "le pirate"
   }
  },
  {
@@ -8405,7 +9338,8 @@ export const CONCEPTS = [
   "t": {
    "en": "knight",
    "he": "אַבִּיר",
-   "ru": "рыцарь"
+   "ru": "рыцарь",
+   "fr": "le chevalier"
   }
  },
  {
@@ -8414,7 +9348,8 @@ export const CONCEPTS = [
   "t": {
    "en": "princess",
    "he": "נְסִיכָה",
-   "ru": "принцесса"
+   "ru": "принцесса",
+   "fr": "la princesse"
   }
  },
  {
@@ -8423,7 +9358,8 @@ export const CONCEPTS = [
   "t": {
    "en": "prince",
    "he": "נָסִיךְ",
-   "ru": "принц"
+   "ru": "принц",
+   "fr": "le prince"
   }
  },
  {
@@ -8432,7 +9368,8 @@ export const CONCEPTS = [
   "t": {
    "en": "dragon",
    "he": "דְּרָקוֹן",
-   "ru": "дракон"
+   "ru": "дракон",
+   "fr": "le dragon"
   }
  },
  {
@@ -8441,7 +9378,8 @@ export const CONCEPTS = [
   "t": {
    "en": "fairy",
    "he": "פִּיָּה",
-   "ru": "фея"
+   "ru": "фея",
+   "fr": "la fée"
   }
  },
  {
@@ -8450,7 +9388,8 @@ export const CONCEPTS = [
   "t": {
    "en": "giant",
    "he": "עָנָק",
-   "ru": "великан"
+   "ru": "великан",
+   "fr": "le géant"
   }
  },
  {
@@ -8459,7 +9398,8 @@ export const CONCEPTS = [
   "t": {
    "en": "monster",
    "he": "מִפְלֶצֶת",
-   "ru": "монстр"
+   "ru": "монстр",
+   "fr": "le monstre"
   }
  },
  {
@@ -8468,7 +9408,8 @@ export const CONCEPTS = [
   "t": {
    "en": "planet",
    "he": "כּוֹכַב לֶכֶת",
-   "ru": "планета"
+   "ru": "планета",
+   "fr": "la planète"
   }
  },
  {
@@ -8477,7 +9418,8 @@ export const CONCEPTS = [
   "t": {
    "en": "space",
    "he": "חָלָל",
-   "ru": "космос"
+   "ru": "космос",
+   "fr": "l'espace"
   }
  },
  {
@@ -8486,7 +9428,8 @@ export const CONCEPTS = [
   "t": {
    "en": "astronaut",
    "he": "אַסְטְרוֹנָאוּט",
-   "ru": "космонавт"
+   "ru": "космонавт",
+   "fr": "l'astronaute"
   }
  },
  {
@@ -8495,7 +9438,8 @@ export const CONCEPTS = [
   "t": {
    "en": "satellite",
    "he": "לַוְיָן",
-   "ru": "спутник"
+   "ru": "спутник",
+   "fr": "le satellite"
   }
  },
  {
@@ -8504,7 +9448,8 @@ export const CONCEPTS = [
   "t": {
    "en": "telescope",
    "he": "טֶלֶסְקוֹפּ",
-   "ru": "телескоп"
+   "ru": "телескоп",
+   "fr": "le télescope"
   }
  },
  {
@@ -8513,7 +9458,8 @@ export const CONCEPTS = [
   "t": {
    "en": "gravity",
    "he": "כּוֹחַ מְשִׁיכָה",
-   "ru": "гравитация"
+   "ru": "гравитация",
+   "fr": "la gravité"
   }
  },
  {
@@ -8522,7 +9468,8 @@ export const CONCEPTS = [
   "t": {
    "en": "alien",
    "he": "חַיְזָר",
-   "ru": "инопланетянин"
+   "ru": "инопланетянин",
+   "fr": "l'extraterrestre"
   }
  },
  {
@@ -8531,7 +9478,8 @@ export const CONCEPTS = [
   "t": {
    "en": "comet",
    "he": "שָׁבִיט",
-   "ru": "комета"
+   "ru": "комета",
+   "fr": "la comète"
   }
  },
  {
@@ -8540,7 +9488,8 @@ export const CONCEPTS = [
   "t": {
    "en": "galaxy",
    "he": "גָּלַקְסְיָה",
-   "ru": "галактика"
+   "ru": "галактика",
+   "fr": "la galaxie"
   }
  },
  {
@@ -8549,7 +9498,8 @@ export const CONCEPTS = [
   "t": {
    "en": "universe",
    "he": "יְקוּם",
-   "ru": "вселенная"
+   "ru": "вселенная",
+   "fr": "l'univers"
   }
  },
  {
@@ -8558,7 +9508,8 @@ export const CONCEPTS = [
   "t": {
    "en": "soccer",
    "he": "כַּדּוּרֶגֶל",
-   "ru": "футбол"
+   "ru": "футбол",
+   "fr": "le football"
   }
  },
  {
@@ -8567,7 +9518,8 @@ export const CONCEPTS = [
   "t": {
    "en": "volleyball",
    "he": "כַּדּוּרְעַף",
-   "ru": "волейбол"
+   "ru": "волейбол",
+   "fr": "le volley-ball"
   }
  },
  {
@@ -8576,7 +9528,8 @@ export const CONCEPTS = [
   "t": {
    "en": "baseball",
    "he": "בֵּיסְבּוֹל",
-   "ru": "бейсбол"
+   "ru": "бейсбол",
+   "fr": "le baseball"
   }
  },
  {
@@ -8585,7 +9538,8 @@ export const CONCEPTS = [
   "t": {
    "en": "skiing",
    "he": "סְקִי",
-   "ru": "лыжи"
+   "ru": "лыжи",
+   "fr": "le ski"
   }
  },
  {
@@ -8594,7 +9548,8 @@ export const CONCEPTS = [
   "t": {
    "en": "surfing",
    "he": "גְּלִישָׁה",
-   "ru": "сёрфинг"
+   "ru": "сёрфинг",
+   "fr": "le surf"
   }
  },
  {
@@ -8603,7 +9558,8 @@ export const CONCEPTS = [
   "t": {
    "en": "boxing",
    "he": "אִגְרוּף",
-   "ru": "бокс"
+   "ru": "бокс",
+   "fr": "la boxe"
   }
  },
  {
@@ -8612,7 +9568,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wrestling",
    "he": "הֵאָבְקוּת",
-   "ru": "борьба"
+   "ru": "борьба",
+   "fr": "la lutte"
   }
  },
  {
@@ -8621,7 +9578,8 @@ export const CONCEPTS = [
   "t": {
    "en": "gymnastics",
    "he": "הִתְעַמְּלוּת",
-   "ru": "гимнастика"
+   "ru": "гимнастика",
+   "fr": "la gymnastique"
   }
  },
  {
@@ -8630,7 +9588,8 @@ export const CONCEPTS = [
   "t": {
    "en": "archery",
    "he": "קַשָּׁתוּת",
-   "ru": "стрельба из лука"
+   "ru": "стрельба из лука",
+   "fr": "le tir à l'arc"
   }
  },
  {
@@ -8639,7 +9598,8 @@ export const CONCEPTS = [
   "t": {
    "en": "trophy",
    "he": "גָּבִיעַ",
-   "ru": "трофей"
+   "ru": "трофей",
+   "fr": "le trophée"
   }
  },
  {
@@ -8648,7 +9608,8 @@ export const CONCEPTS = [
   "t": {
    "en": "violin",
    "he": "כִּנּוֹר",
-   "ru": "скрипка"
+   "ru": "скрипка",
+   "fr": "le violon"
   }
  },
  {
@@ -8657,7 +9618,8 @@ export const CONCEPTS = [
   "t": {
    "en": "flute",
    "he": "חָלִיל",
-   "ru": "флейта"
+   "ru": "флейта",
+   "fr": "la flûte"
   }
  },
  {
@@ -8666,7 +9628,8 @@ export const CONCEPTS = [
   "t": {
    "en": "trumpet",
    "he": "חֲצוֹצְרָה",
-   "ru": "труба"
+   "ru": "труба",
+   "fr": "la trompette"
   }
  },
  {
@@ -8675,7 +9638,8 @@ export const CONCEPTS = [
   "t": {
    "en": "harp",
    "he": "נֵבֶל",
-   "ru": "арфа"
+   "ru": "арфа",
+   "fr": "la harpe"
   }
  },
  {
@@ -8684,7 +9648,8 @@ export const CONCEPTS = [
   "t": {
    "en": "orchestra",
    "he": "תִּזְמוֹרֶת",
-   "ru": "оркестр"
+   "ru": "оркестр",
+   "fr": "l'orchestre"
   }
  },
  {
@@ -8693,7 +9658,8 @@ export const CONCEPTS = [
   "t": {
    "en": "concert",
    "he": "קוֹנְצֶרְט",
-   "ru": "концерт"
+   "ru": "концерт",
+   "fr": "le concert"
   }
  },
  {
@@ -8702,7 +9668,8 @@ export const CONCEPTS = [
   "t": {
    "en": "rhythm",
    "he": "קֶצֶב",
-   "ru": "ритм"
+   "ru": "ритм",
+   "fr": "le rythme"
   }
  },
  {
@@ -8711,7 +9678,8 @@ export const CONCEPTS = [
   "t": {
    "en": "melody",
    "he": "מָנְגִינָה",
-   "ru": "мелодия"
+   "ru": "мелодия",
+   "fr": "la mélodie"
   }
  },
  {
@@ -8720,7 +9688,8 @@ export const CONCEPTS = [
   "t": {
    "en": "lyrics",
    "he": "מִלִּים",
-   "ru": "слова"
+   "ru": "слова",
+   "fr": "les paroles"
   }
  },
  {
@@ -8729,7 +9698,8 @@ export const CONCEPTS = [
   "t": {
    "en": "microphone",
    "he": "מִיקְרוֹפוֹן",
-   "ru": "микрофон"
+   "ru": "микрофон",
+   "fr": "le microphone"
   }
  },
  {
@@ -8738,7 +9708,8 @@ export const CONCEPTS = [
   "t": {
    "en": "passport",
    "he": "דַּרְכּוֹן",
-   "ru": "паспорт"
+   "ru": "паспорт",
+   "fr": "le passeport"
   }
  },
  {
@@ -8747,7 +9718,8 @@ export const CONCEPTS = [
   "t": {
    "en": "tourist",
    "he": "תַּיָּר",
-   "ru": "турист"
+   "ru": "турист",
+   "fr": "le touriste"
   }
  },
  {
@@ -8756,7 +9728,8 @@ export const CONCEPTS = [
   "t": {
    "en": "flight",
    "he": "טִיסָה",
-   "ru": "рейс"
+   "ru": "рейс",
+   "fr": "le vol"
   }
  },
  {
@@ -8765,7 +9738,8 @@ export const CONCEPTS = [
   "t": {
    "en": "luggage",
    "he": "מִטְעָן",
-   "ru": "багаж"
+   "ru": "багаж",
+   "fr": "les bagages"
   }
  },
  {
@@ -8774,7 +9748,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hotel",
    "he": "מָלוֹן",
-   "ru": "отель"
+   "ru": "отель",
+   "fr": "l'hôtel"
   }
  },
  {
@@ -8783,7 +9758,8 @@ export const CONCEPTS = [
   "t": {
    "en": "reservation",
    "he": "הַזְמָנָה",
-   "ru": "бронирование"
+   "ru": "бронирование",
+   "fr": "la réservation"
   }
  },
  {
@@ -8792,7 +9768,8 @@ export const CONCEPTS = [
   "t": {
    "en": "souvenir",
    "he": "מַזְכֶּרֶת",
-   "ru": "сувенир"
+   "ru": "сувенир",
+   "fr": "le souvenir"
   }
  },
  {
@@ -8801,7 +9778,8 @@ export const CONCEPTS = [
   "t": {
    "en": "guide",
    "he": "מַדְרִיךְ",
-   "ru": "гид"
+   "ru": "гид",
+   "fr": "le guide"
   }
  },
  {
@@ -8810,7 +9788,8 @@ export const CONCEPTS = [
   "t": {
    "en": "adventure",
    "he": "הַרְפַּתְקָה",
-   "ru": "приключение"
+   "ru": "приключение",
+   "fr": "l'aventure"
   }
  },
  {
@@ -8819,7 +9798,8 @@ export const CONCEPTS = [
   "t": {
    "en": "journey",
    "he": "מַסָּע",
-   "ru": "путешествие"
+   "ru": "путешествие",
+   "fr": "le voyage"
   }
  },
  {
@@ -8828,7 +9808,8 @@ export const CONCEPTS = [
   "t": {
    "en": "recycle",
    "he": "מִחְזוּר",
-   "ru": "переработка"
+   "ru": "переработка",
+   "fr": "recycler"
   }
  },
  {
@@ -8837,7 +9818,8 @@ export const CONCEPTS = [
   "t": {
    "en": "pollution",
    "he": "זִהוּם",
-   "ru": "загрязнение"
+   "ru": "загрязнение",
+   "fr": "la pollution"
   }
  },
  {
@@ -8846,7 +9828,8 @@ export const CONCEPTS = [
   "t": {
    "en": "nature",
    "he": "טֶבַע",
-   "ru": "природа"
+   "ru": "природа",
+   "fr": "la nature"
   }
  },
  {
@@ -8855,7 +9838,8 @@ export const CONCEPTS = [
   "t": {
    "en": "forest",
    "he": "יַעַר",
-   "ru": "лес"
+   "ru": "лес",
+   "fr": "la forêt"
   }
  },
  {
@@ -8864,7 +9848,8 @@ export const CONCEPTS = [
   "t": {
    "en": "protect",
    "he": "לְהָגֵן",
-   "ru": "защищать"
+   "ru": "защищать",
+   "fr": "protéger"
   }
  },
  {
@@ -8873,7 +9858,8 @@ export const CONCEPTS = [
   "t": {
    "en": "environment",
    "he": "סְבִיבָה",
-   "ru": "окружающая среда"
+   "ru": "окружающая среда",
+   "fr": "l'environnement"
   }
  },
  {
@@ -8882,7 +9868,8 @@ export const CONCEPTS = [
   "t": {
    "en": "trash",
    "he": "אַשְׁפָּה",
-   "ru": "мусор"
+   "ru": "мусор",
+   "fr": "les déchets"
   }
  },
  {
@@ -8891,7 +9878,8 @@ export const CONCEPTS = [
   "t": {
    "en": "energy",
    "he": "אֵנֶרְגְיָה",
-   "ru": "энергия"
+   "ru": "энергия",
+   "fr": "l'énergie"
   }
  },
  {
@@ -8900,7 +9888,8 @@ export const CONCEPTS = [
   "t": {
    "en": "solar",
    "he": "שִׁמְשִׁי",
-   "ru": "солнечный"
+   "ru": "солнечный",
+   "fr": "solaire"
   }
  },
  {
@@ -8909,7 +9898,8 @@ export const CONCEPTS = [
   "t": {
    "en": "planet",
    "he": "כּוֹכַב",
-   "ru": "планета"
+   "ru": "планета",
+   "fr": "la planète"
   }
  },
  {
@@ -8918,7 +9908,8 @@ export const CONCEPTS = [
   "t": {
    "en": "multiply",
    "he": "לְהַכְפִּיל",
-   "ru": "умножить"
+   "ru": "умножить",
+   "fr": "multiplier"
   }
  },
  {
@@ -8927,7 +9918,8 @@ export const CONCEPTS = [
   "t": {
    "en": "divide",
    "he": "לְחַלֵּק",
-   "ru": "разделить"
+   "ru": "разделить",
+   "fr": "diviser"
   }
  },
  {
@@ -8936,7 +9928,8 @@ export const CONCEPTS = [
   "t": {
    "en": "add",
    "he": "לְחַבֵּר",
-   "ru": "сложить"
+   "ru": "сложить",
+   "fr": "additionner"
   }
  },
  {
@@ -8945,7 +9938,8 @@ export const CONCEPTS = [
   "t": {
    "en": "subtract",
    "he": "לְהַחְסִיר",
-   "ru": "вычесть"
+   "ru": "вычесть",
+   "fr": "soustraire"
   }
  },
  {
@@ -8954,7 +9948,8 @@ export const CONCEPTS = [
   "t": {
    "en": "equal",
    "he": "שָׁוֶה",
-   "ru": "равно"
+   "ru": "равно",
+   "fr": "égal"
   }
  },
  {
@@ -8963,7 +9958,8 @@ export const CONCEPTS = [
   "t": {
    "en": "plus",
    "he": "חִבּוּר",
-   "ru": "плюс"
+   "ru": "плюс",
+   "fr": "plus"
   }
  },
  {
@@ -8972,7 +9968,8 @@ export const CONCEPTS = [
   "t": {
    "en": "minus",
    "he": "חִסּוּר",
-   "ru": "минус"
+   "ru": "минус",
+   "fr": "moins"
   }
  },
  {
@@ -8981,7 +9978,8 @@ export const CONCEPTS = [
   "t": {
    "en": "double",
    "he": "כָּפוּל",
-   "ru": "двойной"
+   "ru": "двойной",
+   "fr": "double"
   }
  },
  {
@@ -8990,7 +9988,8 @@ export const CONCEPTS = [
   "t": {
    "en": "percent",
    "he": "אָחוּז",
-   "ru": "процент"
+   "ru": "процент",
+   "fr": "pour cent"
   }
  },
  {
@@ -8999,7 +9998,8 @@ export const CONCEPTS = [
   "t": {
    "en": "total",
    "he": "סַךְ הַכֹּל",
-   "ru": "итого"
+   "ru": "итого",
+   "fr": "total"
   }
  },
  {
@@ -9008,7 +10008,8 @@ export const CONCEPTS = [
   "t": {
    "en": "paint",
    "he": "צֶבַע",
-   "ru": "краска"
+   "ru": "краска",
+   "fr": "la peinture"
   }
  },
  {
@@ -9017,7 +10018,8 @@ export const CONCEPTS = [
   "t": {
    "en": "clay",
    "he": "חוֹמֶר",
-   "ru": "глина"
+   "ru": "глина",
+   "fr": "l'argile"
   }
  },
  {
@@ -9026,7 +10028,8 @@ export const CONCEPTS = [
   "t": {
    "en": "glue",
    "he": "דֶּבֶק",
-   "ru": "клей"
+   "ru": "клей",
+   "fr": "la colle"
   }
  },
  {
@@ -9035,7 +10038,8 @@ export const CONCEPTS = [
   "t": {
    "en": "paper",
    "he": "נְיָר",
-   "ru": "бумага"
+   "ru": "бумага",
+   "fr": "le papier"
   }
  },
  {
@@ -9044,7 +10048,8 @@ export const CONCEPTS = [
   "t": {
    "en": "crayon",
    "he": "צִבְעוֹנִי",
-   "ru": "мелок"
+   "ru": "мелок",
+   "fr": "le crayon de couleur"
   }
  },
  {
@@ -9053,7 +10058,8 @@ export const CONCEPTS = [
   "t": {
    "en": "marker",
    "he": "טוּשׁ",
-   "ru": "маркер"
+   "ru": "маркер",
+   "fr": "le marqueur"
   }
  },
  {
@@ -9062,7 +10068,8 @@ export const CONCEPTS = [
   "t": {
    "en": "ruler",
    "he": "סַרְגֵּל",
-   "ru": "линейка"
+   "ru": "линейка",
+   "fr": "la règle"
   }
  },
  {
@@ -9071,7 +10078,8 @@ export const CONCEPTS = [
   "t": {
    "en": "eraser",
    "he": "מוֹחֵק",
-   "ru": "ластик"
+   "ru": "ластик",
+   "fr": "la gomme"
   }
  },
  {
@@ -9080,7 +10088,8 @@ export const CONCEPTS = [
   "t": {
    "en": "sticker",
    "he": "מַדְבֵּקָה",
-   "ru": "наклейка"
+   "ru": "наклейка",
+   "fr": "l'autocollant"
   }
  },
  {
@@ -9089,7 +10098,8 @@ export const CONCEPTS = [
   "t": {
    "en": "drawing",
    "he": "צִיּוּר",
-   "ru": "рисунок"
+   "ru": "рисунок",
+   "fr": "le dessin"
   }
  },
  {
@@ -9098,7 +10108,8 @@ export const CONCEPTS = [
   "t": {
    "en": "respect",
    "he": "כָּבוֹד",
-   "ru": "уважение"
+   "ru": "уважение",
+   "fr": "le respect"
   }
  },
  {
@@ -9107,7 +10118,8 @@ export const CONCEPTS = [
   "t": {
    "en": "freedom",
    "he": "חוֹפֶשׁ",
-   "ru": "свобода"
+   "ru": "свобода",
+   "fr": "la liberté"
   }
  },
  {
@@ -9116,7 +10128,8 @@ export const CONCEPTS = [
   "t": {
    "en": "peace",
    "he": "שָׁלוֹם",
-   "ru": "мир"
+   "ru": "мир",
+   "fr": "la paix"
   }
  },
  {
@@ -9125,7 +10138,8 @@ export const CONCEPTS = [
   "t": {
    "en": "justice",
    "he": "צֶדֶק",
-   "ru": "справедливость"
+   "ru": "справедливость",
+   "fr": "la justice"
   }
  },
  {
@@ -9134,7 +10148,8 @@ export const CONCEPTS = [
   "t": {
    "en": "hope",
    "he": "תִּקְוָה",
-   "ru": "надежда"
+   "ru": "надежда",
+   "fr": "l'espoir"
   }
  },
  {
@@ -9143,7 +10158,8 @@ export const CONCEPTS = [
   "t": {
    "en": "truth",
    "he": "אֱמֶת",
-   "ru": "правда"
+   "ru": "правда",
+   "fr": "la vérité"
   }
  },
  {
@@ -9152,7 +10168,8 @@ export const CONCEPTS = [
   "t": {
    "en": "wisdom",
    "he": "חוֹכְמָה",
-   "ru": "мудрость"
+   "ru": "мудрость",
+   "fr": "la sagesse"
   }
  },
  {
@@ -9161,7 +10178,8 @@ export const CONCEPTS = [
   "t": {
    "en": "patience",
    "he": "סַבְלָנוּת",
-   "ru": "терпение"
+   "ru": "терпение",
+   "fr": "la patience"
   }
  },
  {
@@ -9170,7 +10188,8 @@ export const CONCEPTS = [
   "t": {
    "en": "courage",
    "he": "אוֹמֶץ",
-   "ru": "смелость"
+   "ru": "смелость",
+   "fr": "le courage"
   }
  },
  {
@@ -9179,7 +10198,8 @@ export const CONCEPTS = [
   "t": {
    "en": "friendship",
    "he": "יְדִידוּת",
-   "ru": "дружба"
+   "ru": "дружба",
+   "fr": "l'amitié"
   }
  }
 ];

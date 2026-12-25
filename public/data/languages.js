@@ -13,6 +13,10 @@ export const LANGUAGES = [
     nameIn: { he: 'אנגלית', en: 'English', ru: 'английский', fr: 'anglais' },
   },
   {
+    code: 'fr', flag: '🇫🇷', name: 'Français', dir: 'ltr', ttsLang: 'fr-FR',
+    nameIn: { he: 'צרפתית', en: 'French', ru: 'французский', fr: 'français' },
+  },
+  {
     code: 'ru', flag: '🇷🇺', name: 'Русский', dir: 'ltr', ttsLang: 'ru-RU',
     nameIn: { he: 'רוסית', en: 'Russian', ru: 'русский', fr: 'russe' },
   },

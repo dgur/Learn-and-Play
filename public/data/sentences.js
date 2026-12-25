@@ -7,7 +7,8 @@ export const SENTENCES = [
   "t": {
    "en": "Father and mother",
    "he": "אַבָּא וְאִמָּא",
-   "ru": "Папа и мама"
+   "ru": "Папа и мама",
+   "fr": "Papa et maman"
   }
  },
  {
@@ -16,7 +17,8 @@ export const SENTENCES = [
   "t": {
    "en": "A black cat",
    "he": "חָתוּל שָׁחוֹר",
-   "ru": "Чёрная кошка"
+   "ru": "Чёрная кошка",
+   "fr": "Un chat noir"
   }
  },
  {
@@ -25,7 +27,8 @@ export const SENTENCES = [
   "t": {
    "en": "Brown dog",
    "he": "כֶּלֶב חוּם",
-   "ru": "Коричневая собака"
+   "ru": "Коричневая собака",
+   "fr": "Un chien marron"
   }
  },
  {
@@ -34,7 +37,8 @@ export const SENTENCES = [
   "t": {
    "en": "Five red apples",
    "he": "חֲמִשָּׁה תַּפּוּחִים אֲדוּמִים",
-   "ru": "Пять красных яблок"
+   "ru": "Пять красных яблок",
+   "fr": "Cinq pommes rouges"
   }
  },
  {
@@ -43,7 +47,8 @@ export const SENTENCES = [
   "t": {
    "en": "Two blue eyes",
    "he": "שְׁתֵּי עֵינַיִם כְּחוּלוֹת",
-   "ru": "Два голубых глаза"
+   "ru": "Два голубых глаза",
+   "fr": "Deux yeux bleus"
   }
  },
  {
@@ -52,7 +57,8 @@ export const SENTENCES = [
   "t": {
    "en": "Bread and cheese",
    "he": "לֶחֶם וּגְבִינָה",
-   "ru": "Хлеб и сыр"
+   "ru": "Хлеб и сыр",
+   "fr": "Du pain et du fromage"
   }
  },
  {
@@ -61,7 +67,8 @@ export const SENTENCES = [
   "t": {
    "en": "Cold milk",
    "he": "חָלָב קַר",
-   "ru": "Холодное молоко"
+   "ru": "Холодное молоко",
+   "fr": "Du lait froid"
   }
  },
  {
@@ -70,7 +77,8 @@ export const SENTENCES = [
   "t": {
    "en": "A big house",
    "he": "בַּיִת גָּדוֹל",
-   "ru": "Большой дом"
+   "ru": "Большой дом",
+   "fr": "Une grande maison"
   }
  },
  {
@@ -79,7 +87,8 @@ export const SENTENCES = [
   "t": {
    "en": "The door is white",
    "he": "הַדֶּלֶת לְבָנָה",
-   "ru": "Дверь белая"
+   "ru": "Дверь белая",
+   "fr": "La porte est blanche"
   }
  },
  {
@@ -88,7 +97,8 @@ export const SENTENCES = [
   "t": {
    "en": "A red shirt",
    "he": "חוּלְצָה אֲדוּמָּה",
-   "ru": "Красная рубашка"
+   "ru": "Красная рубашка",
+   "fr": "Une chemise rouge"
   }
  },
  {
@@ -97,7 +107,8 @@ export const SENTENCES = [
   "t": {
    "en": "New shoes",
    "he": "נַעֲלַיִם חֲדָשׁוֹת",
-   "ru": "Новая обувь"
+   "ru": "Новая обувь",
+   "fr": "Des chaussures neuves"
   }
  },
  {
@@ -106,7 +117,8 @@ export const SENTENCES = [
   "t": {
    "en": "Three books",
    "he": "שְׁלוֹשָׁה סְפָרִים",
-   "ru": "Три книги"
+   "ru": "Три книги",
+   "fr": "Trois livres"
   }
  },
  {
@@ -115,7 +127,8 @@ export const SENTENCES = [
   "t": {
    "en": "Hot soup",
    "he": "מָרָק חַם",
-   "ru": "Горячий суп"
+   "ru": "Горячий суп",
+   "fr": "Une soupe chaude"
   }
  },
  {
@@ -124,7 +137,8 @@ export const SENTENCES = [
   "t": {
    "en": "A white rabbit",
    "he": "אַרְנָב לָבָן",
-   "ru": "Белый кролик"
+   "ru": "Белый кролик",
+   "fr": "Un lapin blanc"
   }
  },
  {
@@ -133,7 +147,8 @@ export const SENTENCES = [
   "t": {
    "en": "Small mouse",
    "he": "עַכְבָּר קָטָן",
-   "ru": "Маленькая мышь"
+   "ru": "Маленькая мышь",
+   "fr": "Une petite souris"
   }
  },
  {
@@ -142,7 +157,8 @@ export const SENTENCES = [
   "t": {
    "en": "The sun is hot",
    "he": "הַשֶּׁמֶשׁ חַמָּה",
-   "ru": "Солнце горячее"
+   "ru": "Солнце горячее",
+   "fr": "Le soleil est chaud"
   }
  },
  {
@@ -151,7 +167,8 @@ export const SENTENCES = [
   "t": {
    "en": "Fish swim in the sea",
    "he": "דָּגִים שָׂחִים בַּיָּם",
-   "ru": "Рыбы плавают в море"
+   "ru": "Рыбы плавают в море",
+   "fr": "Les poissons nagent dans la mer"
   }
  },
  {
@@ -160,7 +177,8 @@ export const SENTENCES = [
   "t": {
    "en": "A big tree",
    "he": "עֵץ גָּדוֹל",
-   "ru": "Большое дерево"
+   "ru": "Большое дерево",
+   "fr": "Un grand arbre"
   }
  },
  {
@@ -169,7 +187,8 @@ export const SENTENCES = [
   "t": {
    "en": "The baby sleeps",
    "he": "הַתִּינוֹק יָשֵׁן",
-   "ru": "Малыш спит"
+   "ru": "Малыш спит",
+   "fr": "Le bébé dort"
   }
  },
  {
@@ -178,7 +197,8 @@ export const SENTENCES = [
   "t": {
    "en": "I eat bread",
    "he": "אֲנִי אוֹכֵל לֶחֶם",
-   "ru": "Я ем хлеб"
+   "ru": "Я ем хлеб",
+   "fr": "Je mange du pain"
   }
  },
  {
@@ -187,7 +207,8 @@ export const SENTENCES = [
   "t": {
    "en": "I drink water",
    "he": "אֲנִי שׁוֹתֶה מַיִם",
-   "ru": "Я пью воду"
+   "ru": "Я пью воду",
+   "fr": "Je bois de l'eau"
   }
  },
  {
@@ -196,7 +217,8 @@ export const SENTENCES = [
   "t": {
    "en": "The bird can fly",
    "he": "הַצִּפּוֹר יְכוֹלָה לָעוּף",
-   "ru": "Птица умеет летать"
+   "ru": "Птица умеет летать",
+   "fr": "L'oiseau peut voler"
   }
  },
  {
@@ -205,7 +227,8 @@ export const SENTENCES = [
   "t": {
    "en": "The dog is happy",
    "he": "הַכֶּלֶב שָׂמֵחַ",
-   "ru": "Собака счастлива"
+   "ru": "Собака счастлива",
+   "fr": "Le chien est heureux"
   }
  },
  {
@@ -214,7 +237,8 @@ export const SENTENCES = [
   "t": {
    "en": "A beautiful flower",
    "he": "פֶּרַח יָפֶה",
-   "ru": "Красивый цветок"
+   "ru": "Красивый цветок",
+   "fr": "Une belle fleur"
   }
  },
  {
@@ -223,7 +247,8 @@ export const SENTENCES = [
   "t": {
    "en": "I read a book",
    "he": "אֲנִי קוֹרֵא סֵפֶר",
-   "ru": "Я читаю книгу"
+   "ru": "Я читаю книгу",
+   "fr": "Je lis un livre"
   }
  },
  {
@@ -232,7 +257,8 @@ export const SENTENCES = [
   "t": {
    "en": "Cold rain",
    "he": "גֶּשֶׁם קַר",
-   "ru": "Холодный дождь"
+   "ru": "Холодный дождь",
+   "fr": "Une pluie froide"
   }
  },
  {
@@ -241,7 +267,8 @@ export const SENTENCES = [
   "t": {
    "en": "The cat sits on the chair",
    "he": "הַחָתוּל יוֹשֵׁב עַל הַכִּסֵּא",
-   "ru": "Кошка сидит на стуле"
+   "ru": "Кошка сидит на стуле",
+   "fr": "Le chat est assis sur la chaise"
   }
  },
  {
@@ -250,7 +277,8 @@ export const SENTENCES = [
   "t": {
    "en": "Good morning",
    "he": "בּוֹקֶר טוֹב",
-   "ru": "Доброе утро"
+   "ru": "Доброе утро",
+   "fr": "Bonjour"
   }
  },
  {
@@ -259,7 +287,8 @@ export const SENTENCES = [
   "t": {
    "en": "The mountain is tall",
    "he": "הַהַר גָּבוֹהַּ",
-   "ru": "Гора высокая"
+   "ru": "Гора высокая",
+   "fr": "La montagne est haute"
   }
  },
  {
@@ -268,7 +297,8 @@ export const SENTENCES = [
   "t": {
    "en": "Open the door",
    "he": "פְּתַח אֶת הַדֶּלֶת",
-   "ru": "Открой дверь"
+   "ru": "Открой дверь",
+   "fr": "Ouvre la porte"
   }
  },
  {
@@ -277,7 +307,8 @@ export const SENTENCES = [
   "t": {
    "en": "The room is clean",
    "he": "הַחֶדֶר נָקִי",
-   "ru": "Комната чистая"
+   "ru": "Комната чистая",
+   "fr": "La chambre est propre"
   }
  },
  {
@@ -286,7 +317,8 @@ export const SENTENCES = [
   "t": {
    "en": "The bag is full",
    "he": "הַתִּיק מָלֵא",
-   "ru": "Сумка полная"
+   "ru": "Сумка полная",
+   "fr": "Le sac est plein"
   }
  },
  {
@@ -295,7 +327,8 @@ export const SENTENCES = [
   "t": {
    "en": "Today is Monday",
    "he": "הַיּוֹם יוֹם שֵׁנִי",
-   "ru": "Сегодня понедельник"
+   "ru": "Сегодня понедельник",
+   "fr": "Aujourd'hui, c'est lundi"
   }
  },
  {
@@ -304,7 +337,8 @@ export const SENTENCES = [
   "t": {
    "en": "Tomorrow is a new day",
    "he": "מָחָר יוֹם חָדָשׁ",
-   "ru": "Завтра новый день"
+   "ru": "Завтра новый день",
+   "fr": "Demain est un nouveau jour"
   }
  },
  {
@@ -313,7 +347,8 @@ export const SENTENCES = [
   "t": {
    "en": "The city is big",
    "he": "הָעִיר גְּדוֹלָה",
-   "ru": "Город большой"
+   "ru": "Город большой",
+   "fr": "La ville est grande"
   }
  },
  {
@@ -322,7 +357,8 @@ export const SENTENCES = [
   "t": {
    "en": "We go to the park",
    "he": "אֲנַחְנוּ הוֹלְכִים לַפַּארְק",
-   "ru": "Мы идём в парк"
+   "ru": "Мы идём в парк",
+   "fr": "Nous allons au parc"
   }
  },
  {
@@ -331,7 +367,8 @@ export const SENTENCES = [
   "t": {
    "en": "The train is fast",
    "he": "הָרַכֶּבֶת מְהִירָה",
-   "ru": "Поезд быстрый"
+   "ru": "Поезд быстрый",
+   "fr": "Le train est rapide"
   }
  },
  {
@@ -340,7 +377,8 @@ export const SENTENCES = [
   "t": {
    "en": "I have a ticket",
    "he": "יֵשׁ לִי כַּרְטִיס",
-   "ru": "У меня есть билет"
+   "ru": "У меня есть билет",
+   "fr": "J'ai un billet"
   }
  },
  {
@@ -349,7 +387,8 @@ export const SENTENCES = [
   "t": {
    "en": "The weather is sunny",
    "he": "מֶזֶג הָאֲוִיר שִׁמְשִׁי",
-   "ru": "Погода солнечная"
+   "ru": "Погода солнечная",
+   "fr": "Le temps est ensoleillé"
   }
  },
  {
@@ -358,7 +397,8 @@ export const SENTENCES = [
   "t": {
    "en": "Winter is cold",
    "he": "הַחֹרֶף קַר",
-   "ru": "Зима холодная"
+   "ru": "Зима холодная",
+   "fr": "L'hiver est froid"
   }
  },
  {
@@ -367,7 +407,8 @@ export const SENTENCES = [
   "t": {
    "en": "I eat a red tomato",
    "he": "אֲנִי אוֹכֵל עַגְבָנִיָּה אֲדֻמָּה",
-   "ru": "Я ем красный помидор"
+   "ru": "Я ем красный помидор",
+   "fr": "Je mange une tomate rouge"
   }
  },
  {
@@ -376,7 +417,8 @@ export const SENTENCES = [
   "t": {
    "en": "The lion is strong",
    "he": "הָאַרְיֵה חָזָק",
-   "ru": "Лев сильный"
+   "ru": "Лев сильный",
+   "fr": "Le lion est fort"
   }
  },
  {
@@ -385,7 +427,8 @@ export const SENTENCES = [
   "t": {
    "en": "The butterfly is beautiful",
    "he": "הַפַּרְפַּר יָפֶה",
-   "ru": "Бабочка красивая"
+   "ru": "Бабочка красивая",
+   "fr": "Le papillon est beau"
   }
  },
  {
@@ -394,7 +437,8 @@ export const SENTENCES = [
   "t": {
    "en": "I am hungry and thirsty",
    "he": "אֲנִי רָעֵב וְצָמֵא",
-   "ru": "Я голодный и хочу пить"
+   "ru": "Я голодный и хочу пить",
+   "fr": "J'ai faim et soif"
   }
  },
  {
@@ -403,7 +447,8 @@ export const SENTENCES = [
   "t": {
    "en": "The boy is brave",
    "he": "הַיֶּלֶד אַמִּיץ",
-   "ru": "Мальчик смелый"
+   "ru": "Мальчик смелый",
+   "fr": "Le garçon est courageux"
   }
  },
  {
@@ -412,7 +457,8 @@ export const SENTENCES = [
   "t": {
    "en": "My heart is strong",
    "he": "הַלֵּב שֶׁלִּי חָזָק",
-   "ru": "Моё сердце сильное"
+   "ru": "Моё сердце сильное",
+   "fr": "Mon cœur est fort"
   }
  },
  {
@@ -421,7 +467,8 @@ export const SENTENCES = [
   "t": {
    "en": "The cat is behind the door",
    "he": "הַחָתוּל מֵאֲחוֹרֵי הַדֶּלֶת",
-   "ru": "Кошка за дверью"
+   "ru": "Кошка за дверью",
+   "fr": "Le chat est derrière la porte"
   }
  },
  {
@@ -430,7 +477,8 @@ export const SENTENCES = [
   "t": {
    "en": "Where is my friend?",
    "he": "אֵיפֹה הֶחָבֵר שֶׁלִּי?",
-   "ru": "Где мой друг?"
+   "ru": "Где мой друг?",
+   "fr": "Où est mon ami ?"
   }
  },
  {
@@ -439,7 +487,8 @@ export const SENTENCES = [
   "t": {
    "en": "Thank you, my friend",
    "he": "תּוֹדָה, חָבֵר שֶׁלִּי",
-   "ru": "Спасибо, мой друг"
+   "ru": "Спасибо, мой друг",
+   "fr": "Merci, mon ami"
   }
  },
  {
@@ -448,7 +497,8 @@ export const SENTENCES = [
   "t": {
    "en": "The lamp is on the table",
    "he": "הַמְּנוֹרָה עַל הַשֻּׁלְחָן",
-   "ru": "Лампа на столе"
+   "ru": "Лампа на столе",
+   "fr": "La lampe est sur la table"
   }
  },
  {
@@ -457,7 +507,8 @@ export const SENTENCES = [
   "t": {
    "en": "I see a picture",
    "he": "אֲנִי רוֹאֶה תְּמוּנָה",
-   "ru": "Я вижу картину"
+   "ru": "Я вижу картину",
+   "fr": "Je vois une image"
   }
  },
  {
@@ -466,7 +517,8 @@ export const SENTENCES = [
   "t": {
    "en": "The cup is in the kitchen",
    "he": "הַכּוֹס בַּמִּטְבָּח",
-   "ru": "Чашка на кухне"
+   "ru": "Чашка на кухне",
+   "fr": "La tasse est dans la cuisine"
   }
  },
  {
@@ -475,7 +527,8 @@ export const SENTENCES = [
   "t": {
    "en": "Please give me a spoon",
    "he": "בְּבַקָּשָׁה תֵּן לִי כַּפִּית",
-   "ru": "Пожалуйста, дай мне ложку"
+   "ru": "Пожалуйста, дай мне ложку",
+   "fr": "Donne-moi une cuillère, s'il te plaît"
   }
  },
  {
@@ -484,7 +537,8 @@ export const SENTENCES = [
   "t": {
    "en": "I wash my hands",
    "he": "אֲנִי רוֹחֵץ אֶת הַיָּדַיִם",
-   "ru": "Я мою руки"
+   "ru": "Я мою руки",
+   "fr": "Je me lave les mains"
   }
  },
  {
@@ -493,7 +547,8 @@ export const SENTENCES = [
   "t": {
    "en": "We build a house",
    "he": "אֲנַחְנוּ בּוֹנִים בַּיִת",
-   "ru": "Мы строим дом"
+   "ru": "Мы строим дом",
+   "fr": "Nous construisons une maison"
   }
  },
  {
@@ -502,7 +557,8 @@ export const SENTENCES = [
   "t": {
    "en": "I wear a blue shirt",
    "he": "אֲנִי לוֹבֵשׁ חוּלְצָה כְּחֻלָּה",
-   "ru": "Я ношу синюю рубашку"
+   "ru": "Я ношу синюю рубашку",
+   "fr": "Je porte une chemise bleue"
   }
  },
  {
@@ -511,7 +567,8 @@ export const SENTENCES = [
   "t": {
    "en": "I cannot find my key",
    "he": "אֲנִי לֹא מוֹצֵא אֶת הַמַּפְתֵּחַ שֶׁלִּי",
-   "ru": "Я не могу найти свой ключ"
+   "ru": "Я не могу найти свой ключ",
+   "fr": "Je ne trouve pas ma clé"
   }
  },
  {
@@ -520,7 +577,8 @@ export const SENTENCES = [
   "t": {
    "en": "Gold is yellow",
    "he": "הַזָּהָב צָהֹב",
-   "ru": "Золото жёлтое"
+   "ru": "Золото жёлтое",
+   "fr": "L'or est jaune"
   }
  },
  {
@@ -529,7 +587,8 @@ export const SENTENCES = [
   "t": {
    "en": "The doctor helps people",
    "he": "הָרוֹפֵא עוֹזֵר לַאֲנָשִׁים",
-   "ru": "Врач помогает людям"
+   "ru": "Врач помогает людям",
+   "fr": "Le médecin aide les gens"
   }
  },
  {
@@ -538,7 +597,8 @@ export const SENTENCES = [
   "t": {
    "en": "The farmer works in the garden",
    "he": "הַחַקְלַאי עוֹבֵד בַּגִּנָּה",
-   "ru": "Фермер работает в саду"
+   "ru": "Фермер работает в саду",
+   "fr": "Le fermier travaille dans le jardin"
   }
  },
  {
@@ -547,7 +607,8 @@ export const SENTENCES = [
   "t": {
    "en": "The writer writes a story",
    "he": "הַסּוֹפֵר כּוֹתֵב סִפּוּר",
-   "ru": "Писатель пишет рассказ"
+   "ru": "Писатель пишет рассказ",
+   "fr": "L'écrivain écrit une histoire"
   }
  },
  {
@@ -556,7 +617,8 @@ export const SENTENCES = [
   "t": {
    "en": "The king and the queen",
    "he": "הַמֶּלֶךְ וְהַמַּלְכָּה",
-   "ru": "Король и королева"
+   "ru": "Король и королева",
+   "fr": "Le roi et la reine"
   }
  },
  {
@@ -565,7 +627,8 @@ export const SENTENCES = [
   "t": {
    "en": "Our team is the winner",
    "he": "הַקְּבוּצָה שֶׁלָּנוּ הִיא הַמְּנַצַּחַת",
-   "ru": "Наша команда — победитель"
+   "ru": "Наша команда — победитель",
+   "fr": "Notre équipe est la gagnante"
   }
  },
  {
@@ -574,7 +637,8 @@ export const SENTENCES = [
   "t": {
    "en": "I play soccer with friends",
    "he": "אֲנִי מְשַׂחֵק כַּדּוּרֶגֶל עִם חֲבֵרִים",
-   "ru": "Я играю в футбол с друзьями"
+   "ru": "Я играю в футбол с друзьями",
+   "fr": "Je joue au football avec des amis"
   }
  },
  {
@@ -583,7 +647,8 @@ export const SENTENCES = [
   "t": {
    "en": "She sings a song",
    "he": "הִיא שָׁרָה שִׁיר",
-   "ru": "Она поёт песню"
+   "ru": "Она поёт песню",
+   "fr": "Elle chante une chanson"
   }
  },
  {
@@ -592,7 +657,8 @@ export const SENTENCES = [
   "t": {
    "en": "The piano is big",
    "he": "הַפְּסַנְתֵּר גָּדוֹל",
-   "ru": "Пианино большое"
+   "ru": "Пианино большое",
+   "fr": "Le piano est grand"
   }
  },
  {
@@ -601,7 +667,8 @@ export const SENTENCES = [
   "t": {
    "en": "A hundred stars",
    "he": "מֵאָה כּוֹכָבִים",
-   "ru": "Сто звёзд"
+   "ru": "Сто звёзд",
+   "fr": "Cent étoiles"
   }
  },
  {
@@ -610,7 +677,8 @@ export const SENTENCES = [
   "t": {
    "en": "I draw a circle",
    "he": "אֲנִי מְצַיֵּר עִגּוּל",
-   "ru": "Я рисую круг"
+   "ru": "Я рисую круг",
+   "fr": "Je dessine un cercle"
   }
  },
  {
@@ -619,7 +687,8 @@ export const SENTENCES = [
   "t": {
    "en": "Happy birthday to you!",
    "he": "יוֹם הֻלֶּדֶת שָׂמֵחַ לְךָ!",
-   "ru": "С днём рождения!"
+   "ru": "С днём рождения!",
+   "fr": "Joyeux anniversaire !"
   }
  },
  {
@@ -628,7 +697,8 @@ export const SENTENCES = [
   "t": {
    "en": "We are on vacation",
    "he": "אֲנַחְנוּ בְּחֻפְשָׁה",
-   "ru": "Мы в отпуске"
+   "ru": "Мы в отпуске",
+   "fr": "Nous sommes en vacances"
   }
  },
  {
@@ -637,7 +707,8 @@ export const SENTENCES = [
   "t": {
    "en": "Our flag is blue and white",
    "he": "הַדֶּגֶל שֶׁלָּנוּ כָּחֹל וְלָבָן",
-   "ru": "Наш флаг синий и белый"
+   "ru": "Наш флаг синий и белый",
+   "fr": "Notre drapeau est bleu et blanc"
   }
  },
  {
@@ -646,7 +717,8 @@ export const SENTENCES = [
   "t": {
    "en": "The robot is on the screen",
    "he": "הָרוֹבּוֹט עַל הַמָּסָךְ",
-   "ru": "Робот на экране"
+   "ru": "Робот на экране",
+   "fr": "Le robot est sur l'écran"
   }
  },
  {
@@ -655,7 +727,8 @@ export const SENTENCES = [
   "t": {
    "en": "I need medicine",
    "he": "אֲנִי צָרִיךְ תְּרוּפָה",
-   "ru": "Мне нужно лекарство"
+   "ru": "Мне нужно лекарство",
+   "fr": "J'ai besoin de médicaments"
   }
  },
  {
@@ -664,7 +737,8 @@ export const SENTENCES = [
   "t": {
    "en": "I have a headache",
    "he": "יֵשׁ לִי כְּאֵב רֹאשׁ",
-   "ru": "У меня болит голова"
+   "ru": "У меня болит голова",
+   "fr": "J'ai mal à la tête"
   }
  },
  {
@@ -673,7 +747,8 @@ export const SENTENCES = [
   "t": {
    "en": "There are a lot of stars in the sky",
    "he": "יֵשׁ הַרְבֵּה כּוֹכָבִים בַּשָּׁמַיִם",
-   "ru": "На небе много звёзд"
+   "ru": "На небе много звёзд",
+   "fr": "Il y a beaucoup d’étoiles dans le ciel"
   }
  }
 ];

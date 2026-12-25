@@ -9,12 +9,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֵי",
     "en": "A",
-    "ru": "эй"
+    "ru": "эй",
+    "fr": "a"
    },
    "example": {
     "en": "Apple",
     "he": "תַּפּוּחַ",
-    "ru": "яблоко"
+    "ru": "яблоко",
+    "fr": "la pomme"
    }
   },
   {
@@ -24,12 +26,14 @@ export const ALPHABETS = {
    "name": {
     "he": "בִּי",
     "en": "B",
-    "ru": "би"
+    "ru": "би",
+    "fr": "bi"
    },
    "example": {
     "en": "Ball",
     "he": "כַּדּוּר",
-    "ru": "мяч"
+    "ru": "мяч",
+    "fr": "le ballon"
    }
   },
   {
@@ -39,12 +43,14 @@ export const ALPHABETS = {
    "name": {
     "he": "סִי",
     "en": "C",
-    "ru": "си"
+    "ru": "си",
+    "fr": "si"
    },
    "example": {
     "en": "Cat",
     "he": "חָתוּל",
-    "ru": "кошка"
+    "ru": "кошка",
+    "fr": "le chat"
    }
   },
   {
@@ -54,12 +60,14 @@ export const ALPHABETS = {
    "name": {
     "he": "דִי",
     "en": "D",
-    "ru": "ди"
+    "ru": "ди",
+    "fr": "di"
    },
    "example": {
     "en": "Dog",
     "he": "כֶּלֶב",
-    "ru": "собака"
+    "ru": "собака",
+    "fr": "le chien"
    }
   },
   {
@@ -69,12 +77,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אִי",
     "en": "E",
-    "ru": "и"
+    "ru": "и",
+    "fr": "i"
    },
    "example": {
     "en": "Egg",
     "he": "בֵּיצָה",
-    "ru": "яйцо"
+    "ru": "яйцо",
+    "fr": "l'œuf"
    }
   },
   {
@@ -84,12 +94,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֶף",
     "en": "F",
-    "ru": "эф"
+    "ru": "эф",
+    "fr": "ef"
    },
    "example": {
     "en": "Fish",
     "he": "דָּג",
-    "ru": "рыба"
+    "ru": "рыба",
+    "fr": "le poisson"
    }
   },
   {
@@ -99,12 +111,14 @@ export const ALPHABETS = {
    "name": {
     "he": "גִ׳י",
     "en": "G",
-    "ru": "джи"
+    "ru": "джи",
+    "fr": "dji"
    },
    "example": {
     "en": "Grape",
     "he": "עֵנָב",
-    "ru": "виноград"
+    "ru": "виноград",
+    "fr": "le raisin"
    }
   },
   {
@@ -114,12 +128,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֵיצ׳",
     "en": "H",
-    "ru": "эйч"
+    "ru": "эйч",
+    "fr": "eitch"
    },
    "example": {
     "en": "House",
     "he": "בַּיִת",
-    "ru": "дом"
+    "ru": "дом",
+    "fr": "la maison"
    }
   },
   {
@@ -129,12 +145,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אַי",
     "en": "I",
-    "ru": "ай"
+    "ru": "ай",
+    "fr": "aï"
    },
    "example": {
     "en": "Ice cream",
     "he": "גְּלִידָה",
-    "ru": "мороженое"
+    "ru": "мороженое",
+    "fr": "la glace"
    }
   },
   {
@@ -144,12 +162,14 @@ export const ALPHABETS = {
    "name": {
     "he": "גֵ׳יי",
     "en": "J",
-    "ru": "джей"
+    "ru": "джей",
+    "fr": "djéï"
    },
    "example": {
     "en": "Juice",
     "he": "מִיץ",
-    "ru": "сок"
+    "ru": "сок",
+    "fr": "le jus"
    }
   },
   {
@@ -159,12 +179,14 @@ export const ALPHABETS = {
    "name": {
     "he": "כֵּיי",
     "en": "K",
-    "ru": "кей"
+    "ru": "кей",
+    "fr": "kéï"
    },
    "example": {
     "en": "Key",
     "he": "מַפְתֵּחַ",
-    "ru": "ключ"
+    "ru": "ключ",
+    "fr": "la clé"
    }
   },
   {
@@ -174,12 +196,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֶל",
     "en": "L",
-    "ru": "эл"
+    "ru": "эл",
+    "fr": "el"
    },
    "example": {
     "en": "Lion",
     "he": "אַרְיֵה",
-    "ru": "лев"
+    "ru": "лев",
+    "fr": "le lion"
    }
   },
   {
@@ -189,12 +213,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֶם",
     "en": "M",
-    "ru": "эм"
+    "ru": "эм",
+    "fr": "em"
    },
    "example": {
     "en": "Moon",
     "he": "יָרֵחַ",
-    "ru": "луна"
+    "ru": "луна",
+    "fr": "la lune"
    }
   },
   {
@@ -204,12 +230,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֶן",
     "en": "N",
-    "ru": "эн"
+    "ru": "эн",
+    "fr": "en"
    },
    "example": {
     "en": "Nose",
     "he": "אַף",
-    "ru": "нос"
+    "ru": "нос",
+    "fr": "le nez"
    }
   },
   {
@@ -219,12 +247,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אוֹ",
     "en": "O",
-    "ru": "оу"
+    "ru": "оу",
+    "fr": "o"
    },
    "example": {
     "en": "Orange",
     "he": "כָּתוֹם",
-    "ru": "оранжевый"
+    "ru": "оранжевый",
+    "fr": "orange"
    }
   },
   {
@@ -234,12 +264,14 @@ export const ALPHABETS = {
    "name": {
     "he": "פִּי",
     "en": "P",
-    "ru": "пи"
+    "ru": "пи",
+    "fr": "pi"
    },
    "example": {
     "en": "Pen",
     "he": "עֵט",
-    "ru": "ручка"
+    "ru": "ручка",
+    "fr": "le stylo"
    }
   },
   {
@@ -249,12 +281,14 @@ export const ALPHABETS = {
    "name": {
     "he": "קְיוּ",
     "en": "Q",
-    "ru": "кью"
+    "ru": "кью",
+    "fr": "kiou"
    },
    "example": {
     "en": "Queen",
     "he": "מַלְכָּה",
-    "ru": "королева"
+    "ru": "королева",
+    "fr": "la reine"
    }
   },
   {
@@ -264,12 +298,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אָר",
     "en": "R",
-    "ru": "ар"
+    "ru": "ар",
+    "fr": "ar"
    },
    "example": {
     "en": "Rain",
     "he": "גֶּשֶׁם",
-    "ru": "дождь"
+    "ru": "дождь",
+    "fr": "la pluie"
    }
   },
   {
@@ -279,12 +315,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֶס",
     "en": "S",
-    "ru": "эс"
+    "ru": "эс",
+    "fr": "es"
    },
    "example": {
     "en": "Sun",
     "he": "שֶׁמֶשׁ",
-    "ru": "солнце"
+    "ru": "солнце",
+    "fr": "le soleil"
    }
   },
   {
@@ -294,12 +332,14 @@ export const ALPHABETS = {
    "name": {
     "he": "טִי",
     "en": "T",
-    "ru": "ти"
+    "ru": "ти",
+    "fr": "ti"
    },
    "example": {
     "en": "Tree",
     "he": "עֵץ",
-    "ru": "дерево"
+    "ru": "дерево",
+    "fr": "l'arbre"
    }
   },
   {
@@ -309,12 +349,14 @@ export const ALPHABETS = {
    "name": {
     "he": "יוּ",
     "en": "U",
-    "ru": "ю"
+    "ru": "ю",
+    "fr": "you"
    },
    "example": {
     "en": "Umbrella",
     "he": "מִטְרִיָּה",
-    "ru": "зонт"
+    "ru": "зонт",
+    "fr": "le parapluie"
    }
   },
   {
@@ -324,12 +366,14 @@ export const ALPHABETS = {
    "name": {
     "he": "וִי",
     "en": "V",
-    "ru": "ви"
+    "ru": "ви",
+    "fr": "vi"
    },
    "example": {
     "en": "Violin",
     "he": "כִּנּוֹר",
-    "ru": "скрипка"
+    "ru": "скрипка",
+    "fr": "le violon"
    }
   },
   {
@@ -339,12 +383,14 @@ export const ALPHABETS = {
    "name": {
     "he": "דַבְּלְיוּ",
     "en": "W",
-    "ru": "дабл-ю"
+    "ru": "дабл-ю",
+    "fr": "double-you"
    },
    "example": {
     "en": "Water",
     "he": "מַיִם",
-    "ru": "вода"
+    "ru": "вода",
+    "fr": "l'eau"
    }
   },
   {
@@ -354,12 +400,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֶקְס",
     "en": "X",
-    "ru": "экс"
+    "ru": "экс",
+    "fr": "ex"
    },
    "example": {
     "en": "X-ray",
     "he": "צִילוּם רֶנְטְגֶן",
-    "ru": "рентген"
+    "ru": "рентген",
+    "fr": "X-ray"
    }
   },
   {
@@ -369,12 +417,14 @@ export const ALPHABETS = {
    "name": {
     "he": "וַואי",
     "en": "Y",
-    "ru": "уай"
+    "ru": "уай",
+    "fr": "ouaï"
    },
    "example": {
     "en": "Yellow",
     "he": "צָהוֹב",
-    "ru": "жёлтый"
+    "ru": "жёлтый",
+    "fr": "jaune"
    }
   },
   {
@@ -384,12 +434,14 @@ export const ALPHABETS = {
    "name": {
     "he": "זֶד",
     "en": "Z",
-    "ru": "зед"
+    "ru": "зед",
+    "fr": "zed"
    },
    "example": {
     "en": "Zebra",
     "he": "זֶבְּרָה",
-    "ru": "зебра"
+    "ru": "зебра",
+    "fr": "le zèbre"
    }
   }
  ],
@@ -401,12 +453,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Alef",
     "he": "אָלֶף",
-    "ru": "алеф"
+    "ru": "алеф",
+    "fr": "alef"
    },
    "example": {
     "en": "mother",
     "he": "אִמָּא",
-    "ru": "мама"
+    "ru": "мама",
+    "fr": "la mère"
    }
   },
   {
@@ -416,12 +470,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Bet",
     "he": "בֵּית",
-    "ru": "бет"
+    "ru": "бет",
+    "fr": "bet"
    },
    "example": {
     "en": "house",
     "he": "בַּיִת",
-    "ru": "дом"
+    "ru": "дом",
+    "fr": "la maison"
    }
   },
   {
@@ -431,12 +487,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Gimel",
     "he": "גִּימֶל",
-    "ru": "гимель"
+    "ru": "гимель",
+    "fr": "guimel"
    },
    "example": {
     "en": "ice cream",
     "he": "גְּלִידָה",
-    "ru": "мороженое"
+    "ru": "мороженое",
+    "fr": "la glace"
    }
   },
   {
@@ -446,12 +504,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Dalet",
     "he": "דָּלֶת",
-    "ru": "далет"
+    "ru": "далет",
+    "fr": "dalet"
    },
    "example": {
     "en": "fish",
     "he": "דָּג",
-    "ru": "рыба"
+    "ru": "рыба",
+    "fr": "le poisson"
    }
   },
   {
@@ -461,12 +521,14 @@ export const ALPHABETS = {
    "name": {
     "en": "He",
     "he": "הֵא",
-    "ru": "хе"
+    "ru": "хе",
+    "fr": "hé"
    },
    "example": {
     "en": "mountain",
     "he": "הַר",
-    "ru": "гора"
+    "ru": "гора",
+    "fr": "la montagne"
    }
   },
   {
@@ -476,12 +538,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Vav",
     "he": "וָו",
-    "ru": "вав"
+    "ru": "вав",
+    "fr": "vav"
    },
    "example": {
     "en": "rose",
     "he": "וֶרֶד",
-    "ru": "роза"
+    "ru": "роза",
+    "fr": "rose"
    }
   },
   {
@@ -491,12 +555,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Zayin",
     "he": "זַיִן",
-    "ru": "зайн"
+    "ru": "зайн",
+    "fr": "zaïn"
    },
    "example": {
     "en": "zebra",
     "he": "זֶבְּרָה",
-    "ru": "зебра"
+    "ru": "зебра",
+    "fr": "le zèbre"
    }
   },
   {
@@ -506,12 +572,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Het",
     "he": "חֵית",
-    "ru": "хет"
+    "ru": "хет",
+    "fr": "het"
    },
    "example": {
     "en": "cat",
     "he": "חָתוּל",
-    "ru": "кошка"
+    "ru": "кошка",
+    "fr": "le chat"
    }
   },
   {
@@ -521,12 +589,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Tet",
     "he": "טֵית",
-    "ru": "тет"
+    "ru": "тет",
+    "fr": "tet"
    },
    "example": {
     "en": "pilot",
     "he": "טַיָּס",
-    "ru": "пилот"
+    "ru": "пилот",
+    "fr": "le pilote"
    }
   },
   {
@@ -536,12 +606,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Yod",
     "he": "יוֹד",
-    "ru": "йод"
+    "ru": "йод",
+    "fr": "yod"
    },
    "example": {
     "en": "hand",
     "he": "יָד",
-    "ru": "рука"
+    "ru": "рука",
+    "fr": "la main"
    }
   },
   {
@@ -551,12 +623,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Kaf",
     "he": "כַּף",
-    "ru": "каф"
+    "ru": "каф",
+    "fr": "kaf"
    },
    "example": {
     "en": "dog",
     "he": "כֶּלֶב",
-    "ru": "собака"
+    "ru": "собака",
+    "fr": "le chien"
    }
   },
   {
@@ -566,12 +640,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Lamed",
     "he": "לָמֶד",
-    "ru": "ламед"
+    "ru": "ламед",
+    "fr": "lamed"
    },
    "example": {
     "en": "bread",
     "he": "לֶחֶם",
-    "ru": "хлеб"
+    "ru": "хлеб",
+    "fr": "le pain"
    }
   },
   {
@@ -581,12 +657,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Mem",
     "he": "מֵם",
-    "ru": "мем"
+    "ru": "мем",
+    "fr": "mem"
    },
    "example": {
     "en": "water",
     "he": "מַיִם",
-    "ru": "вода"
+    "ru": "вода",
+    "fr": "l'eau"
    }
   },
   {
@@ -596,12 +674,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Nun",
     "he": "נוּן",
-    "ru": "нун"
+    "ru": "нун",
+    "fr": "noun"
    },
    "example": {
     "en": "shoe",
     "he": "נַעַל",
-    "ru": "обувь"
+    "ru": "обувь",
+    "fr": "shoe"
    }
   },
   {
@@ -611,12 +691,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Samekh",
     "he": "סָמֶךְ",
-    "ru": "самех"
+    "ru": "самех",
+    "fr": "samekh"
    },
    "example": {
     "en": "horse",
     "he": "סוּס",
-    "ru": "лошадь"
+    "ru": "лошадь",
+    "fr": "le cheval"
    }
   },
   {
@@ -626,12 +708,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Ayin",
     "he": "עַיִן",
-    "ru": "айн"
+    "ru": "айн",
+    "fr": "aïn"
    },
    "example": {
     "en": "eye",
     "he": "עַיִן",
-    "ru": "глаз"
+    "ru": "глаз",
+    "fr": "l'œil"
    }
   },
   {
@@ -641,12 +725,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Pe",
     "he": "פֵּא",
-    "ru": "пе"
+    "ru": "пе",
+    "fr": "pé"
    },
    "example": {
     "en": "mouth",
     "he": "פֶּה",
-    "ru": "рот"
+    "ru": "рот",
+    "fr": "la bouche"
    }
   },
   {
@@ -656,12 +742,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Tsadi",
     "he": "צַדִי",
-    "ru": "цади"
+    "ru": "цади",
+    "fr": "tsadi"
    },
    "example": {
     "en": "bird",
     "he": "צִפּוֹר",
-    "ru": "птица"
+    "ru": "птица",
+    "fr": "l'oiseau"
    }
   },
   {
@@ -671,12 +759,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Qof",
     "he": "קוֹף",
-    "ru": "коф"
+    "ru": "коф",
+    "fr": "kof"
    },
    "example": {
     "en": "monkey",
     "he": "קוֹף",
-    "ru": "обезьяна"
+    "ru": "обезьяна",
+    "fr": "le singe"
    }
   },
   {
@@ -686,12 +776,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Resh",
     "he": "רֵישׁ",
-    "ru": "реш"
+    "ru": "реш",
+    "fr": "rech"
    },
    "example": {
     "en": "head",
     "he": "רֹאשׁ",
-    "ru": "голова"
+    "ru": "голова",
+    "fr": "la tête"
    }
   },
   {
@@ -701,12 +793,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Shin",
     "he": "שִׁין",
-    "ru": "шин"
+    "ru": "шин",
+    "fr": "chine"
    },
    "example": {
     "en": "sun",
     "he": "שֶׁמֶשׁ",
-    "ru": "солнце"
+    "ru": "солнце",
+    "fr": "le soleil"
    }
   },
   {
@@ -716,12 +810,14 @@ export const ALPHABETS = {
    "name": {
     "en": "Tav",
     "he": "תָּו",
-    "ru": "тав"
+    "ru": "тав",
+    "fr": "tav"
    },
    "example": {
     "en": "apple",
     "he": "תַּפּוּחַ",
-    "ru": "яблоко"
+    "ru": "яблоко",
+    "fr": "la pomme"
    }
   }
  ],
@@ -733,12 +829,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אָ",
     "ru": "а",
-    "en": "a"
+    "en": "a",
+    "fr": "a"
    },
    "example": {
     "en": "watermelon",
     "he": "אֲבַטִּיחַ",
-    "ru": "Арбуз"
+    "ru": "Арбуз",
+    "fr": "la pastèque"
    }
   },
   {
@@ -748,12 +846,14 @@ export const ALPHABETS = {
    "name": {
     "he": "בּ",
     "ru": "бэ",
-    "en": "be"
+    "en": "be",
+    "fr": "bé"
    },
    "example": {
     "en": "banana",
     "he": "בָּנָנָה",
-    "ru": "Банан"
+    "ru": "Банан",
+    "fr": "la banane"
    }
   },
   {
@@ -763,12 +863,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ו",
     "ru": "вэ",
-    "en": "ve"
+    "en": "ve",
+    "fr": "vé"
    },
    "example": {
     "en": "water",
     "he": "מַיִם",
-    "ru": "Вода"
+    "ru": "Вода",
+    "fr": "l'eau"
    }
   },
   {
@@ -778,12 +880,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ג",
     "ru": "гэ",
-    "en": "ghe"
+    "en": "ghe",
+    "fr": "gué"
    },
    "example": {
     "en": "mountain",
     "he": "הַר",
-    "ru": "Гора"
+    "ru": "Гора",
+    "fr": "la montagne"
    }
   },
   {
@@ -793,12 +897,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ד",
     "ru": "дэ",
-    "en": "de"
+    "en": "de",
+    "fr": "dé"
    },
    "example": {
     "en": "house",
     "he": "בַּיִת",
-    "ru": "Дом"
+    "ru": "Дом",
+    "fr": "la maison"
    }
   },
   {
@@ -808,12 +914,14 @@ export const ALPHABETS = {
    "name": {
     "he": "יֶ",
     "ru": "е",
-    "en": "ye"
+    "en": "ye",
+    "fr": "ié"
    },
    "example": {
     "en": "blackberry",
     "he": "פֶּטֶל שָׁחוֹר",
-    "ru": "Ежевика"
+    "ru": "Ежевика",
+    "fr": "blackberry"
    }
   },
   {
@@ -823,12 +931,14 @@ export const ALPHABETS = {
    "name": {
     "he": "יוֹ",
     "ru": "ё",
-    "en": "yo"
+    "en": "yo",
+    "fr": "io"
    },
    "example": {
     "en": "hedgehog",
     "he": "קִפּוֹד",
-    "ru": "Ёж"
+    "ru": "Ёж",
+    "fr": "hedgehog"
    }
   },
   {
@@ -838,12 +948,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ז׳",
     "ru": "жэ",
-    "en": "zhe"
+    "en": "zhe",
+    "fr": "jé"
    },
    "example": {
     "en": "giraffe",
     "he": "גִ'ירָפָה",
-    "ru": "Жираф"
+    "ru": "Жираф",
+    "fr": "la girafe"
    }
   },
   {
@@ -853,12 +965,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ז",
     "ru": "зэ",
-    "en": "ze"
+    "en": "ze",
+    "fr": "zé"
    },
    "example": {
     "en": "star",
     "he": "כּוֹכָב",
-    "ru": "Звезда"
+    "ru": "Звезда",
+    "fr": "l'étoile"
    }
   },
   {
@@ -868,12 +982,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אִי",
     "ru": "и",
-    "en": "i"
+    "en": "i",
+    "fr": "i"
    },
    "example": {
     "en": "game",
     "he": "מִשְׂחָק",
-    "ru": "Игра"
+    "ru": "Игра",
+    "fr": "le jeu"
    }
   },
   {
@@ -883,12 +999,14 @@ export const ALPHABETS = {
    "name": {
     "he": "י קְצָרָה",
     "ru": "и краткое",
-    "en": "short i"
+    "en": "short i",
+    "fr": "i court"
    },
    "example": {
     "en": "yogurt",
     "he": "יוֹגוּרְט",
-    "ru": "Йогурт"
+    "ru": "Йогурт",
+    "fr": "yogurt"
    }
   },
   {
@@ -898,12 +1016,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ק",
     "ru": "ка",
-    "en": "ka"
+    "en": "ka",
+    "fr": "ka"
    },
    "example": {
     "en": "cat",
     "he": "חָתוּל",
-    "ru": "Кошка"
+    "ru": "Кошка",
+    "fr": "le chat"
    }
   },
   {
@@ -913,12 +1033,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ל",
     "ru": "эль",
-    "en": "el"
+    "en": "el",
+    "fr": "el"
    },
    "example": {
     "en": "lion",
     "he": "אַרְיֵה",
-    "ru": "Лев"
+    "ru": "Лев",
+    "fr": "le lion"
    }
   },
   {
@@ -928,12 +1050,14 @@ export const ALPHABETS = {
    "name": {
     "he": "מ",
     "ru": "эм",
-    "en": "em"
+    "en": "em",
+    "fr": "em"
    },
    "example": {
     "en": "milk",
     "he": "חָלָב",
-    "ru": "Молоко"
+    "ru": "Молоко",
+    "fr": "le lait"
    }
   },
   {
@@ -943,12 +1067,14 @@ export const ALPHABETS = {
    "name": {
     "he": "נ",
     "ru": "эн",
-    "en": "en"
+    "en": "en",
+    "fr": "en"
    },
    "example": {
     "en": "nose",
     "he": "אַף",
-    "ru": "Нос"
+    "ru": "Нос",
+    "fr": "le nez"
    }
   },
   {
@@ -958,12 +1084,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אוֹ",
     "ru": "о",
-    "en": "o"
+    "en": "o",
+    "fr": "o"
    },
    "example": {
     "en": "cloud",
     "he": "עָנָן",
-    "ru": "Облако"
+    "ru": "Облако",
+    "fr": "le nuage"
    }
   },
   {
@@ -973,12 +1101,14 @@ export const ALPHABETS = {
    "name": {
     "he": "פּ",
     "ru": "пэ",
-    "en": "pe"
+    "en": "pe",
+    "fr": "pé"
    },
    "example": {
     "en": "bird",
     "he": "צִפּוֹר",
-    "ru": "Птица"
+    "ru": "Птица",
+    "fr": "l'oiseau"
    }
   },
   {
@@ -988,12 +1118,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ר",
     "ru": "эр",
-    "en": "er"
+    "en": "er",
+    "fr": "er"
    },
    "example": {
     "en": "fish",
     "he": "דָּג",
-    "ru": "Рыба"
+    "ru": "Рыба",
+    "fr": "le poisson"
    }
   },
   {
@@ -1003,12 +1135,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ס",
     "ru": "эс",
-    "en": "es"
+    "en": "es",
+    "fr": "es"
    },
    "example": {
     "en": "sun",
     "he": "שֶׁמֶשׁ",
-    "ru": "Солнце"
+    "ru": "Солнце",
+    "fr": "le soleil"
    }
   },
   {
@@ -1018,12 +1152,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ט",
     "ru": "тэ",
-    "en": "te"
+    "en": "te",
+    "fr": "té"
    },
    "example": {
     "en": "tiger",
     "he": "טִיגְרִיס",
-    "ru": "Тигр"
+    "ru": "Тигр",
+    "fr": "tiger"
    }
   },
   {
@@ -1033,12 +1169,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אוּ",
     "ru": "у",
-    "en": "u"
+    "en": "u",
+    "fr": "ou"
    },
    "example": {
     "en": "duck",
     "he": "בַּרְוָז",
-    "ru": "Утка"
+    "ru": "Утка",
+    "fr": "duck"
    }
   },
   {
@@ -1048,12 +1186,14 @@ export const ALPHABETS = {
    "name": {
     "he": "פ",
     "ru": "эф",
-    "en": "ef"
+    "en": "ef",
+    "fr": "ef"
    },
    "example": {
     "en": "fruit",
     "he": "פְּרִי",
-    "ru": "Фрукт"
+    "ru": "Фрукт",
+    "fr": "fruit"
    }
   },
   {
@@ -1063,12 +1203,14 @@ export const ALPHABETS = {
    "name": {
     "he": "ח",
     "ru": "ха",
-    "en": "kha"
+    "en": "kha",
+    "fr": "kha"
    },
    "example": {
     "en": "bread",
     "he": "לֶחֶם",
-    "ru": "Хлеб"
+    "ru": "Хлеб",
+    "fr": "le pain"
    }
   },
   {
@@ -1078,12 +1220,14 @@ export const ALPHABETS = {
    "name": {
     "he": "צ",
     "ru": "це",
-    "en": "tse"
+    "en": "tse",
+    "fr": "tsé"
    },
    "example": {
     "en": "flower",
     "he": "פֶּרַח",
-    "ru": "Цветок"
+    "ru": "Цветок",
+    "fr": "la fleur"
    }
   },
   {
@@ -1093,12 +1237,14 @@ export const ALPHABETS = {
    "name": {
     "he": "צ׳",
     "ru": "че",
-    "en": "che"
+    "en": "che",
+    "fr": "tché"
    },
    "example": {
     "en": "clock",
     "he": "שָׁעוֹן",
-    "ru": "Часы"
+    "ru": "Часы",
+    "fr": "la montre"
    }
   },
   {
@@ -1108,12 +1254,14 @@ export const ALPHABETS = {
    "name": {
     "he": "שׁ",
     "ru": "ша",
-    "en": "sha"
+    "en": "sha",
+    "fr": "cha"
    },
    "example": {
     "en": "hat",
     "he": "כּוֹבַע",
-    "ru": "Шляпа"
+    "ru": "Шляпа",
+    "fr": "le chapeau"
    }
   },
   {
@@ -1123,12 +1271,14 @@ export const ALPHABETS = {
    "name": {
     "he": "שְׁצ",
     "ru": "ща",
-    "en": "shcha"
+    "en": "shcha",
+    "fr": "chtcha"
    },
    "example": {
     "en": "brush",
     "he": "מִבְרֶשֶׁת",
-    "ru": "Щётка"
+    "ru": "Щётка",
+    "fr": "la brosse"
    }
   },
   {
@@ -1138,12 +1288,14 @@ export const ALPHABETS = {
    "name": {
     "he": "סִימָן קָשֶׁה",
     "ru": "твёрдый знак",
-    "en": "hard sign"
+    "en": "hard sign",
+    "fr": "signe dur"
    },
    "example": {
     "en": "entrance",
     "he": "כְּנִיסָה",
-    "ru": "Подъезд"
+    "ru": "Подъезд",
+    "fr": "entrance"
    }
   },
   {
@@ -1153,12 +1305,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אוּי",
     "ru": "ы",
-    "en": "y"
+    "en": "y",
+    "fr": "y"
    },
    "example": {
     "en": "mouse",
     "he": "עַכְבָּר",
-    "ru": "Мышь"
+    "ru": "Мышь",
+    "fr": "la souris"
    }
   },
   {
@@ -1168,12 +1322,14 @@ export const ALPHABETS = {
    "name": {
     "he": "סִימָן רַךְ",
     "ru": "мягкий знак",
-    "en": "soft sign"
+    "en": "soft sign",
+    "fr": "signe mou"
    },
    "example": {
     "en": "coat",
     "he": "מְעִיל",
-    "ru": "Пальто"
+    "ru": "Пальто",
+    "fr": "le manteau"
    }
   },
   {
@@ -1183,12 +1339,14 @@ export const ALPHABETS = {
    "name": {
     "he": "אֶ",
     "ru": "э",
-    "en": "e"
+    "en": "e",
+    "fr": "é"
    },
    "example": {
     "en": "screen",
     "he": "מָסָךְ",
-    "ru": "Экран"
+    "ru": "Экран",
+    "fr": "l'écran"
    }
   },
   {
@@ -1198,12 +1356,14 @@ export const ALPHABETS = {
    "name": {
     "he": "יוּ",
     "ru": "ю",
-    "en": "yu"
+    "en": "yu",
+    "fr": "iou"
    },
    "example": {
     "en": "spinning top",
     "he": "סְבִיבוֹן",
-    "ru": "Юла"
+    "ru": "Юла",
+    "fr": "spinning top"
    }
   },
   {
@@ -1213,12 +1373,458 @@ export const ALPHABETS = {
    "name": {
     "he": "יָא",
     "ru": "я",
-    "en": "ya"
+    "en": "ya",
+    "fr": "ia"
    },
    "example": {
     "en": "apple",
     "he": "תַּפּוּחַ",
-    "ru": "Яблоко"
+    "ru": "Яблоко",
+    "fr": "la pomme"
+   }
+  }
+ ],
+ "fr": [
+  {
+   "upper": "A",
+   "lower": "a",
+   "em": "🐝",
+   "name": {
+    "fr": "a",
+    "en": "a",
+    "he": "אָה",
+    "ru": "а"
+   },
+   "example": {
+    "fr": "abeille",
+    "en": "bee",
+    "he": "דְּבוֹרָה",
+    "ru": "пчела"
+   }
+  },
+  {
+   "upper": "B",
+   "lower": "b",
+   "em": "🎈",
+   "name": {
+    "fr": "bé",
+    "en": "be",
+    "he": "בֵּה",
+    "ru": "бэ"
+   },
+   "example": {
+    "fr": "ballon",
+    "en": "balloon",
+    "he": "בָּלוֹן",
+    "ru": "шарик"
+   }
+  },
+  {
+   "upper": "C",
+   "lower": "c",
+   "em": "🐈",
+   "name": {
+    "fr": "cé",
+    "en": "ce",
+    "he": "סֵה",
+    "ru": "сэ"
+   },
+   "example": {
+    "fr": "chat",
+    "en": "cat",
+    "he": "חָתוּל",
+    "ru": "кошка"
+   }
+  },
+  {
+   "upper": "D",
+   "lower": "d",
+   "em": "🐕",
+   "name": {
+    "fr": "dé",
+    "en": "de",
+    "he": "דֵה",
+    "ru": "дэ"
+   },
+   "example": {
+    "fr": "chien",
+    "en": "dog",
+    "he": "כֶּלֶב",
+    "ru": "собака"
+   }
+  },
+  {
+   "upper": "E",
+   "lower": "e",
+   "em": "🐘",
+   "name": {
+    "fr": "e",
+    "en": "e",
+    "he": "אֶה",
+    "ru": "ё"
+   },
+   "example": {
+    "fr": "éléphant",
+    "en": "elephant",
+    "he": "פִּיל",
+    "ru": "слон"
+   }
+  },
+  {
+   "upper": "F",
+   "lower": "f",
+   "em": "🌸",
+   "name": {
+    "fr": "effe",
+    "en": "ef",
+    "he": "אֵף",
+    "ru": "эф"
+   },
+   "example": {
+    "fr": "fleur",
+    "en": "flower",
+    "he": "פֶּרַח",
+    "ru": "цветок"
+   }
+  },
+  {
+   "upper": "G",
+   "lower": "g",
+   "em": "🦒",
+   "name": {
+    "fr": "gé",
+    "en": "ge",
+    "he": "זֵ׳ה",
+    "ru": "жэ"
+   },
+   "example": {
+    "fr": "girafe",
+    "en": "giraffe",
+    "he": "גִּירָפָה",
+    "ru": "жираф"
+   }
+  },
+  {
+   "upper": "H",
+   "lower": "h",
+   "em": "🦉",
+   "name": {
+    "fr": "ache",
+    "en": "ache",
+    "he": "אָשׁ",
+    "ru": "аш"
+   },
+   "example": {
+    "fr": "hibou",
+    "en": "owl",
+    "he": "יַנְשׁוּף",
+    "ru": "сова"
+   }
+  },
+  {
+   "upper": "I",
+   "lower": "i",
+   "em": "🏝️",
+   "name": {
+    "fr": "i",
+    "en": "i",
+    "he": "אִי",
+    "ru": "и"
+   },
+   "example": {
+    "fr": "île",
+    "en": "island",
+    "he": "אִי",
+    "ru": "остров"
+   }
+  },
+  {
+   "upper": "J",
+   "lower": "j",
+   "em": "🌻",
+   "name": {
+    "fr": "ji",
+    "en": "ji",
+    "he": "זִ׳י",
+    "ru": "жи"
+   },
+   "example": {
+    "fr": "jardin",
+    "en": "garden",
+    "he": "גִּנָּה",
+    "ru": "сад"
+   }
+  },
+  {
+   "upper": "K",
+   "lower": "k",
+   "em": "🦘",
+   "name": {
+    "fr": "ka",
+    "en": "ka",
+    "he": "קָה",
+    "ru": "ка"
+   },
+   "example": {
+    "fr": "kangourou",
+    "en": "kangaroo",
+    "he": "קֶנְגּוּרוּ",
+    "ru": "кенгуру"
+   }
+  },
+  {
+   "upper": "L",
+   "lower": "l",
+   "em": "🦁",
+   "name": {
+    "fr": "elle",
+    "en": "el",
+    "he": "אֶל",
+    "ru": "эль"
+   },
+   "example": {
+    "fr": "lion",
+    "en": "lion",
+    "he": "אַרְיֵה",
+    "ru": "лев"
+   }
+  },
+  {
+   "upper": "M",
+   "lower": "m",
+   "em": "🏠",
+   "name": {
+    "fr": "emme",
+    "en": "em",
+    "he": "אֶם",
+    "ru": "эм"
+   },
+   "example": {
+    "fr": "maison",
+    "en": "house",
+    "he": "בַּיִת",
+    "ru": "дом"
+   }
+  },
+  {
+   "upper": "N",
+   "lower": "n",
+   "em": "☁️",
+   "name": {
+    "fr": "enne",
+    "en": "en",
+    "he": "אֶן",
+    "ru": "эн"
+   },
+   "example": {
+    "fr": "nuage",
+    "en": "cloud",
+    "he": "עָנָן",
+    "ru": "облако"
+   }
+  },
+  {
+   "upper": "O",
+   "lower": "o",
+   "em": "🐦",
+   "name": {
+    "fr": "o",
+    "en": "o",
+    "he": "אוֹ",
+    "ru": "о"
+   },
+   "example": {
+    "fr": "oiseau",
+    "en": "bird",
+    "he": "צִפּוֹר",
+    "ru": "птица"
+   }
+  },
+  {
+   "upper": "P",
+   "lower": "p",
+   "em": "🍎",
+   "name": {
+    "fr": "pé",
+    "en": "pe",
+    "he": "פֵּה",
+    "ru": "пэ"
+   },
+   "example": {
+    "fr": "pomme",
+    "en": "apple",
+    "he": "תַּפּוּחַ",
+    "ru": "яблоко"
+   }
+  },
+  {
+   "upper": "Q",
+   "lower": "q",
+   "em": "4️⃣",
+   "name": {
+    "fr": "qu",
+    "en": "qu",
+    "he": "קוּ",
+    "ru": "кю"
+   },
+   "example": {
+    "fr": "quatre",
+    "en": "four",
+    "he": "אַרְבָּעָה",
+    "ru": "четыре"
+   }
+  },
+  {
+   "upper": "R",
+   "lower": "r",
+   "em": "🦊",
+   "name": {
+    "fr": "erre",
+    "en": "er",
+    "he": "אֵר",
+    "ru": "эр"
+   },
+   "example": {
+    "fr": "renard",
+    "en": "fox",
+    "he": "שׁוּעָל",
+    "ru": "лиса"
+   }
+  },
+  {
+   "upper": "S",
+   "lower": "s",
+   "em": "☀️",
+   "name": {
+    "fr": "esse",
+    "en": "es",
+    "he": "אֶס",
+    "ru": "эс"
+   },
+   "example": {
+    "fr": "soleil",
+    "en": "sun",
+    "he": "שֶׁמֶשׁ",
+    "ru": "солнце"
+   }
+  },
+  {
+   "upper": "T",
+   "lower": "t",
+   "em": "🐢",
+   "name": {
+    "fr": "té",
+    "en": "te",
+    "he": "טֵה",
+    "ru": "тэ"
+   },
+   "example": {
+    "fr": "tortue",
+    "en": "turtle",
+    "he": "צָב",
+    "ru": "черепаха"
+   }
+  },
+  {
+   "upper": "U",
+   "lower": "u",
+   "em": "1️⃣",
+   "name": {
+    "fr": "u",
+    "en": "u",
+    "he": "אוּי",
+    "ru": "ю"
+   },
+   "example": {
+    "fr": "un",
+    "en": "one",
+    "he": "אֶחָד",
+    "ru": "один"
+   }
+  },
+  {
+   "upper": "V",
+   "lower": "v",
+   "em": "🐄",
+   "name": {
+    "fr": "vé",
+    "en": "ve",
+    "he": "וֵה",
+    "ru": "вэ"
+   },
+   "example": {
+    "fr": "vache",
+    "en": "cow",
+    "he": "פָּרָה",
+    "ru": "корова"
+   }
+  },
+  {
+   "upper": "W",
+   "lower": "w",
+   "em": "🚃",
+   "name": {
+    "fr": "double vé",
+    "en": "double ve",
+    "he": "דוּבְּל וֵה",
+    "ru": "дубль-вэ"
+   },
+   "example": {
+    "fr": "wagon",
+    "en": "wagon",
+    "he": "קָרוֹן",
+    "ru": "вагон"
+   }
+  },
+  {
+   "upper": "X",
+   "lower": "x",
+   "em": "🎵",
+   "name": {
+    "fr": "ixe",
+    "en": "ix",
+    "he": "אִיקְס",
+    "ru": "икс"
+   },
+   "example": {
+    "fr": "xylophone",
+    "en": "xylophone",
+    "he": "קְסִילוֹפוֹן",
+    "ru": "ксилофон"
+   }
+  },
+  {
+   "upper": "Y",
+   "lower": "y",
+   "em": "👀",
+   "name": {
+    "fr": "i grec",
+    "en": "y",
+    "he": "אִי גְּרֶק",
+    "ru": "игрек"
+   },
+   "example": {
+    "fr": "yeux",
+    "en": "eyes",
+    "he": "עֵינַיִם",
+    "ru": "глаза"
+   }
+  },
+  {
+   "upper": "Z",
+   "lower": "z",
+   "em": "🦓",
+   "name": {
+    "fr": "zède",
+    "en": "zed",
+    "he": "זֶד",
+    "ru": "зэд"
+   },
+   "example": {
+    "fr": "zèbre",
+    "en": "zebra",
+    "he": "זֶבְּרָה",
+    "ru": "зебра"
    }
   }
  ]
