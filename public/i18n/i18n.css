@@ -1,0 +1,9 @@
+/* Flag language picker, shared by the homepage and the games. */
+.lang-picker{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.lang-btn{border:2px solid #e2e8f0;border-radius:999px;background:#fff;color:#1e293b;
+  font-size:.95rem;font-weight:700;cursor:pointer;padding:8px 16px;
+  box-shadow:0 2px 8px rgba(0,0,0,.06);-webkit-tap-highlight-color:transparent}
+.lang-btn:active{transform:scale(.95)}
+.lang-btn.active{border-color:#4f6df5;background:#dbeafe}
+.lang-flag{font-size:1.15rem}
+.lang-picker-label{text-align:center;color:#64748b;font-size:.85rem;font-weight:600;margin-top:12px}

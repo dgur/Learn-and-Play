@@ -1,4 +1,5 @@
-import { buildGameHTML, getGameUI, DEFAULT_CHEERS } from './game-template.js';
+import { buildGameHTML, getGameUI } from './game-template.js';
+import { getUiLanguage, applyUiDirection } from '../i18n/i18n.js';
 
 export function initGame(LANG) {
 
@@ -6,7 +7,8 @@ const WORDS = LANG.words;
 const CATS = LANG.categories;
 const ALPHABET = LANG.alphabet;
 const SENTENCES = LANG.sentences;
-const UI = getGameUI(LANG);
+const uiLang = getUiLanguage();
+const UI = getGameUI(LANG, uiLang);
 const nativeDir = (LANG.nativeLang && LANG.nativeLang.dir) || 'rtl';
 const foreignDir = LANG.dir || 'ltr';
 
@@ -29,7 +31,7 @@ const STAGE_COLORS = [
 ];
 const LETTER_COLORS = ['#ef4444','#3b82f6','#22c55e','#f97316','#8b5cf6','#ec4899'];
 const LETTER_BGS = ['#fef2f2','#eff6ff','#f0fdf4','#fff7ed','#f5f3ff','#fdf2f8','#fefce8','#f0fdfa','#fef2f2','#eff6ff','#f0fdf4','#fff7ed','#f5f3ff','#fdf2f8','#fefce8','#f0fdfa','#fef2f2','#eff6ff','#f0fdf4','#fff7ed','#f5f3ff','#fdf2f8','#fefce8','#f0fdfa','#fef2f2','#eff6ff','#f0fdf4','#fff7ed','#f5f3ff','#fdf2f8','#fefce8','#f0fdfa','#fef2f2'];
-const CHEERS = LANG.cheers && LANG.cheers.length ? LANG.cheers : DEFAULT_CHEERS;
+const CHEERS = UI.cheers;
 
 let FREE_STAGES = 50;
 let isPremium = false;
@@ -55,7 +57,8 @@ document.documentElement.style.setProperty('--native-dir', nativeDir);
 document.documentElement.style.setProperty('--foreign-dir', foreignDir);
 gameRoot.style.setProperty('--native-dir', nativeDir);
 gameRoot.style.setProperty('--foreign-dir', foreignDir);
-gameRoot.innerHTML = buildGameHTML(LANG);
+applyUiDirection(uiLang);
+gameRoot.innerHTML = buildGameHTML(LANG, uiLang);
 
 // --- Expose globals needed by inline onclick handlers ---
 window.currentStage = currentStage;

@@ -1,89 +1,25 @@
-export const DEFAULT_UI = {
-  moreGames: '🏠 ← עוֹד מִשְׂחָקִים בְּ״לְמַד וּשְׂחַק״',
-  alphabetBtn: 'לִמּוּד אוֹתִיּוֹת',
-  mixBtn: '🔀 מבחן מעורבב',
-  sentenceBtn: '📝 מִבְחָן מִשְׁפָּטִים',
-  reverseSentenceBtn: '🔄 מִבְחָן מִשְׁפָּטִים הָפוּךְ',
-  sendFeedback: '💬 שלחו לנו משוב · Send us feedback',
-  resetProgress: '🗑️ איפוס התקדמות',
-  back: '⬅ חֲזָרָה',
-  backToMenu: '⬅ חֲזָרָה לַתַּפְרִיט',
-  learnLetters: '📖 לִלְמוֹד אוֹתִיּוֹת',
-  abcQuizFwd: '📝 מִבְחָן: אוֹת ← שֵׁם',
-  abcQuizRev: '🔄 מִבְחָן: שֵׁם ← אוֹת',
-  abcDictionary: '📖 מִלּוֹן אוֹתִיּוֹת',
-  abcScore: '⭐ ניקוד:',
-  tapToHearLetter: 'לחץ על אות כדי לשמוע את השם שלה',
-  abcDictTitle: '📖 מִלּוֹן אוֹתִיּוֹת',
-  abcResultsTitle: '📊 תוצאות מבחן אותיות',
-  abcMenuBtn: '🔤 תַּפְרִיט אוֹתִיּוֹת',
-  homeBtn: '🏠 חזרה',
-  tapForTranslation: '👆 לחץ לתרגום',
-  prevWord: '⬅️ הקודם',
-  nextWord: 'הבא ➡️',
-  finishWord: 'סיום ✅',
-  dictTitle: '📖 מִלּוֹן',
-  learnWords: '📖 לִלְמוֹד מִלִּים',
-  dictionary: '📖 מִלּוֹן',
-  stageScore: '⭐ ניקוד שלב:',
-  sentenceQuizTitle: '📝 מִבְחָן מִשְׁפָּטִים',
-  reverseSentenceQuizTitle: '🔄 מִבְחָן מִשְׁפָּטִים הָפוּךְ',
-  sentenceResultsTitle: '📊 תּוֹצָאוֹת מִשְׁפָּטִים',
-  resultsTitle: '📊 תוצאות',
-  nextPageEncourage: '🌟 מעולה! אתה מוכן להמשיך!',
-  nextPageBtn: '➡️ לעמוד הבא - עוד מילים חדשות!',
-  stageMenuBtn: '🏠 תַּפְרִיט שָׁלָב',
-  feedbackLink: '💬 מה דעתכם על המשחק?',
-  paywallTitle: 'עוד 500 מילים בדרך!',
-  paywallSubtitle: 'שלבים 51-100 כוללים 500 מילים נוספות',
-  paywallSoon: '🚀 בקרוב!',
-  paywallSoonBody: 'התוכן הנוסף יהיה זמין בקרוב במחיר מיוחד.<br>נעדכן אתכם כשיהיה מוכן!',
-  paywallIncludes: 'מה יהיה כלול?',
-  paywallFeatures: '✅ כל 1000 המילים (100 שלבים)<br>✅ מבחנים מעורבבים<br>✅ ללא פרסומות<br>✅ גישה לכל החיים',
-  promoPrompt: 'יש לך קוד קופון?',
-  promoPlaceholder: 'הזן קוד קופון',
-  stageLocked: 'השלב נעול',
-  gotIt: 'הבנתי!',
-  loginTitle: 'שמור את ההתקדמות שלך! · Save your progress!',
-  loginBody: 'התחבר עם Google כדי לשמור את הציונים שלך ולהמשיך מכל מכשיר · Sign in with Google to save your scores',
-  loginGoogle: 'התחבר עם Google (Sign in)',
-  loginLater: 'אולי מאוחר יותר · Maybe later',
-  loginFailed: 'ההתחברות נכשלה · Login failed. Try again.',
-  loginConnecting: '...מתחבר · Signing in...',
-  share: '🔗 שתף',
-  promo10: '10 שלבים ראשונים נפתחו בהצלחה!',
-  promo20: '20 שלבים ראשונים נפתחו בהצלחה!',
-  promoAll: 'כל 100 השלבים נפתחו בהצלחה!',
-  promoInvalid: 'קוד לא תקין',
-  lockMsg: 'כדי לפתוח שלב {next}, צריך לצבור לפחות 7 נקודות במבחנים של שלב {prev}',
-  pointsLabel: 'נקודות',
-  wordsLabel: 'מילים',
-  mixQuizStages: '🔀 מִבְחָן מְעוֹרְבָּב: שלבים {start}-{end}',
-  sentenceQuizStages: '📝 מִבְחָן מִשְׁפָּטִים: שלבים {start}-{end}',
-  reverseSentenceQuizStages: '🔄 מִבְחָן מִשְׁפָּטִים הָפוּךְ: שלבים {start}-{end}',
-  resetConfirm: '?האם אתה בטוח שברצונך למחוק את כל ההתקדמות',
-  stageLabel: 'שָׁלָב {n}',
-  dictTitlePrefix: '📖 מִלּוֹן - {cat}',
-  resultPerfect: '!מושלם! כל הכבוד',
-  resultGreat: '!עבודה מצוינת',
-  resultOk: 'לא רע, נסה שוב!',
-  resultRetry: 'בוא ננסה ללמוד שוב',
-  paymentLoginConfirm: 'כדי לבצע רכישה, יש להתחבר תחילה עם Google.\nTo make a purchase, please sign in with Google first.\n\nלהתחבר עכשיו? · Sign in now?',
-  paymentComingSoon: 'שירות התשלום יהיה זמין בקרוב!\nPayment service coming soon.\n\nנעדכן כשהשירות יהיה מוכן.',
-};
+import { getUI, languagePickerHTML } from '../i18n/i18n.js';
+import { UI_HE } from '../i18n/ui-he.js';
 
-export const DEFAULT_CHEERS = ['!נָכוֹן', '!יָפֶה', '!מְצוּיָן', '!מוּשְׁלָם', '!כּוֹל הַכָּבוֹד'];
+// Interface strings now live in public/i18n/ui-<code>.js, one file per UI
+// language. DEFAULT_UI is kept as a Hebrew alias for older imports.
+export const DEFAULT_UI = UI_HE;
+export const DEFAULT_CHEERS = UI_HE.cheers;
 
-export function getGameUI(lang) {
-  return { ...DEFAULT_UI, ...(lang.ui || {}) };
+export function getGameUI(lang, uiLang) {
+  // The interface follows the language the user picked, not the pair being
+  // learned. lang.ui in old data files is ignored.
+  return getUI(uiLang);
 }
 
-export function buildGameHTML(lang) {
-  const ui = getGameUI(lang);
+export function buildGameHTML(lang, uiLang) {
+  const ui = getGameUI(lang, uiLang);
   return `
 <!-- HOME SCREEN -->
 <div id="home" class="screen active">
   <a href="/" class="home-link">${ui.moreGames}</a>
+  <div class="lang-picker-label">${ui.iSpeak}</div>
+  ${languagePickerHTML(uiLang)}
   <h1>${lang.homeTitle}</h1>
   <h2>${lang.homeSubtitle}</h2>
   <div class="home-stats">

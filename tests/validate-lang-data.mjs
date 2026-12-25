@@ -4,7 +4,10 @@
 import { LANG as english } from '../public/lang-data/english.js';
 import { LANG as hebrew } from '../public/lang-data/hebrew.js';
 import { LANG as russian } from '../public/lang-data/russian.js';
-import { getGameUI } from '../public/lang-shared/game-template.js';
+import { getGameUI, buildGameHTML } from '../public/lang-shared/game-template.js';
+import { UI_HE } from '../public/i18n/ui-he.js';
+import { UI_EN } from '../public/i18n/ui-en.js';
+import { getUI, languagePickerHTML, UI_LANGUAGES } from '../public/i18n/i18n.js';
 
 const STAGE_SIZE = 10;
 const STAGES_PER_PAGE = 10;
@@ -55,6 +58,28 @@ for (const [name, lang] of Object.entries({ english, hebrew, russian })) {
     `(stages 1-${Math.min((pages[pages.length - 1] + 1) * STAGES_PER_PAGE, stages)}) ` +
     `of ${totalPages} pages, ${Object.values(lang.sentences).flat().length} sentences`);
 }
+
+// --- Interface languages ---
+const heKeys = Object.keys(UI_HE).sort();
+const enKeys = Object.keys(UI_EN).sort();
+check(JSON.stringify(heKeys) === JSON.stringify(enKeys),
+  `UI key mismatch: he-only ${heKeys.filter((k) => !enKeys.includes(k))}, ` +
+  `en-only ${enKeys.filter((k) => !heKeys.includes(k))}`);
+check(getUI('he').sentenceBtn.includes('מִבְחָן'), 'Hebrew UI strings load');
+check(getUI('en').sentenceBtn.includes('Sentence'), 'English UI strings load');
+check(getUI('fr').sentenceBtn === UI_EN.sentenceBtn,
+  'unknown UI language falls back to English');
+for (const l of UI_LANGUAGES) {
+  check(languagePickerHTML(l.code).includes(l.flag), `picker shows ${l.code} flag`);
+}
+// The interface follows the chosen UI language, not the pair being learned:
+// Hebrew interface inside the Hebrew game, English inside the English game.
+check(buildGameHTML(hebrew, 'he').includes(UI_HE.reverseSentenceBtn),
+  'Hebrew UI inside the Hebrew game');
+check(buildGameHTML(english, 'en').includes(UI_EN.reverseSentenceBtn),
+  'English UI inside the English game');
+check(buildGameHTML(english, 'he').includes('lang-picker'),
+  'language picker is rendered in the game');
 
 if (failures) {
   console.error(`\n${failures} check(s) failed`);

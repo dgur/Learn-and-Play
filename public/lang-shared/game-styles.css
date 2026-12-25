@@ -1,3 +1,4 @@
+@import url('/i18n/i18n.css');
 *{box-sizing:border-box;margin:0;padding:0}
 #game-root{width:100%;max-width:480px;height:100%;display:flex;flex-direction:column;align-items:center;--native-dir:rtl;--foreign-dir:ltr}
 :root{
