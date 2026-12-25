@@ -5,6 +5,7 @@ import { CONCEPTS } from './concepts.js';
 import { CATEGORIES } from './categories.js';
 import { SENTENCES } from './sentences.js';
 import { ALPHABETS } from './alphabets.js';
+import { PRON } from './pronunciations.js';
 import { languageInfo, languageName } from './languages.js';
 import { getUI } from '../i18n/i18n.js';
 
@@ -56,10 +57,13 @@ export function buildLang(nativeCode, targetCode) {
     quizReverseLabel: `🔄 ${ui.quizWord}: ${nativeName} ← ${targetName}`,
     shareText: ui.shareTextPattern.replace('{lang}', targetName),
     shareTitle: `${ui.learnVerb} ${targetName}`,
-    words: CONCEPTS.map((c) => ({
+    words: CONCEPTS.map((c, i) => ({
       foreign: c.t[targetCode],
       native: c.t[nativeCode],
       em: c.em,
+      // Pronunciation respelling in the learner's script, e.g. דּוֹג
+      // under DOG for Hebrew speakers. Shown only in learn/dictionary.
+      pron: PRON[i]?.[targetCode]?.[native.script] || '',
     })),
     categories: CATEGORIES.map((c) => `${c.em} ${c.t[nativeCode] || c.t.en}`),
     alphabet: (ALPHABETS[targetCode] || []).map((a) => ({

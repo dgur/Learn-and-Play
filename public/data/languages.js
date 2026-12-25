@@ -2,22 +2,24 @@
 //   1. an entry here,
 //   2. a translation column in concepts.js, categories.js, sentences.js,
 //   3. an alphabet in alphabets.js,
-//   4. optionally UI strings in public/i18n/ui-<code>.js (English fallback).
+//   4. optionally UI strings in public/i18n/ui-<code>.js (English fallback),
+//   5. pronunciation respellings in pronunciations.js (script = the
+//      writing system its speakers read: he / lat / ru).
 export const LANGUAGES = [
   {
-    code: 'he', flag: '🇮🇱', name: 'עברית', dir: 'rtl', ttsLang: 'he-IL',
+    code: 'he', flag: '🇮🇱', name: 'עברית', dir: 'rtl', script: 'he', ttsLang: 'he-IL',
     nameIn: { he: 'עברית', en: 'Hebrew', ru: 'иврит', fr: 'hébreu' },
   },
   {
-    code: 'en', flag: '🇺🇸', name: 'English', dir: 'ltr', ttsLang: 'en-US',
+    code: 'en', flag: '🇺🇸', name: 'English', dir: 'ltr', script: 'lat', ttsLang: 'en-US',
     nameIn: { he: 'אנגלית', en: 'English', ru: 'английский', fr: 'anglais' },
   },
   {
-    code: 'fr', flag: '🇫🇷', name: 'Français', dir: 'ltr', ttsLang: 'fr-FR',
+    code: 'fr', flag: '🇫🇷', name: 'Français', dir: 'ltr', script: 'lat', ttsLang: 'fr-FR',
     nameIn: { he: 'צרפתית', en: 'French', ru: 'французский', fr: 'français' },
   },
   {
-    code: 'ru', flag: '🇷🇺', name: 'Русский', dir: 'ltr', ttsLang: 'ru-RU',
+    code: 'ru', flag: '🇷🇺', name: 'Русский', dir: 'ltr', script: 'ru', ttsLang: 'ru-RU',
     nameIn: { he: 'רוסית', en: 'Russian', ru: 'русский', fr: 'russe' },
   },
 ];

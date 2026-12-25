@@ -20,6 +20,7 @@ export const UI_HE = {
   "abcMenuBtn": "🔤 תַּפְרִיט אוֹתִיּוֹת",
   "homeBtn": "🏠 חזרה",
   "tapForTranslation": "👆 לחץ לתרגום",
+  "pronHelp": "עזרת הגייה",
   "prevWord": "⬅️ הקודם",
   "nextWord": "הבא ➡️",
   "finishWord": "סיום ✅",

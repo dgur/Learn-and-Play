@@ -113,8 +113,10 @@ export function buildGameHTML(lang, uiLang) {
   <button class="back-btn" onclick="startLearn(currentStage)">${ui.backToMenu}</button>
   <div class="counter" id="learnCounter">1 / 10</div>
   <div class="progress-bar"><div class="fill" id="learnProgress"></div></div>
+  <button class="pron-toggle" id="pronToggle" onclick="togglePronHelp()"></button>
   <div class="word-card" id="wordCard" ontouchend="revealTranslation()" onclick="revealTranslation()">
     <div class="word-foreign" id="wordForeign"></div>
+    <div class="word-pron" id="wordPron"></div>
     <div class="word-icon" id="wordIcon"></div>
     <div class="word-native" id="wordNative"></div>
     <div class="tap-hint" id="tapHint">${ui.tapForTranslation}</div>
@@ -130,6 +132,7 @@ export function buildGameHTML(lang, uiLang) {
 <div id="dictionary" class="screen">
   <button class="back-btn" onclick="startLearn(currentStage)">${ui.backToMenu}</button>
   <h1 id="dictTitle">${ui.dictTitle}</h1>
+  <button class="pron-toggle" id="pronToggleDict" onclick="togglePronHelp()"></button>
   <div class="dict-list" id="dictList"></div>
 </div>
 

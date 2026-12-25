@@ -80,6 +80,8 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 }
 .word-card:active{transform:scale(.97)}
 .word-foreign{font-size:2.2rem;font-weight:800;color:var(--primary);margin-bottom:10px;direction:var(--foreign-dir)}
+.word-pron{font-size:1.15rem;color:#94a3b8;margin:-4px 0 10px;direction:var(--native-dir)}
+.pron-toggle{align-self:flex-end;background:var(--card);border:2px solid #e2e8f0;border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:700;color:var(--muted);cursor:pointer;margin:6px 0}
 .word-native{font-size:1.6rem;color:var(--muted);direction:var(--native-dir);opacity:0;transition:opacity .3s}
 .word-native.visible{opacity:1;animation:revealWord .4s ease-out}
 .tap-hint{font-size:1.6rem;color:#94a3b8;margin-top:12px}
@@ -172,6 +174,7 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 .dict-emoji{font-size:2.2rem;line-height:1;flex-shrink:0;width:40px;text-align:center}
 .dict-words{flex:1;min-width:0}
 .dict-foreign{font-size:1.65rem;font-weight:800;color:var(--primary);direction:var(--foreign-dir)}
+.dict-pron{font-size:1.05rem;color:#94a3b8;direction:var(--native-dir)}
 .dict-native{font-size:1.5rem;font-weight:600;color:var(--muted);direction:var(--native-dir)}
 .dict-speak{background:none;border:none;font-size:1.3rem;cursor:pointer;padding:6px;-webkit-tap-highlight-color:transparent;opacity:.5}
 .dict-speak:active{opacity:1}

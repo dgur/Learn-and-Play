@@ -50,6 +50,27 @@ let sentenceQuizData = [], sentenceIndex = 0, sentenceCorrect = 0, sentenceAnswe
 let sentenceReverse = false, sentencePage = 0;
 let abcQuizLetters = [], abcQuizIndex = 0, abcQuizCorrect = 0, abcQuizAnswered = false;
 let abcQuizCurrentSound = '';
+// Pronunciation help: respelling under the foreign word in learn/dictionary
+// screens only (never in quizzes), on by default, toggle persisted.
+let pronHelpOn = true;
+try { pronHelpOn = localStorage.getItem('lp_pron_help') !== '0'; } catch {}
+function refreshPronToggle() {
+  const label = `🗣️ ${UI.pronHelp}: ${pronHelpOn ? '✓' : '✗'}`;
+  for (const id of ['pronToggle', 'pronToggleDict']) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = label;
+  }
+  const pron = document.getElementById('wordPron');
+  if (pron) pron.style.display = pronHelpOn && pron.textContent ? '' : 'none';
+}
+window.togglePronHelp = function() {
+  pronHelpOn = !pronHelpOn;
+  try { localStorage.setItem('lp_pron_help', pronHelpOn ? '1' : '0'); } catch {}
+  refreshPronToggle();
+  if (document.getElementById('dictionary')?.classList.contains('active')) {
+    window.showDictionary();
+  }
+};
 
 // --- Inject HTML ---
 const gameRoot = document.getElementById('game-root');
@@ -601,6 +622,8 @@ window.startLearnGo = function() {
 function showLearnWord() {
   const w = stageWords[learnIndex];
   document.getElementById('wordForeign').textContent = w.foreign;
+  document.getElementById('wordPron').textContent = w.pron || '';
+  refreshPronToggle();
   document.getElementById('wordNative').textContent = '';
   document.getElementById('wordNative').classList.remove('visible');
   const icon = document.getElementById('wordIcon');
@@ -832,7 +855,8 @@ window.showDictionary = function() {
   stageWords.forEach(w => {
     const row = document.createElement('div');
     row.className = 'dict-row';
-    row.innerHTML = `<div class="dict-emoji">${w.em || ''}</div><div class="dict-words"><div class="dict-foreign">${w.foreign}</div><div class="dict-native">${w.native}</div></div>`;
+    const pronLine = pronHelpOn && w.pron ? `<div class="dict-pron">${w.pron}</div>` : '';
+    row.innerHTML = `<div class="dict-emoji">${w.em || ''}</div><div class="dict-words"><div class="dict-foreign">${w.foreign}</div>${pronLine}<div class="dict-native">${w.native}</div></div>`;
     const sp = document.createElement('button');
     sp.className = 'dict-speak';
     sp.textContent = '🔊';
@@ -840,6 +864,7 @@ window.showDictionary = function() {
     row.appendChild(sp);
     list.appendChild(row);
   });
+  refreshPronToggle();
   _showScreen('dictionary');
 };
 

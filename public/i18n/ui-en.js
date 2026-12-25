@@ -21,6 +21,7 @@ export const UI_EN = {
   "abcMenuBtn": "🔤 Letters menu",
   "homeBtn": "🏠 Home",
   "tapForTranslation": "👆 Tap for translation",
+  "pronHelp": "Pronunciation help",
   "prevWord": "⬅️ Previous",
   "nextWord": "Next ➡️",
   "finishWord": "Done ✅",

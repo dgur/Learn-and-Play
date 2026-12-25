@@ -20,6 +20,7 @@ export const UI_FR = {
   "abcMenuBtn": "🔤 Menu des lettres",
   "homeBtn": "🏠 Accueil",
   "tapForTranslation": "👆 Touche pour la traduction",
+  "pronHelp": "Aide à la prononciation",
   "prevWord": "⬅️ Précédent",
   "nextWord": "Suivant ➡️",
   "finishWord": "Terminé ✅",

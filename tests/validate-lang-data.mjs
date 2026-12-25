@@ -12,6 +12,7 @@ import { SENTENCES } from '../public/data/sentences.js';
 import { ALPHABETS } from '../public/data/alphabets.js';
 import { LANGUAGES } from '../public/data/languages.js';
 import { buildLang } from '../public/data/build-lang.js';
+import { PRON } from '../public/data/pronunciations.js';
 import { MATH_STRINGS, MUSIC_STRINGS, VIOLIN_STRINGS, NOTE_NAMES } from '../public/i18n/games-i18n.js';
 
 const STAGE_SIZE = 10;
@@ -143,6 +144,24 @@ for (const [name, table] of Object.entries({ math: MATH_STRINGS, music: MUSIC_ST
     `${name}: Hebrew/English string keys match`);
 }
 check(NOTE_NAMES.he.C === 'דו' && NOTE_NAMES.en.C === 'C', 'note names differ by language');
+
+// --- Pronunciation help: every pair gets a respelling in the native script ---
+check(PRON.length === CONCEPTS.length, 'pronunciation entries align with concepts');
+for (const from of codes) {
+  for (const to of codes) {
+    if (from === to) continue;
+    const built = buildLang(from, to);
+    check(built.words.every((w) => w.pron),
+      `pair ${from}->${to}: every word has pronunciation help`);
+  }
+}
+const dogIdx = CONCEPTS.findIndex((c) => c.id === 'dog');
+check(buildLang('he', 'en').words[dogIdx].pron === 'דוֹג', 'dog respelled in Hebrew');
+check(buildLang('en', 'he').words[dogIdx].pron === 'kelev', 'kelev respelled in Latin');
+check(buildLang('fr', 'en').words[dogIdx].pron === 'dogue', 'dog respelled for French readers');
+check(buildLang('ru', 'en').words[dogIdx].pron === 'до́г', 'dog respelled in Cyrillic');
+check(buildLang('he', 'ru').words[dogIdx].pron === 'סַבַּקַה', 'sobaka respelled in Hebrew');
+check(buildLang('en', 'fr').words[dogIdx].pron === 'luh shyan', 'le chien respelled for English readers');
 
 if (failures) {
   console.error(`\n${failures} check(s) failed`);
