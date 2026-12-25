@@ -1,24 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#4f6df5">
-<link rel="manifest" href="/manifest.json">
-<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
-<link rel="apple-touch-icon" href="/icon-192.png">
-<link rel="stylesheet" href="/lang-shared/game-styles.css">
-<title>Learn Hebrew! - למד עברית</title>
+<title>Learn &amp; Play</title>
+<meta http-equiv="refresh" content="0; url=/learn/?from=en&amp;to=he">
+<script>location.replace('/learn/?from=en&to=he');</script>
 </head>
-<body>
-<canvas id="confetti"></canvas>
-<div id="game-root"></div>
-<script type="module">
-import { buildLang } from '/data/build-lang.js';
-import { initGame } from '/lang-shared/game-engine.js';
-initGame(buildLang('en', 'he'));
-</script>
-</body>
+<body><a href="/learn/?from=en&amp;to=he">Continue</a></body>
 </html>

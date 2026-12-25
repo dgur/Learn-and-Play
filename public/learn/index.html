@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#4f6df5">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/lang-shared/game-styles.css">
+<title>Learn & Play</title>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div id="game-root"></div>
+<script type="module">
+import { buildLang } from '/data/build-lang.js';
+import { languageInfo } from '/data/languages.js';
+import { initGame } from '/lang-shared/game-engine.js';
+import { isUiLanguage } from '/i18n/i18n.js';
+
+// Pair comes from /learn/<from>/<to>/ or /learn/?from=<from>&to=<to>.
+const params = new URLSearchParams(location.search);
+const pathMatch = location.pathname.match(/\/learn\/([a-z]{2})\/([a-z]{2})\/?$/);
+const from = params.get('from') || (pathMatch && pathMatch[1]) || 'he';
+const to = params.get('to') || (pathMatch && pathMatch[2]) || 'en';
+
+if (!languageInfo(from) || !languageInfo(to) || from === to) {
+  location.replace('/');
+} else {
+  // The interface speaks the learner's language.
+  if (isUiLanguage(from)) {
+    try { localStorage.setItem('lp_ui_lang', from); } catch { /* ignore */ }
+  }
+  const lang = buildLang(from, to);
+  document.title = lang.title + ' - Learn & Play';
+  initGame(lang);
+}
+</script>
+</body>
+</html>

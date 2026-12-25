@@ -104,6 +104,7 @@ export const UI_EN = {
   "quizWord": "Quiz",
   "shareTextPattern": "A great game for kids to learn {lang}! Try it free:",
   "iWantToLearn": "I want to learn:",
+  "cardDescPattern": "1000 {lang} words with translations and quizzes",
   "cheers": [
     "Correct!",
     "Nice!",
