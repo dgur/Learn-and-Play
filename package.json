@@ -2,5 +2,9 @@
   "name": "learn-and-play",
   "version": "1.0.0",
   "description": "Educational games for kids - Learn & Play",
-  "private": true
+  "private": true,
+  "scripts": {
+    "test": "node tests/validate-lang-data.mjs",
+    "start": "python3 -m http.server 8000 --directory public"
+  }
 }

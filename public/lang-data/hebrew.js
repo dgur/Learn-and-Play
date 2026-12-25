@@ -3766,7 +3766,7 @@ export const LANG = {
     {
       "foreign": "בַּנְק",
       "native": "bank",
-      "em": ""
+      "em": "🏦"
     },
     {
       "foreign": "דוֹאַר",
@@ -5011,7 +5011,7 @@ export const LANG = {
     {
       "foreign": "טֶבַע",
       "native": "nature",
-      "em": ""
+      "em": "🌿"
     },
     {
       "foreign": "יַעַר",
@@ -5970,6 +5970,867 @@ export const LANG = {
           {
             "native": "A big tree",
             "em": "🌳⬆️"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "foreign": "הַחֶדֶר נָקִי",
+        "native": "The room is clean",
+        "em": "🧹✨",
+        "wrong": [
+          {
+            "native": "The bag is full",
+            "em": "🎒📦"
+          },
+          {
+            "native": "The city is big",
+            "em": "🏙️⬆️"
+          },
+          {
+            "native": "I have a ticket",
+            "em": "🎫😃"
+          }
+        ]
+      },
+      {
+        "foreign": "הַתִּיק מָלֵא",
+        "native": "The bag is full",
+        "em": "🎒📦",
+        "wrong": [
+          {
+            "native": "Today is Monday",
+            "em": "📅🌞"
+          },
+          {
+            "native": "We go to the park",
+            "em": "🌳🚶"
+          },
+          {
+            "native": "The weather is sunny",
+            "em": "☀️🌤️"
+          }
+        ]
+      },
+      {
+        "foreign": "הַיּוֹם יוֹם שֵׁנִי",
+        "native": "Today is Monday",
+        "em": "📅🌞",
+        "wrong": [
+          {
+            "native": "Tomorrow is a new day",
+            "em": "🌅✨"
+          },
+          {
+            "native": "The train is fast",
+            "em": "🚆💨"
+          },
+          {
+            "native": "Winter is cold",
+            "em": "❄️🥶"
+          }
+        ]
+      },
+      {
+        "foreign": "מָחָר יוֹם חָדָשׁ",
+        "native": "Tomorrow is a new day",
+        "em": "🌅✨",
+        "wrong": [
+          {
+            "native": "The city is big",
+            "em": "🏙️⬆️"
+          },
+          {
+            "native": "I have a ticket",
+            "em": "🎫😃"
+          },
+          {
+            "native": "I eat a red tomato",
+            "em": "🍅😋"
+          }
+        ]
+      },
+      {
+        "foreign": "הָעִיר גְּדוֹלָה",
+        "native": "The city is big",
+        "em": "🏙️⬆️",
+        "wrong": [
+          {
+            "native": "We go to the park",
+            "em": "🌳🚶"
+          },
+          {
+            "native": "The weather is sunny",
+            "em": "☀️🌤️"
+          },
+          {
+            "native": "The lion is strong",
+            "em": "🦁💪"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנַחְנוּ הוֹלְכִים לַפַּארְק",
+        "native": "We go to the park",
+        "em": "🌳🚶",
+        "wrong": [
+          {
+            "native": "The train is fast",
+            "em": "🚆💨"
+          },
+          {
+            "native": "Winter is cold",
+            "em": "❄️🥶"
+          },
+          {
+            "native": "The butterfly is beautiful",
+            "em": "🦋🌸"
+          }
+        ]
+      },
+      {
+        "foreign": "הָרַכֶּבֶת מְהִירָה",
+        "native": "The train is fast",
+        "em": "🚆💨",
+        "wrong": [
+          {
+            "native": "I have a ticket",
+            "em": "🎫😃"
+          },
+          {
+            "native": "I eat a red tomato",
+            "em": "🍅😋"
+          },
+          {
+            "native": "I am hungry and thirsty",
+            "em": "😋🥤"
+          }
+        ]
+      },
+      {
+        "foreign": "יֵשׁ לִי כַּרְטִיס",
+        "native": "I have a ticket",
+        "em": "🎫😃",
+        "wrong": [
+          {
+            "native": "The weather is sunny",
+            "em": "☀️🌤️"
+          },
+          {
+            "native": "The lion is strong",
+            "em": "🦁💪"
+          },
+          {
+            "native": "The boy is brave",
+            "em": "🦸⭐"
+          }
+        ]
+      },
+      {
+        "foreign": "מֶזֶג הָאֲוִיר שִׁמְשִׁי",
+        "native": "The weather is sunny",
+        "em": "☀️🌤️",
+        "wrong": [
+          {
+            "native": "Winter is cold",
+            "em": "❄️🥶"
+          },
+          {
+            "native": "The butterfly is beautiful",
+            "em": "🦋🌸"
+          },
+          {
+            "native": "The room is clean",
+            "em": "🧹✨"
+          }
+        ]
+      },
+      {
+        "foreign": "הַחֹרֶף קַר",
+        "native": "Winter is cold",
+        "em": "❄️🥶",
+        "wrong": [
+          {
+            "native": "I eat a red tomato",
+            "em": "🍅😋"
+          },
+          {
+            "native": "I am hungry and thirsty",
+            "em": "😋🥤"
+          },
+          {
+            "native": "The bag is full",
+            "em": "🎒📦"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי אוֹכֵל עַגְבָנִיָּה אֲדֻמָּה",
+        "native": "I eat a red tomato",
+        "em": "🍅😋",
+        "wrong": [
+          {
+            "native": "The lion is strong",
+            "em": "🦁💪"
+          },
+          {
+            "native": "The boy is brave",
+            "em": "🦸⭐"
+          },
+          {
+            "native": "Today is Monday",
+            "em": "📅🌞"
+          }
+        ]
+      },
+      {
+        "foreign": "הָאַרְיֵה חָזָק",
+        "native": "The lion is strong",
+        "em": "🦁💪",
+        "wrong": [
+          {
+            "native": "The butterfly is beautiful",
+            "em": "🦋🌸"
+          },
+          {
+            "native": "The room is clean",
+            "em": "🧹✨"
+          },
+          {
+            "native": "Tomorrow is a new day",
+            "em": "🌅✨"
+          }
+        ]
+      },
+      {
+        "foreign": "הַפַּרְפַּר יָפֶה",
+        "native": "The butterfly is beautiful",
+        "em": "🦋🌸",
+        "wrong": [
+          {
+            "native": "I am hungry and thirsty",
+            "em": "😋🥤"
+          },
+          {
+            "native": "The bag is full",
+            "em": "🎒📦"
+          },
+          {
+            "native": "The city is big",
+            "em": "🏙️⬆️"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי רָעֵב וְצָמֵא",
+        "native": "I am hungry and thirsty",
+        "em": "😋🥤",
+        "wrong": [
+          {
+            "native": "The boy is brave",
+            "em": "🦸⭐"
+          },
+          {
+            "native": "Today is Monday",
+            "em": "📅🌞"
+          },
+          {
+            "native": "We go to the park",
+            "em": "🌳🚶"
+          }
+        ]
+      },
+      {
+        "foreign": "הַיֶּלֶד אַמִּיץ",
+        "native": "The boy is brave",
+        "em": "🦸⭐",
+        "wrong": [
+          {
+            "native": "The room is clean",
+            "em": "🧹✨"
+          },
+          {
+            "native": "Tomorrow is a new day",
+            "em": "🌅✨"
+          },
+          {
+            "native": "The train is fast",
+            "em": "🚆💨"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "foreign": "הַלֵּב שֶׁלִּי חָזָק",
+        "native": "My heart is strong",
+        "em": "❤️💪",
+        "wrong": [
+          {
+            "native": "The cat is behind the door",
+            "em": "🐈🚪"
+          },
+          {
+            "native": "The lamp is on the table",
+            "em": "💡🪑"
+          },
+          {
+            "native": "Please give me a spoon",
+            "em": "🥄🙏"
+          }
+        ]
+      },
+      {
+        "foreign": "הַחָתוּל מֵאֲחוֹרֵי הַדֶּלֶת",
+        "native": "The cat is behind the door",
+        "em": "🐈🚪",
+        "wrong": [
+          {
+            "native": "Where is my friend?",
+            "em": "❓👦"
+          },
+          {
+            "native": "I see a picture",
+            "em": "🖼️👀"
+          },
+          {
+            "native": "I wash my hands",
+            "em": "🧼👐"
+          }
+        ]
+      },
+      {
+        "foreign": "אֵיפֹה הֶחָבֵר שֶׁלִּי?",
+        "native": "Where is my friend?",
+        "em": "❓👦",
+        "wrong": [
+          {
+            "native": "Thank you, my friend",
+            "em": "🙏😊"
+          },
+          {
+            "native": "The cup is in the kitchen",
+            "em": "☕🍳"
+          },
+          {
+            "native": "We build a house",
+            "em": "🏠🔨"
+          }
+        ]
+      },
+      {
+        "foreign": "תּוֹדָה, חָבֵר שֶׁלִּי",
+        "native": "Thank you, my friend",
+        "em": "🙏😊",
+        "wrong": [
+          {
+            "native": "The lamp is on the table",
+            "em": "💡🪑"
+          },
+          {
+            "native": "Please give me a spoon",
+            "em": "🥄🙏"
+          },
+          {
+            "native": "I wear a blue shirt",
+            "em": "👕💙"
+          }
+        ]
+      },
+      {
+        "foreign": "הַמְּנוֹרָה עַל הַשֻּׁלְחָן",
+        "native": "The lamp is on the table",
+        "em": "💡🪑",
+        "wrong": [
+          {
+            "native": "I see a picture",
+            "em": "🖼️👀"
+          },
+          {
+            "native": "I wash my hands",
+            "em": "🧼👐"
+          },
+          {
+            "native": "I cannot find my key",
+            "em": "🔑❓"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי רוֹאֶה תְּמוּנָה",
+        "native": "I see a picture",
+        "em": "🖼️👀",
+        "wrong": [
+          {
+            "native": "The cup is in the kitchen",
+            "em": "☕🍳"
+          },
+          {
+            "native": "We build a house",
+            "em": "🏠🔨"
+          },
+          {
+            "native": "Gold is yellow",
+            "em": "✨💛"
+          }
+        ]
+      },
+      {
+        "foreign": "הַכּוֹס בַּמִּטְבָּח",
+        "native": "The cup is in the kitchen",
+        "em": "☕🍳",
+        "wrong": [
+          {
+            "native": "Please give me a spoon",
+            "em": "🥄🙏"
+          },
+          {
+            "native": "I wear a blue shirt",
+            "em": "👕💙"
+          },
+          {
+            "native": "The doctor helps people",
+            "em": "🩺❤️"
+          }
+        ]
+      },
+      {
+        "foreign": "בְּבַקָּשָׁה תֵּן לִי כַּפִּית",
+        "native": "Please give me a spoon",
+        "em": "🥄🙏",
+        "wrong": [
+          {
+            "native": "I wash my hands",
+            "em": "🧼👐"
+          },
+          {
+            "native": "I cannot find my key",
+            "em": "🔑❓"
+          },
+          {
+            "native": "The farmer works in the garden",
+            "em": "👨‍🌾🌻"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי רוֹחֵץ אֶת הַיָּדַיִם",
+        "native": "I wash my hands",
+        "em": "🧼👐",
+        "wrong": [
+          {
+            "native": "We build a house",
+            "em": "🏠🔨"
+          },
+          {
+            "native": "Gold is yellow",
+            "em": "✨💛"
+          },
+          {
+            "native": "My heart is strong",
+            "em": "❤️💪"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנַחְנוּ בּוֹנִים בַּיִת",
+        "native": "We build a house",
+        "em": "🏠🔨",
+        "wrong": [
+          {
+            "native": "I wear a blue shirt",
+            "em": "👕💙"
+          },
+          {
+            "native": "The doctor helps people",
+            "em": "🩺❤️"
+          },
+          {
+            "native": "The cat is behind the door",
+            "em": "🐈🚪"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי לוֹבֵשׁ חוּלְצָה כְּחֻלָּה",
+        "native": "I wear a blue shirt",
+        "em": "👕💙",
+        "wrong": [
+          {
+            "native": "I cannot find my key",
+            "em": "🔑❓"
+          },
+          {
+            "native": "The farmer works in the garden",
+            "em": "👨‍🌾🌻"
+          },
+          {
+            "native": "Where is my friend?",
+            "em": "❓👦"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי לֹא מוֹצֵא אֶת הַמַּפְתֵּחַ שֶׁלִּי",
+        "native": "I cannot find my key",
+        "em": "🔑❓",
+        "wrong": [
+          {
+            "native": "Gold is yellow",
+            "em": "✨💛"
+          },
+          {
+            "native": "My heart is strong",
+            "em": "❤️💪"
+          },
+          {
+            "native": "Thank you, my friend",
+            "em": "🙏😊"
+          }
+        ]
+      },
+      {
+        "foreign": "הַזָּהָב צָהֹב",
+        "native": "Gold is yellow",
+        "em": "✨💛",
+        "wrong": [
+          {
+            "native": "The doctor helps people",
+            "em": "🩺❤️"
+          },
+          {
+            "native": "The cat is behind the door",
+            "em": "🐈🚪"
+          },
+          {
+            "native": "The lamp is on the table",
+            "em": "💡🪑"
+          }
+        ]
+      },
+      {
+        "foreign": "הָרוֹפֵא עוֹזֵר לַאֲנָשִׁים",
+        "native": "The doctor helps people",
+        "em": "🩺❤️",
+        "wrong": [
+          {
+            "native": "The farmer works in the garden",
+            "em": "👨‍🌾🌻"
+          },
+          {
+            "native": "Where is my friend?",
+            "em": "❓👦"
+          },
+          {
+            "native": "I see a picture",
+            "em": "🖼️👀"
+          }
+        ]
+      },
+      {
+        "foreign": "הַחַקְלַאי עוֹבֵד בַּגִּנָּה",
+        "native": "The farmer works in the garden",
+        "em": "👨‍🌾🌻",
+        "wrong": [
+          {
+            "native": "My heart is strong",
+            "em": "❤️💪"
+          },
+          {
+            "native": "Thank you, my friend",
+            "em": "🙏😊"
+          },
+          {
+            "native": "The cup is in the kitchen",
+            "em": "☕🍳"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "foreign": "הַסּוֹפֵר כּוֹתֵב סִפּוּר",
+        "native": "The writer writes a story",
+        "em": "✍️📖",
+        "wrong": [
+          {
+            "native": "The king and the queen",
+            "em": "👑👸"
+          },
+          {
+            "native": "She sings a song",
+            "em": "🎤🎵"
+          },
+          {
+            "native": "I draw a circle",
+            "em": "⭕✏️"
+          }
+        ]
+      },
+      {
+        "foreign": "הַמֶּלֶךְ וְהַמַּלְכָּה",
+        "native": "The king and the queen",
+        "em": "👑👸",
+        "wrong": [
+          {
+            "native": "Our team is the winner",
+            "em": "🏆🎉"
+          },
+          {
+            "native": "The piano is big",
+            "em": "🎹⬆️"
+          },
+          {
+            "native": "Happy birthday to you!",
+            "em": "🎂🎈"
+          }
+        ]
+      },
+      {
+        "foreign": "הַקְּבוּצָה שֶׁלָּנוּ הִיא הַמְּנַצַּחַת",
+        "native": "Our team is the winner",
+        "em": "🏆🎉",
+        "wrong": [
+          {
+            "native": "I play soccer with friends",
+            "em": "⚽👦"
+          },
+          {
+            "native": "A hundred stars",
+            "em": "💯⭐"
+          },
+          {
+            "native": "We are on vacation",
+            "em": "🏖️😎"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי מְשַׂחֵק כַּדּוּרֶגֶל עִם חֲבֵרִים",
+        "native": "I play soccer with friends",
+        "em": "⚽👦",
+        "wrong": [
+          {
+            "native": "She sings a song",
+            "em": "🎤🎵"
+          },
+          {
+            "native": "I draw a circle",
+            "em": "⭕✏️"
+          },
+          {
+            "native": "Our flag is blue and white",
+            "em": "🚩💙"
+          }
+        ]
+      },
+      {
+        "foreign": "הִיא שָׁרָה שִׁיר",
+        "native": "She sings a song",
+        "em": "🎤🎵",
+        "wrong": [
+          {
+            "native": "The piano is big",
+            "em": "🎹⬆️"
+          },
+          {
+            "native": "Happy birthday to you!",
+            "em": "🎂🎈"
+          },
+          {
+            "native": "The robot is on the screen",
+            "em": "🤖🖥️"
+          }
+        ]
+      },
+      {
+        "foreign": "הַפְּסַנְתֵּר גָּדוֹל",
+        "native": "The piano is big",
+        "em": "🎹⬆️",
+        "wrong": [
+          {
+            "native": "A hundred stars",
+            "em": "💯⭐"
+          },
+          {
+            "native": "We are on vacation",
+            "em": "🏖️😎"
+          },
+          {
+            "native": "I need medicine",
+            "em": "💊🤒"
+          }
+        ]
+      },
+      {
+        "foreign": "מֵאָה כּוֹכָבִים",
+        "native": "A hundred stars",
+        "em": "💯⭐",
+        "wrong": [
+          {
+            "native": "I draw a circle",
+            "em": "⭕✏️"
+          },
+          {
+            "native": "Our flag is blue and white",
+            "em": "🚩💙"
+          },
+          {
+            "native": "I have a headache",
+            "em": "🤕💢"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי מְצַיֵּר עִגּוּל",
+        "native": "I draw a circle",
+        "em": "⭕✏️",
+        "wrong": [
+          {
+            "native": "Happy birthday to you!",
+            "em": "🎂🎈"
+          },
+          {
+            "native": "The robot is on the screen",
+            "em": "🤖🖥️"
+          },
+          {
+            "native": "There are a lot of stars in the sky",
+            "em": "🌌⭐"
+          }
+        ]
+      },
+      {
+        "foreign": "יוֹם הֻלֶּדֶת שָׂמֵחַ לְךָ!",
+        "native": "Happy birthday to you!",
+        "em": "🎂🎈",
+        "wrong": [
+          {
+            "native": "We are on vacation",
+            "em": "🏖️😎"
+          },
+          {
+            "native": "I need medicine",
+            "em": "💊🤒"
+          },
+          {
+            "native": "The writer writes a story",
+            "em": "✍️📖"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנַחְנוּ בְּחֻפְשָׁה",
+        "native": "We are on vacation",
+        "em": "🏖️😎",
+        "wrong": [
+          {
+            "native": "Our flag is blue and white",
+            "em": "🚩💙"
+          },
+          {
+            "native": "I have a headache",
+            "em": "🤕💢"
+          },
+          {
+            "native": "The king and the queen",
+            "em": "👑👸"
+          }
+        ]
+      },
+      {
+        "foreign": "הַדֶּגֶל שֶׁלָּנוּ כָּחֹל וְלָבָן",
+        "native": "Our flag is blue and white",
+        "em": "🚩💙",
+        "wrong": [
+          {
+            "native": "The robot is on the screen",
+            "em": "🤖🖥️"
+          },
+          {
+            "native": "There are a lot of stars in the sky",
+            "em": "🌌⭐"
+          },
+          {
+            "native": "Our team is the winner",
+            "em": "🏆🎉"
+          }
+        ]
+      },
+      {
+        "foreign": "הָרוֹבּוֹט עַל הַמָּסָךְ",
+        "native": "The robot is on the screen",
+        "em": "🤖🖥️",
+        "wrong": [
+          {
+            "native": "I need medicine",
+            "em": "💊🤒"
+          },
+          {
+            "native": "The writer writes a story",
+            "em": "✍️📖"
+          },
+          {
+            "native": "I play soccer with friends",
+            "em": "⚽👦"
+          }
+        ]
+      },
+      {
+        "foreign": "אֲנִי צָרִיךְ תְּרוּפָה",
+        "native": "I need medicine",
+        "em": "💊🤒",
+        "wrong": [
+          {
+            "native": "I have a headache",
+            "em": "🤕💢"
+          },
+          {
+            "native": "The king and the queen",
+            "em": "👑👸"
+          },
+          {
+            "native": "She sings a song",
+            "em": "🎤🎵"
+          }
+        ]
+      },
+      {
+        "foreign": "יֵשׁ לִי כְּאֵב רֹאשׁ",
+        "native": "I have a headache",
+        "em": "🤕💢",
+        "wrong": [
+          {
+            "native": "There are a lot of stars in the sky",
+            "em": "🌌⭐"
+          },
+          {
+            "native": "Our team is the winner",
+            "em": "🏆🎉"
+          },
+          {
+            "native": "The piano is big",
+            "em": "🎹⬆️"
+          }
+        ]
+      },
+      {
+        "foreign": "יֵשׁ הַרְבֵּה כּוֹכָבִים בַּשָּׁמַיִם",
+        "native": "There are a lot of stars in the sky",
+        "em": "🌌⭐",
+        "wrong": [
+          {
+            "native": "The writer writes a story",
+            "em": "✍️📖"
+          },
+          {
+            "native": "I play soccer with friends",
+            "em": "⚽👦"
+          },
+          {
+            "native": "A hundred stars",
+            "em": "💯⭐"
           }
         ]
       }
