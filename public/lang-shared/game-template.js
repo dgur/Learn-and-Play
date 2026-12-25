@@ -3,6 +3,7 @@ export const DEFAULT_UI = {
   alphabetBtn: 'לִמּוּד אוֹתִיּוֹת',
   mixBtn: '🔀 מבחן מעורבב',
   sentenceBtn: '📝 מִבְחָן מִשְׁפָּטִים',
+  reverseSentenceBtn: '🔄 מִבְחָן מִשְׁפָּטִים הָפוּךְ',
   sendFeedback: '💬 שלחו לנו משוב · Send us feedback',
   resetProgress: '🗑️ איפוס התקדמות',
   back: '⬅ חֲזָרָה',
@@ -26,6 +27,7 @@ export const DEFAULT_UI = {
   dictionary: '📖 מִלּוֹן',
   stageScore: '⭐ ניקוד שלב:',
   sentenceQuizTitle: '📝 מִבְחָן מִשְׁפָּטִים',
+  reverseSentenceQuizTitle: '🔄 מִבְחָן מִשְׁפָּטִים הָפוּךְ',
   sentenceResultsTitle: '📊 תּוֹצָאוֹת מִשְׁפָּטִים',
   resultsTitle: '📊 תוצאות',
   nextPageEncourage: '🌟 מעולה! אתה מוכן להמשיך!',
@@ -58,6 +60,7 @@ export const DEFAULT_UI = {
   wordsLabel: 'מילים',
   mixQuizStages: '🔀 מִבְחָן מְעוֹרְבָּב: שלבים {start}-{end}',
   sentenceQuizStages: '📝 מִבְחָן מִשְׁפָּטִים: שלבים {start}-{end}',
+  reverseSentenceQuizStages: '🔄 מִבְחָן מִשְׁפָּטִים הָפוּךְ: שלבים {start}-{end}',
   resetConfirm: '?האם אתה בטוח שברצונך למחוק את כל ההתקדמות',
   stageLabel: 'שָׁלָב {n}',
   dictTitlePrefix: '📖 מִלּוֹן - {cat}',
@@ -100,7 +103,8 @@ export function buildGameHTML(lang) {
     <button class="page-arrow" id="nextPageBottom" onclick="changePage(1)">▶</button>
   </div>
   <button class="mix-btn" id="mixBtn" onclick="startPageMixQuiz()" style="display:none">${ui.mixBtn}</button>
-  <button class="sentence-btn" id="sentenceBtn" onclick="startSentenceQuiz()">${ui.sentenceBtn}</button>
+  <button class="sentence-btn" id="sentenceBtn" onclick="startSentenceQuiz(false)">${ui.sentenceBtn}</button>
+  <button class="sentence-btn reverse" id="reverseSentenceBtn" onclick="startSentenceQuiz(true)">${ui.reverseSentenceBtn}</button>
   <div class="ad-container" id="adBannerHome"></div>
   <a href="https://forms.gle/xvJm6NVwngBcELEg9" target="_blank" style="display:block;width:100%;text-align:center;padding:12px;margin-top:12px;border-radius:14px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;font-size:.95rem;font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(139,92,246,.3);-webkit-tap-highlight-color:transparent">${ui.sendFeedback}</a>
   <button class="reset-btn" onclick="resetProgress()">${ui.resetProgress}</button>
@@ -218,12 +222,13 @@ export function buildGameHTML(lang) {
 <!-- SENTENCE QUIZ SCREEN -->
 <div id="sentenceQuiz" class="screen">
   <button class="back-btn" onclick="goHome()">${ui.back}</button>
-  <h2 style="margin-bottom:4px">${ui.sentenceQuizTitle}</h2>
+  <h2 id="sentenceQuizTitle" style="margin-bottom:4px">${ui.sentenceQuizTitle}</h2>
   <div class="counter" id="sentenceCounter">1 / 10</div>
   <div class="progress-bar"><div class="fill" id="sentenceProgress"></div></div>
   <div class="score-display" id="sentenceScore">✅ 0 / 0</div>
+  <div id="sentenceEmoji" class="quiz-emoji" style="display:none"></div>
   <div class="sentence-foreign" id="sentenceForeign"></div>
-  <button class="speak-btn" onclick="sayWord(document.getElementById('sentenceForeign').textContent)">🔊</button>
+  <button class="speak-btn" id="sentenceSpeakBtn">🔊</button>
   <div class="sentence-options" id="sentenceOptions"></div>
   <div class="correction" id="sentenceCorrection" style="display:none"></div>
 </div>

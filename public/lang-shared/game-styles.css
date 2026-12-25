@@ -211,6 +211,7 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 .letter-card.active-letter{border-color:var(--primary);background:#eef2ff}
 .sentence-btn{background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;border:none;border-radius:var(--radius);padding:14px 24px;font-size:1rem;font-weight:700;cursor:pointer;margin-bottom:12px;box-shadow:0 4px 16px rgba(249,115,22,.3);-webkit-tap-highlight-color:transparent;width:100%}
 .sentence-btn:active{transform:scale(.95)}
+.sentence-btn.reverse{background:linear-gradient(135deg,#ec4899,#db2777);box-shadow:0 4px 16px rgba(236,72,153,.3)}
 .sentence-btn:disabled{opacity:.4;cursor:default}
 .sentence-foreign{font-size:1.8rem;font-weight:800;color:var(--primary);margin:16px 0;text-align:center;line-height:1.4;direction:var(--foreign-dir)}
 .sentence-opt{border:3px solid #e2e8f0;border-radius:var(--radius);padding:16px 12px;font-size:1.1rem;font-weight:600;cursor:pointer;background:var(--card);transition:all .15s;direction:var(--native-dir);text-align:center;-webkit-tap-highlight-color:transparent;width:100%}

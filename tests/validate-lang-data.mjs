@@ -4,6 +4,7 @@
 import { LANG as english } from '../public/lang-data/english.js';
 import { LANG as hebrew } from '../public/lang-data/hebrew.js';
 import { LANG as russian } from '../public/lang-data/russian.js';
+import { getGameUI } from '../public/lang-shared/game-template.js';
 
 const STAGE_SIZE = 10;
 const STAGES_PER_PAGE = 10;
@@ -17,6 +18,10 @@ function check(cond, msg) {
 }
 
 for (const [name, lang] of Object.entries({ english, hebrew, russian })) {
+  const ui = getGameUI(lang);
+  for (const key of ['sentenceQuizStages', 'reverseSentenceQuizStages', 'reverseSentenceQuizTitle']) {
+    check(!!ui[key], `${name}: missing UI string ${key}`);
+  }
   const stages = Math.ceil(lang.words.length / STAGE_SIZE);
   check(lang.categories.length === stages,
     `${name}: ${lang.categories.length} categories for ${stages} stages`);
