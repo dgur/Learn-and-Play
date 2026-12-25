@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Music Notes! - למד תווים!</title>
+<title>Learn Notes - Learn & Play</title>
+<link rel="stylesheet" href="/i18n/i18n.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -60,7 +61,7 @@ body{
 
 /* ── Menu Screen ── */
 .menu-icon{font-size:2rem;margin-top:6px}
-.menu-title{font-size:1.2rem;font-weight:800;margin:4px 0 2px;direction:rtl}
+.menu-title{font-size:1.2rem;font-weight:800;margin:4px 0 2px}
 .clef-buttons{display:flex;gap:10px;margin:8px 0 14px;flex-wrap:wrap;justify-content:center;width:100%}
 .clef-btn{
   border:2px solid #e2e8f0;border-radius:14px;padding:14px 12px;
@@ -71,11 +72,11 @@ body{
 .clef-btn:active{transform:scale(.95)}
 .clef-btn .clef-icon{font-size:2rem;display:block;margin-bottom:2px}
 .clef-btn .clef-label{font-size:.8rem;font-weight:700;color:var(--text)}
-.clef-btn .clef-label-he{font-size:.7rem;color:var(--muted);direction:rtl}
+.clef-btn .clef-label-he{font-size:.7rem;color:var(--muted)}
 
 .stats-box{
   background:var(--card);border-radius:14px;padding:12px 16px;
-  box-shadow:var(--shadow);width:100%;direction:rtl;text-align:center;
+  box-shadow:var(--shadow);width:100%;text-align:center;
 }
 .stats-box .stat-row{display:flex;justify-content:space-around;gap:6px;margin-top:6px}
 .stats-box .stat-num{font-size:1.3rem;font-weight:800;color:var(--primary)}
@@ -115,7 +116,7 @@ body{
 .feedback-text.wrong{color:var(--danger)}
 .feedback-note-name{
   font-size:.95rem;color:var(--primary);font-weight:700;
-  margin-top:1px;direction:rtl;
+  margin-top:1px;
 }
 
 /* ── Piano ── */
@@ -165,7 +166,7 @@ body{
   animation:glow 1s ease infinite;
 }
 .key-note{font-size:.95rem;font-weight:800;color:var(--text);pointer-events:none}
-.key-note-he{font-size:.85rem;font-weight:700;color:var(--primary);pointer-events:none;direction:rtl}
+.key-note-he{font-size:.85rem;font-weight:700;color:var(--primary);pointer-events:none}
 
 .black-key{
   width:10%;height:75px;
@@ -200,14 +201,14 @@ body{
 }
 .result-emoji{font-size:3.5rem;margin-bottom:6px}
 .result-score{font-size:2.2rem;font-weight:800;color:var(--primary)}
-.result-label{font-size:.95rem;color:var(--muted);margin-top:4px;direction:rtl}
+.result-label{font-size:.95rem;color:var(--muted);margin-top:4px}
 .result-detail{
   display:flex;justify-content:space-around;margin-top:14px;
   padding-top:14px;border-top:1px solid #e2e8f0;
 }
 .result-detail .rd{text-align:center}
 .result-detail .rd-num{font-size:1.2rem;font-weight:800}
-.result-detail .rd-label{font-size:.65rem;color:var(--muted);direction:rtl}
+.result-detail .rd-label{font-size:.65rem;color:var(--muted)}
 .rd-num.green{color:var(--success)}
 .rd-num.red{color:var(--danger)}
 
@@ -241,7 +242,7 @@ body{
 }
 .learn-hint{
   font-size:.7rem;color:var(--muted);text-align:center;
-  margin:4px 0 2px;direction:rtl;
+  margin:4px 0 2px;
 }
 .learn-selected{
   min-height:36px;display:flex;align-items:center;justify-content:center;
@@ -336,7 +337,7 @@ body{
 .song-card:active{transform:scale(.97)}
 .song-card:hover{border-color:var(--primary)}
 .song-card .song-icon{font-size:1.5rem;flex-shrink:0}
-.song-card .song-info{flex:1;min-width:0;direction:rtl}
+.song-card .song-info{flex:1;min-width:0}
 .song-card .song-name{font-size:.85rem;font-weight:700;color:var(--text)}
 .song-card .song-name-en{font-size:.65rem;color:var(--muted)}
 .song-card .song-meta{
@@ -397,104 +398,97 @@ body{
 
 <!-- ══════════ MENU SCREEN ══════════ -->
 <div id="menuScreen" class="screen active">
-  <a href="/" class="home-link">🏠 ← עוֹד מִשְׂחָקִים בְּ״לְמַד וּשְׂחַק״</a>
+  <a href="/" class="home-link" data-ui="moreGames">🏠 ← More games</a>
   <div class="menu-icon">🎵</div>
-  <div class="menu-title">!למד תווים</div>
+  <div class="menu-title" data-t="title">Learn Notes!</div>
+  <div id="langPicker"></div>
 
-  <div style="font-size:.88rem;font-weight:800;color:var(--muted);direction:rtl">למד את התווים</div>
+  <div style="font-size:.88rem;font-weight:800;color:var(--muted)" data-t="learnNotes">למד את התווים</div>
   <div class="clef-buttons">
     <div class="clef-btn" onclick="showLearn('treble')">
       <span class="clef-icon">📖</span>
-      <span class="clef-label">Learn 𝄞</span>
-      <span class="clef-label-he">למד מפתח סול</span>
+      <span class="clef-label-he" data-t="learnTreble">למד מפתח סול</span>
     </div>
     <div class="clef-btn" onclick="showLearn('bass')">
       <span class="clef-icon">📖</span>
-      <span class="clef-label">Learn 𝄢</span>
-      <span class="clef-label-he">למד מפתח פה</span>
+      <span class="clef-label-he" data-t="learnBass">למד מפתח פה</span>
     </div>
   </div>
 
-  <div style="font-size:.88rem;font-weight:800;color:var(--muted);margin-top:4px;direction:rtl">תרגול - תו אחד</div>
+  <div style="font-size:.88rem;font-weight:800;color:var(--muted);margin-top:4px" data-t="practiceOne">תרגול - תו אחד</div>
   <div class="clef-buttons">
     <div class="clef-btn" onclick="startGame('treble')">
       <span class="clef-icon">𝄞</span>
-      <span class="clef-label">Treble Clef</span>
-      <span class="clef-label-he">מפתח סול</span>
+      <span class="clef-label-he" data-t="treble">מפתח סול</span>
     </div>
     <div class="clef-btn" onclick="startGame('bass')">
       <span class="clef-icon">𝄢</span>
-      <span class="clef-label">Bass Clef</span>
-      <span class="clef-label-he">מפתח פה</span>
+      <span class="clef-label-he" data-t="bass">מפתח פה</span>
     </div>
     <div class="clef-btn" onclick="startGame('both')">
       <span class="clef-icon">🎼</span>
-      <span class="clef-label">Both</span>
-      <span class="clef-label-he">שניהם</span>
+      <span class="clef-label-he" data-t="both">שניהם</span>
     </div>
   </div>
 
-  <div style="font-size:.88rem;font-weight:800;color:var(--muted);margin-top:4px;direction:rtl">מצב רצף - 10 תווים ברצף</div>
+  <div style="font-size:.88rem;font-weight:800;color:var(--muted);margin-top:4px" data-t="sequenceMode">מצב רצף - 10 תווים ברצף</div>
   <div class="clef-buttons">
     <div class="clef-btn" onclick="startSequence('treble')">
       <span class="clef-icon">🎯</span>
-      <span class="clef-label">Sequence 𝄞</span>
-      <span class="clef-label-he">רצף סול</span>
+      <span class="clef-label-he" data-t="sequenceTreble">רצף סול</span>
     </div>
     <div class="clef-btn" onclick="startSequence('bass')">
       <span class="clef-icon">🎯</span>
-      <span class="clef-label">Sequence 𝄢</span>
-      <span class="clef-label-he">רצף פה</span>
+      <span class="clef-label-he" data-t="sequenceBass">רצף פה</span>
     </div>
   </div>
 
-  <div style="font-size:.88rem;font-weight:800;color:var(--muted);margin-top:4px;direction:rtl">נגן שיר</div>
+  <div style="font-size:.88rem;font-weight:800;color:var(--muted);margin-top:4px" data-t="playSong">נגן שיר</div>
   <div class="clef-buttons">
     <div class="clef-btn" onclick="showSongList()">
       <span class="clef-icon">📂</span>
-      <span class="clef-label">24 Songs</span>
-      <span class="clef-label-he">בחר שיר לנגן</span>
+      <span class="clef-label-he" data-t="chooseSongToPlay">בחר שיר לנגן</span>
     </div>
   </div>
 
   <div class="stats-box">
-    <div style="font-weight:700;font-size:.85rem">📊 סטטיסטיקות</div>
+    <div style="font-weight:700;font-size:.85rem" data-t="stats">📊 סטטיסטיקות</div>
     <div class="stat-row">
       <div class="stat">
         <div class="stat-num" id="statPlayed">0</div>
-        <div class="stat-label">משחקים</div>
+        <div class="stat-label" data-t="games">משחקים</div>
       </div>
       <div class="stat">
         <div class="stat-num" id="statCorrect">0</div>
-        <div class="stat-label">תשובות נכונות</div>
+        <div class="stat-label" data-t="correctAnswers">תשובות נכונות</div>
       </div>
       <div class="stat">
         <div class="stat-num" id="statStreak">0</div>
-        <div class="stat-label">רצף שיא</div>
+        <div class="stat-label" data-t="bestStreak">רצף שיא</div>
       </div>
     </div>
   </div>
-  <a href="https://forms.gle/xvJm6NVwngBcELEg9" target="_blank" style="display:block;width:100%;text-align:center;padding:12px;margin-top:12px;border-radius:14px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;font-size:.95rem;font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(139,92,246,.3);-webkit-tap-highlight-color:transparent">💬 שלחו לנו משוב · Send us feedback</a>
+  <a href="https://forms.gle/xvJm6NVwngBcELEg9" target="_blank" style="display:block;width:100%;text-align:center;padding:12px;margin-top:12px;border-radius:14px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;font-size:.95rem;font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(139,92,246,.3);-webkit-tap-highlight-color:transparent" data-ui="sendFeedback">💬 Send us feedback</a>
 </div>
 
 <!-- ══════════ LEARN SCREEN ══════════ -->
 <div id="learnScreen" class="screen">
   <div class="learn-header">
-    <button class="back-btn" onclick="goToMenu()">← חזרה</button>
-    <span class="learn-title" id="learnTitle">למד מפתח סול</span>
+    <button class="back-btn" onclick="goToMenu()" data-t="back">← Back</button>
+    <span class="learn-title" id="learnTitle" data-t="learnTreble">Learn treble clef</span>
     <div class="learn-clef-tabs">
-      <div class="learn-clef-tab active" id="learnTabTreble" onclick="switchLearnClef('treble')">𝄞 סול</div>
-      <div class="learn-clef-tab" id="learnTabBass" onclick="switchLearnClef('bass')">𝄢 פה</div>
+      <div class="learn-clef-tab active" id="learnTabTreble" onclick="switchLearnClef('treble')" data-t="trebleShort">𝄞 Treble</div>
+      <div class="learn-clef-tab" id="learnTabBass" onclick="switchLearnClef('bass')" data-t="bassShort">𝄢 Bass</div>
     </div>
   </div>
 
   <div class="learn-level-tabs" id="learnLevelTabs">
-    <div class="learn-level-tab active" onclick="switchLearnLevel('basic')">בסיסי</div>
-    <div class="learn-level-tab" onclick="switchLearnLevel('sharps')">דיאז ♯</div>
-    <div class="learn-level-tab" onclick="switchLearnLevel('flats')">במול ♭</div>
+    <div class="learn-level-tab active" onclick="switchLearnLevel('basic')" data-t="basic">בסיסי</div>
+    <div class="learn-level-tab" onclick="switchLearnLevel('sharps')" data-t="sharps">דיאז ♯</div>
+    <div class="learn-level-tab" onclick="switchLearnLevel('flats')" data-t="flats">במול ♭</div>
   </div>
 
-  <div class="learn-hint">לחץ על תו בחמשה או על מקש בפסנתר כדי לשמוע אותו</div>
+  <div class="learn-hint" data-t="learnHint">Tap a note</div>
 
   <div class="learn-staff-container">
     <canvas id="learnCanvas" width="400" height="220"></canvas>
@@ -512,8 +506,8 @@ body{
 <!-- ══════════ SONG LIST SCREEN ══════════ -->
 <div id="songListScreen" class="screen">
   <div class="songlist-header">
-    <button class="back-btn" onclick="goToMenu()">← חזרה</button>
-    <span class="songlist-title">בחר שיר 🎵</span>
+    <button class="back-btn" onclick="goToMenu()" data-t="back">← Back</button>
+    <span class="songlist-title" data-t="chooseSong">Choose a song 🎵</span>
     <span></span>
   </div>
   <div id="songListContent"></div>
@@ -522,15 +516,15 @@ body{
 <!-- ══════════ GAME SCREEN ══════════ -->
 <div id="gameScreen" class="screen">
   <div class="game-header">
-    <button class="back-btn" id="gameBackBtn" onclick="handleGameBack()">← חזרה</button>
-    <button class="demo-btn" id="gameDemoBtn" onclick="toggleDemoFromGame()">▶ דמו</button>
-    <button class="demo-btn" id="fingerBtn" onclick="toggleFingers()" style="display:none">🖐 אצבעות</button>
+    <button class="back-btn" id="gameBackBtn" onclick="handleGameBack()" data-t="back">← Back</button>
+    <button class="demo-btn" id="gameDemoBtn" onclick="toggleDemoFromGame()" data-t="demo">▶ Demo</button>
+    <button class="demo-btn" id="fingerBtn" onclick="toggleFingers()" style="display:none" data-t="fingers">🖐 Fingers</button>
     <span class="round-display" id="roundDisplay">1 / 10</span>
     <span class="score-display" id="scoreDisplay">⭐ 0</span>
   </div>
 
   <div class="staff-container">
-    <div class="staff-label" id="clefLabel">מפתח סול</div>
+    <div class="staff-label" id="clefLabel" data-t="treble">Treble clef</div>
     <canvas id="staffCanvas" width="400" height="160"></canvas>
   </div>
 
@@ -550,33 +544,46 @@ body{
   <div class="result-card">
     <div class="result-emoji" id="resultEmoji">🎉</div>
     <div class="result-score" id="resultScore">8 / 10</div>
-    <div class="result-label" id="resultLabel">כל הכבוד!</div>
+    <div class="result-label" id="resultLabel" data-t="wellDone">Well done!</div>
     <div class="result-detail">
       <div class="rd">
         <div class="rd-num green" id="resCorrect">0</div>
-        <div class="rd-label">נכון ✓</div>
+        <div class="rd-label" data-t="correct">נכון ✓</div>
       </div>
       <div class="rd">
         <div class="rd-num red" id="resWrong">0</div>
-        <div class="rd-label">לא נכון ✗</div>
+        <div class="rd-label" data-t="wrong">לא נכון ✗</div>
       </div>
       <div class="rd">
         <div class="rd-num" id="resStreak" style="color:var(--orange)">0</div>
-        <div class="rd-label">רצף הכי טוב</div>
+        <div class="rd-label" data-t="bestStreakLabel">רצף הכי טוב</div>
       </div>
     </div>
   </div>
   <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px">
-    <button class="btn btn-primary" onclick="replayGame()">🔄 שחק שוב</button>
-    <button class="btn btn-orange" onclick="goToMenu()">🏠 תפריט</button>
+    <button class="btn btn-primary" onclick="replayGame()" data-t="playAgain">🔄 Play again</button>
+    <button class="btn btn-orange" onclick="goToMenu()" data-t="menu">🏠 Menu</button>
   </div>
 </div>
 
-<script>
-const NOTE_NAMES_HE = {
-  'C':'דו','D':'רה','E':'מי','F':'פה',
-  'G':'סול','A':'לה','B':'סי'
-};
+<script type="module">
+import { getUI, getUiLanguage, applyUiDirection, languagePickerHTML } from '/i18n/i18n.js';
+import { MUSIC_STRINGS, getGameStrings, getNoteNames } from '/i18n/games-i18n.js';
+const uiLang = getUiLanguage();
+const ui = getUI(uiLang);
+const T = getGameStrings(MUSIC_STRINGS);
+applyUiDirection(uiLang);
+document.title = T.title + ' - Learn & Play';
+document.querySelectorAll('[data-ui]').forEach(el => { el.textContent = ui[el.dataset.ui]; });
+document.querySelectorAll('[data-t]').forEach(el => { el.textContent = T[el.dataset.t]; });
+document.getElementById('langPicker').innerHTML =
+  '<div class="lang-picker-label">' + ui.iSpeak + '</div>' + languagePickerHTML(uiLang);
+const songName = (s) => uiLang === 'he' ? s.nameHe : s.name;
+const songNameAlt = (s) => uiLang === 'he' ? s.name : s.nameHe;
+
+// Localized note names (Hebrew do-re-mi, English C-D-E). The old variable
+// names are kept so the rest of the game code is unchanged.
+const NOTE_NAMES_HE = getNoteNames();
 const NOTE_NAMES_EN = {
   'C':'Do','D':'Re','E':'Mi','F':'Fa',
   'G':'Sol','A':'La','B':'Si'
@@ -732,7 +739,7 @@ function startSequence(mode) {
   showScreen('gameScreen');
 
   document.getElementById('clefLabel').textContent =
-    mode === 'treble' ? 'מצב רצף - מפתח סול  𝄞' : 'מצב רצף - מפתח פה  𝄢';
+    mode === 'treble' ? T.sequenceTrebleTitle : T.sequenceBassTitle;
   document.getElementById('roundDisplay').textContent = `1 / 10`;
   document.getElementById('scoreDisplay').textContent = `⭐ 0`;
   document.getElementById('feedbackText').textContent = '';
@@ -750,7 +757,7 @@ function buildOctaveTabs() {
   gameState.allOctaves.forEach(oct => {
     const tab = document.createElement('div');
     tab.className = 'octave-tab' + (oct === gameState.activeOctave ? ' active' : '');
-    tab.textContent = `אוקטבה ${oct}`;
+    tab.textContent = T.octave(oct);
     tab.addEventListener('pointerdown', (e) => {
       e.preventDefault();
       switchOctave(oct);
@@ -788,7 +795,7 @@ function buildPiano(octave) {
     key.dataset.note = n;
     key.dataset.octave = octave;
     key.dataset.label = n + octave;
-    key.innerHTML = `<span class="key-note">${NOTE_NAMES_EN[n]}</span><span class="key-note-he">${NOTE_NAMES_HE[n]}</span>`;
+    key.innerHTML = `<span class="key-note">${NOTE_NAMES_HE[n]}</span><span class="key-note-he">${NOTE_NAMES_EN[n]}</span>`;
     key.addEventListener('pointerdown', (e) => {
       e.preventDefault();
       onKeyPress(n, octave, key);
@@ -837,7 +844,7 @@ function nextRound() {
   gameState.currentNote = pool[Math.floor(Math.random() * pool.length)];
 
   document.getElementById('clefLabel').textContent =
-    gameState.currentClef === 'treble' ? 'מפתח סול  𝄞' : 'מפתח פה  𝄢';
+    gameState.currentClef === 'treble' ? T.trebleTitle : T.bassTitle;
 
   if (gameState.currentNote.octave !== gameState.activeOctave) {
     switchOctave(gameState.currentNote.octave);
@@ -1016,7 +1023,7 @@ function onKeyPress(note, octave, keyEl) {
     if (gameState.streak > gameState.bestStreak) gameState.bestStreak = gameState.streak;
 
     keyEl.classList.add('correct-highlight');
-    document.getElementById('feedbackText').textContent = '🎉 !נכון! כל הכבוד';
+    document.getElementById('feedbackText').textContent = T.feedbackCorrect;
     document.getElementById('feedbackText').className = 'feedback-text correct';
     document.getElementById('feedbackNoteName').textContent = fullName;
     document.getElementById('scoreDisplay').textContent = `⭐ ${gameState.score}`;
@@ -1027,7 +1034,7 @@ function onKeyPress(note, octave, keyEl) {
     gameState.streak = 0;
 
     keyEl.classList.add('wrong-highlight');
-    document.getElementById('feedbackText').textContent = '❌ לא נכון... התשובה הנכונה:';
+    document.getElementById('feedbackText').textContent = T.feedbackWrong;
     document.getElementById('feedbackText').className = 'feedback-text wrong';
     document.getElementById('feedbackNoteName').textContent = fullName;
 
@@ -1091,7 +1098,7 @@ function onKeyPressSequence(note, octave, keyEl) {
     keyEl.classList.add('wrong-highlight');
     document.getElementById('feedbackText').textContent = '❌ ' + fullName;
     document.getElementById('feedbackText').className = 'feedback-text wrong';
-    document.getElementById('feedbackNoteName').textContent = 'נסה שוב!';
+    document.getElementById('feedbackNoteName').textContent = T.tryAgain;
 
     if (curr.octave !== gameState.activeOctave) {
       setTimeout(() => switchOctave(curr.octave), 200);
@@ -1205,12 +1212,12 @@ function endGame() {
   if (window._saveMusicToCloud) window._saveMusicToCloud(stats);
 
   const pct = gameState.correct / gameState.totalRounds;
-  let emoji = '😊', label = 'לא רע!';
-  if (pct >= 1)       { emoji = '🏆'; label = '!מושלם'; }
-  else if (pct >= 0.8){ emoji = '🎉'; label = '!מעולה'; }
-  else if (pct >= 0.6){ emoji = '👏'; label = 'כל הכבוד!'; }
-  else if (pct >= 0.4){ emoji = '💪'; label = 'ממשיכים להתאמן!'; }
-  else                { emoji = '🎵'; label = 'נסה שוב, אתה יכול!'; }
+  let emoji = '😊', label = T.resultLabels[0];
+  if (pct >= 1)       { emoji = '🏆'; label = T.resultLabels[1]; }
+  else if (pct >= 0.8){ emoji = '🎉'; label = T.resultLabels[2]; }
+  else if (pct >= 0.6){ emoji = '👏'; label = T.resultLabels[3]; }
+  else if (pct >= 0.4){ emoji = '💪'; label = T.resultLabels[4]; }
+  else                { emoji = '🎵'; label = T.resultLabels[5]; }
 
   document.getElementById('resultEmoji').textContent = emoji;
   document.getElementById('resultScore').textContent = `${gameState.correct} / ${gameState.totalRounds}`;
@@ -1304,12 +1311,10 @@ const LEARN_LINE_SPACING = 14;
 const LEARN_STAFF_TOP = 30;
 const LEARN_COLORS = { line: '#4f6df5', space: '#8b5cf6', accidental: '#e11d48' };
 
-const NOTE_NAMES_HE_SHARP = {
-  'C#':'דו דיאז','D#':'רה דיאז','F#':'פה דיאז','G#':'סול דיאז','A#':'לה דיאז'
-};
-const NOTE_NAMES_HE_FLAT = {
-  'Db':'רה במול','Eb':'מי במול','Gb':'סול במול','Ab':'לה במול','Bb':'סי במול'
-};
+const NOTE_NAMES_HE_SHARP = Object.fromEntries(
+  ['C#','D#','F#','G#','A#'].map(k => [k, NOTE_NAMES_HE[k]]));
+const NOTE_NAMES_HE_FLAT = Object.fromEntries(
+  ['Db','Eb','Gb','Ab','Bb'].map(k => [k, NOTE_NAMES_HE[k]]));
 
 const SHARP_NOTES_TREBLE = [
   {note:'C#',base:'C',octave:4},{note:'D#',base:'D',octave:4},
@@ -1369,7 +1374,7 @@ function showLearn(clef) {
   document.getElementById('learnTabTreble').classList.toggle('active', clef === 'treble');
   document.getElementById('learnTabBass').classList.toggle('active', clef === 'bass');
   document.getElementById('learnTitle').textContent =
-    clef === 'treble' ? 'למד מפתח סול  𝄞' : 'למד מפתח פה  𝄢';
+    clef === 'treble' ? T.learnTrebleTitle : T.learnBassTitle;
   document.getElementById('learnSelectedText').textContent = '';
 
   updateLearnLevelTabs();
@@ -1393,7 +1398,7 @@ function switchLearnLevel(level) {
 function updateLearnLevelTabs() {
   document.querySelectorAll('.learn-level-tab').forEach(t => t.classList.remove('active'));
   document.querySelectorAll('.learn-level-tab').forEach(t => {
-    if ((learnState.level === 'basic' && t.textContent.includes('בסיסי')) ||
+    if ((learnState.level === 'basic' && t.textContent === T.basic) ||
         (learnState.level === 'sharps' && t.textContent.includes('♯')) ||
         (learnState.level === 'flats' && t.textContent.includes('♭'))) {
       t.classList.add('active');
@@ -1409,7 +1414,7 @@ function buildLearnPianoStack() {
   octaves.forEach(oct => {
     const label = document.createElement('div');
     label.className = 'learn-octave-label';
-    label.textContent = `אוקטבה ${oct}`;
+    label.textContent = T.octave(oct);
     stack.appendChild(label);
 
     const row = document.createElement('div');
@@ -1420,7 +1425,7 @@ function buildLearnPianoStack() {
       key.className = 'white-key';
       key.dataset.note = n;
       key.dataset.octave = oct;
-      key.innerHTML = `<span class="key-note">${NOTE_NAMES_EN[n]}</span><span class="key-note-he">${NOTE_NAMES_HE[n]}</span>`;
+      key.innerHTML = `<span class="key-note">${NOTE_NAMES_HE[n]}</span><span class="key-note-he">${NOTE_NAMES_EN[n]}</span>`;
       key.addEventListener('pointerdown', (e) => {
         e.preventDefault();
         onLearnWhiteKeyPress(n, oct);
@@ -1526,7 +1531,7 @@ function showLearnNoteName(n) {
   const he = NOTE_NAMES_HE[n.note];
   const en = NOTE_NAMES_EN[n.note];
   const onLine = isOnLine(n.note, n.octave, learnState.clef);
-  const lineStr = onLine ? '(על קו)' : '(ברווח)';
+  const lineStr = onLine ? T.onLine : T.inSpace;
   document.getElementById('learnSelectedText').textContent =
     `${he} (${en}) - ${n.label} ${lineStr}`;
 }
@@ -1826,6 +1831,8 @@ const SONGS = [
    notes:[{note:'E',octave:3,dur:'q',f:3},{note:'E',octave:3,dur:'q',f:3},{note:'F',octave:3,dur:'q',f:2},{note:'G',octave:3,dur:'q',f:1},{note:'G',octave:3,dur:'q',f:1},{note:'F',octave:3,dur:'q',f:2},{note:'E',octave:3,dur:'q',f:3},{note:'D',octave:3,dur:'q',f:4},{note:'C',octave:3,dur:'q',f:5},{note:'C',octave:3,dur:'q',f:5},{note:'D',octave:3,dur:'q',f:4},{note:'E',octave:3,dur:'q',f:3},{note:'E',octave:3,dur:'h',f:3},{note:'D',octave:3,dur:'h',f:4},{note:'E',octave:3,dur:'q',f:3},{note:'E',octave:3,dur:'q',f:3},{note:'F',octave:3,dur:'q',f:2},{note:'G',octave:3,dur:'q',f:1},{note:'G',octave:3,dur:'q',f:1},{note:'F',octave:3,dur:'q',f:2},{note:'E',octave:3,dur:'q',f:3},{note:'D',octave:3,dur:'q',f:4},{note:'C',octave:3,dur:'q',f:5},{note:'C',octave:3,dur:'q',f:5},{note:'D',octave:3,dur:'q',f:4},{note:'E',octave:3,dur:'q',f:3},{note:'D',octave:3,dur:'h',f:4},{note:'C',octave:3,dur:'h',f:5}]},
 ];
 
+SONG_LEVELS.forEach((lv, i) => { lv.label = T.levelLabels[i]; lv.desc = T.levelDescs[i]; });
+
 function showSongList() {
   showScreen('songListScreen');
   const container = document.getElementById('songListContent');
@@ -1835,7 +1842,7 @@ function showSongList() {
     if (!songs.length) return;
     const section = document.createElement('div');
     section.className = 'songlist-section';
-    section.innerHTML = `<div class="songlist-section-title">${lv.emoji} שלב ${lv.level} - ${lv.label} <span style="font-weight:400;font-size:.6rem">(${lv.desc})</span></div>`;
+    section.innerHTML = `<div class="songlist-section-title">${lv.emoji} ${T.levelWord} ${lv.level} - ${lv.label} <span style="font-weight:400;font-size:.6rem">(${lv.desc})</span></div>`;
     const grid = document.createElement('div');
     grid.className = 'songlist-grid';
     songs.forEach(s => {
@@ -1844,20 +1851,20 @@ function showSongList() {
       const info = document.createElement('div');
       info.style.cssText = 'display:flex;align-items:center;gap:10px;flex:1;min-width:0;cursor:pointer';
       info.onclick = () => startSong(s);
-      info.innerHTML = `<span class="song-icon">${s.icon}</span><div class="song-info"><div class="song-name">${s.nameHe}</div><div class="song-name-en">${s.name}</div></div>`;
+      info.innerHTML = `<span class="song-icon">${s.icon}</span><div class="song-info"><div class="song-name">${songName(s)}</div><div class="song-name-en">${songNameAlt(s)}</div></div>`;
       card.appendChild(info);
       const meta = document.createElement('div');
       meta.className = 'song-meta';
-      meta.innerHTML = `<span class="song-notes-count">${s.notes.length} תווים</span>`;
+      meta.innerHTML = `<span class="song-notes-count">${s.notes.length} ${T.notesWord}</span>`;
       const previewBtn = document.createElement('button');
       previewBtn.className = 'song-demo-btn';
       previewBtn.style.background = '#8b5cf6';
-      previewBtn.textContent = '👁 תווים';
+      previewBtn.textContent = T.notesBtn;
       previewBtn.onclick = (e) => { e.stopPropagation(); previewSong(s); };
       meta.appendChild(previewBtn);
       const demoBtn = document.createElement('button');
       demoBtn.className = 'song-demo-btn';
-      demoBtn.textContent = '▶ דמו';
+      demoBtn.textContent = T.demo;
       demoBtn.onclick = (e) => { e.stopPropagation(); demoPlaySong(s, demoBtn); };
       meta.appendChild(demoBtn);
       card.appendChild(meta);
@@ -1900,14 +1907,14 @@ function startSong(song) {
   const demoBtn = document.getElementById('gameDemoBtn');
   demoBtn.classList.add('visible');
   demoBtn.classList.remove('playing');
-  demoBtn.textContent = '▶ דמו';
+  demoBtn.textContent = T.demo;
 
   const hasFingers = song.notes.some(n => n.f);
   const fingerBtn = document.getElementById('fingerBtn');
   fingerBtn.style.display = hasFingers ? 'inline-block' : 'none';
   if (hasFingers) updateFingerBtn();
 
-  document.getElementById('clefLabel').textContent = `🎵 ${song.nameHe}`;
+  document.getElementById('clefLabel').textContent = `🎵 ${songName(song)}`;
   document.getElementById('roundDisplay').textContent = `1 / ${gameState.totalRounds}`;
   document.getElementById('scoreDisplay').textContent = '⭐ 0';
   document.getElementById('feedbackText').textContent = '';
@@ -1964,7 +1971,7 @@ function onKeyPressSong(note, octave, keyEl) {
     keyEl.classList.add('wrong-highlight');
     document.getElementById('feedbackText').textContent = '❌ ' + fullName;
     document.getElementById('feedbackText').className = 'feedback-text wrong';
-    document.getElementById('feedbackNoteName').textContent = 'נסה שוב!';
+    document.getElementById('feedbackNoteName').textContent = T.tryAgain;
 
     if (curr.octave !== gameState.activeOctave) {
       setTimeout(() => switchOctave(curr.octave), 200);
@@ -1997,7 +2004,7 @@ function skipRests() {
   const beatMs = 60000 / bpm;
   const restMs = durToBeats(curr.dur) * beatMs;
 
-  document.getElementById('feedbackNoteName').textContent = '🤫 הפסקה...';
+  document.getElementById('feedbackNoteName').textContent = T.rest;
   drawStaff();
 
   setTimeout(() => {
@@ -2146,7 +2153,7 @@ function drawSongNotes(ctx, W, H, clefEnd) {
       ctx.fillStyle = '#94a3b8';
       ctx.font = 'bold 9px sans-serif';
       ctx.textAlign = 'right';
-      ctx.fillText(`${gameState.songPage + 1}/${totalPages}  ◀ לחץ לדפדף ▶`, W - 8, H - 4);
+      ctx.fillText(`${gameState.songPage + 1}/${totalPages}  ◀ ${T.tapToFlip} ▶`, W - 8, H - 4);
       ctx.restore();
     }
   } else if (seq.length > npp) {
@@ -2267,7 +2274,7 @@ function drawRestSymbol(ctx, noteX, dur, color) {
 function demoPlaySong(song, triggerBtn) {
   if (gameState.isDemoPlaying) {
     stopDemo();
-    if (triggerBtn) { triggerBtn.textContent = '▶ דמו'; triggerBtn.classList.remove('playing'); }
+    if (triggerBtn) { triggerBtn.textContent = T.demo; triggerBtn.classList.remove('playing'); }
     return;
   }
 
@@ -2277,11 +2284,11 @@ function demoPlaySong(song, triggerBtn) {
   gameState.songPage = 0;
 
   const demoBtn = document.getElementById('gameDemoBtn');
-  demoBtn.textContent = '⏹ עצור';
+  demoBtn.textContent = T.stop;
   demoBtn.classList.add('playing');
-  if (triggerBtn) { triggerBtn.textContent = '⏹ עצור'; triggerBtn.classList.add('playing'); }
+  if (triggerBtn) { triggerBtn.textContent = T.stop; triggerBtn.classList.add('playing'); }
 
-  document.getElementById('feedbackText').textContent = '🎵 מנגן דמו...';
+  document.getElementById('feedbackText').textContent = T.playingDemo;
   document.getElementById('feedbackText').className = 'feedback-text';
   document.getElementById('feedbackNoteName').textContent = '';
 
@@ -2307,7 +2314,7 @@ function demoPlayNext(song, idx, triggerBtn) {
 
   if (n.note === 'R') {
     drawStaff();
-    document.getElementById('feedbackNoteName').textContent = '🤫 הפסקה...';
+    document.getElementById('feedbackNoteName').textContent = T.rest;
   } else {
     if (n.octave !== gameState.activeOctave) {
       switchOctave(n.octave);
@@ -2329,10 +2336,10 @@ function finishDemo(triggerBtn) {
   gameState.isDemoPlaying = false;
   clearKeyHighlights();
 
-  if (triggerBtn) { triggerBtn.textContent = '▶ דמו'; triggerBtn.classList.remove('playing'); }
+  if (triggerBtn) { triggerBtn.textContent = T.demo; triggerBtn.classList.remove('playing'); }
 
   const demoBtn = document.getElementById('gameDemoBtn');
-  demoBtn.textContent = '▶ דמו';
+  demoBtn.textContent = T.demo;
   demoBtn.classList.remove('playing');
 
   if (gameState.isSong && gameState.songData) {
@@ -2352,7 +2359,7 @@ function finishDemo(triggerBtn) {
 
     document.getElementById('roundDisplay').textContent = `1 / ${gameState.totalRounds}`;
     document.getElementById('scoreDisplay').textContent = '⭐ 0';
-    document.getElementById('feedbackText').textContent = '🎮 !תורך לנגן';
+    document.getElementById('feedbackText').textContent = T.yourTurn;
     document.getElementById('feedbackText').className = 'feedback-text correct';
     document.getElementById('feedbackNoteName').textContent = '';
     drawStaff();
@@ -2389,11 +2396,11 @@ function toggleFingers() {
 function updateFingerBtn() {
   const btn = document.getElementById('fingerBtn');
   if (gameState.showFingers) {
-    btn.textContent = '🖐 הסתר';
+    btn.textContent = T.hideFingers;
     btn.style.borderColor = '#22c55e';
     btn.style.color = '#22c55e';
   } else {
-    btn.textContent = '🖐 אצבעות';
+    btn.textContent = T.fingers;
     btn.style.borderColor = '';
     btn.style.color = '';
   }
@@ -2433,23 +2440,24 @@ function previewSong(song) {
   const demoBtn = document.getElementById('gameDemoBtn');
   demoBtn.classList.add('visible');
   demoBtn.classList.remove('playing');
-  demoBtn.textContent = '▶ דמו';
+  demoBtn.textContent = T.demo;
 
   const hasFingers = song.notes.some(n => n.f);
   const fingerBtn = document.getElementById('fingerBtn');
   fingerBtn.style.display = hasFingers ? 'inline-block' : 'none';
   if (hasFingers) updateFingerBtn();
 
-  document.getElementById('clefLabel').textContent = `👁 ${song.nameHe} - תצוגת תווים`;
-  document.getElementById('roundDisplay').textContent = `${song.notes.length} תווים`;
+  document.getElementById('clefLabel').textContent = T.notesView(songName(song));
+  document.getElementById('roundDisplay').textContent = `${song.notes.length} ${T.notesWord}`;
   document.getElementById('scoreDisplay').textContent = '';
-  document.getElementById('feedbackText').textContent = 'לחץ על תו כדי לשמוע אותו';
+  document.getElementById('feedbackText').textContent = T.tapNoteToHear;
   document.getElementById('feedbackText').className = 'feedback-text';
   document.getElementById('feedbackNoteName').textContent = '';
 
   drawStaff();
 }
 
+Object.assign(window, { goToMenu, handleGameBack, replayGame, showLearn, showSongList, startGame, startSequence, switchLearnClef, switchLearnLevel, toggleDemoFromGame, toggleFingers });
 updateStats();
 
 // --- Cloud Sync ---

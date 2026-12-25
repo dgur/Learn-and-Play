@@ -15,6 +15,7 @@ import { SENTENCES } from '../public/data/sentences.js';
 import { ALPHABETS } from '../public/data/alphabets.js';
 import { LANGUAGES } from '../public/data/languages.js';
 import { buildLang } from '../public/data/build-lang.js';
+import { MATH_STRINGS, MUSIC_STRINGS, VIOLIN_STRINGS, NOTE_NAMES } from '../public/i18n/games-i18n.js';
 
 const STAGE_SIZE = 10;
 const STAGES_PER_PAGE = 10;
@@ -138,6 +139,13 @@ for (const [from, to] of [['en', 'ru'], ['ru', 'en'], ['ru', 'he'], ['he', 'fr']
   check(Object.keys(built.sentences).length === 5, `new pair ${from}->${to} has sentence pages`);
   check(built.alphabet.length >= 22, `new pair ${from}->${to} has an alphabet`);
 }
+
+// --- Standalone games: Hebrew/English string parity ---
+for (const [name, table] of Object.entries({ math: MATH_STRINGS, music: MUSIC_STRINGS, violin: VIOLIN_STRINGS })) {
+  check(JSON.stringify(Object.keys(table.he).sort()) === JSON.stringify(Object.keys(table.en).sort()),
+    `${name}: Hebrew/English string keys match`);
+}
+check(NOTE_NAMES.he.C === 'דו' && NOTE_NAMES.en.C === 'C', 'note names differ by language');
 
 if (failures) {
   console.error(`\n${failures} check(s) failed`);
