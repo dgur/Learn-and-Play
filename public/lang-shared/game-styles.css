@@ -1,6 +1,8 @@
 @import url('/i18n/i18n.css');
 *{box-sizing:border-box;margin:0;padding:0}
-#game-root{width:100%;max-width:480px;height:100%;display:flex;flex-direction:column;align-items:center;--native-dir:rtl;--foreign-dir:ltr}
+/* Layout stays LTR for all UI languages (back left, next right, progress L→R).
+   Hebrew/RTL only applies to text via --native-dir on content, not chrome. */
+#game-root{width:100%;max-width:480px;height:100%;display:flex;flex-direction:column;align-items:center;direction:ltr;--native-dir:rtl;--foreign-dir:ltr}
 :root{
   --bg:#f0f4ff;--card:#fff;--primary:#4f6df5;--primary-dark:#3a56d4;
   --success:#22c55e;--danger:#ef4444;--text:#1e293b;--muted:#64748b;
@@ -27,6 +29,7 @@ body{
   animation:fadeIn .25s ease;
   overflow-y:auto;overflow-x:hidden;
   -webkit-overflow-scrolling:touch;
+  direction:ltr;
 }
 .screen.active{display:flex;flex-direction:column;align-items:center}
 @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
@@ -100,7 +103,7 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 .btn:active{transform:scale(.94)}
 .btn-primary{background:var(--primary);color:#fff;box-shadow:0 4px 16px rgba(79,109,245,.3)}
 .btn-success{background:var(--success);color:#fff;box-shadow:0 4px 16px rgba(34,197,94,.3)}
-.btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px;direction:ltr}
 
 .quiz-emoji{font-size:4rem;line-height:1;margin-bottom:4px}
 .quiz-word{font-size:2rem;font-weight:800;color:var(--primary);margin:14px 0}

@@ -533,7 +533,7 @@ export const PRON = [
    "lat": "orendj"
   },
   "fr": {
-   "he": "אוֹרַןז׳",
+   "he": "אוֹרַנז׳",
    "ru": "оранж",
    "lat": "awrahnzh"
   },
@@ -693,7 +693,7 @@ export const PRON = [
    "lat": "faïv"
   },
   "fr": {
-   "he": "סֶןק",
+   "he": "סֶנק",
    "ru": "сенк",
    "lat": "sank"
   },
@@ -973,7 +973,7 @@ export const PRON = [
    "lat": "lègue"
   },
   "fr": {
-   "he": "לַה ז׳ַןבּ",
+   "he": "לַה ז׳ַנבּ",
    "ru": "ла жанб",
    "lat": "lah zhahnb"
   },
@@ -1153,7 +1153,7 @@ export const PRON = [
    "lat": "mite"
   },
   "fr": {
-   "he": "לַה וְיַןד",
+   "he": "לַה וְיַנד",
    "ru": "ла вьанд",
    "lat": "lah vyahnd"
   },
@@ -1473,7 +1473,7 @@ export const PRON = [
    "lat": "roum"
   },
   "fr": {
-   "he": "לַה שַׁןבְּר",
+   "he": "לַה שַׁנבְּר",
    "ru": "ла шанбр",
    "lat": "lah shahnbr"
   },
@@ -1633,7 +1633,7 @@ export const PRON = [
    "lat": "pèntse"
   },
   "fr": {
-   "he": "לֶה פַּןטַלוֹן",
+   "he": "לֶה פַּנטַלוֹן",
    "ru": "лэ панталон",
    "lat": "luh pahntahlawn"
   },
@@ -1713,7 +1713,7 @@ export const PRON = [
    "lat": "kote"
   },
   "fr": {
-   "he": "לֶה מַןטוֹ",
+   "he": "לֶה מַנטוֹ",
    "ru": "лэ манто",
    "lat": "luh mahntoh"
   },
@@ -1793,7 +1793,7 @@ export const PRON = [
    "lat": "ouatch"
   },
   "fr": {
-   "he": "לַה מוֹןטְר",
+   "he": "לַה מוֹנטְר",
    "ru": "ла монтр",
    "lat": "lah mawntr"
   },
@@ -2633,7 +2633,7 @@ export const PRON = [
    "lat": "maounten"
   },
   "fr": {
-   "he": "לַה מוֹןטַני",
+   "he": "לַה מוֹנטַני",
    "ru": "ла монтань",
    "lat": "lah mawntahny"
   },
@@ -2813,7 +2813,7 @@ export const PRON = [
    "lat": "ite"
   },
   "fr": {
-   "he": "מַןז׳ֶה",
+   "he": "מַנז׳ֶה",
    "ru": "манже",
    "lat": "mahnzhay"
   },
@@ -3073,7 +3073,7 @@ export const PRON = [
    "lat": "sinke"
   },
   "fr": {
-   "he": "פַּןסֶה",
+   "he": "פַּנסֶה",
    "ru": "пансе",
    "lat": "pahnsay"
   },
@@ -3113,7 +3113,7 @@ export const PRON = [
    "lat": "singue"
   },
   "fr": {
-   "he": "שַׁןטֶה",
+   "he": "שַׁנטֶה",
    "ru": "шанте",
    "lat": "shahntay"
   },
@@ -3133,7 +3133,7 @@ export const PRON = [
    "lat": "dènse"
   },
   "fr": {
-   "he": "דַןסֶה",
+   "he": "דַנסֶה",
    "ru": "дансе",
    "lat": "dahnsay"
   },
@@ -3273,7 +3273,7 @@ export const PRON = [
    "lat": "téke"
   },
   "fr": {
-   "he": "פְּרַןדְר",
+   "he": "פְּרַנדְר",
    "ru": "прандр",
    "lat": "prahndr"
   },
@@ -3313,7 +3313,7 @@ export const PRON = [
    "lat": "sèl"
   },
   "fr": {
-   "he": "וַןדְר",
+   "he": "וַנדְר",
    "ru": "вандр",
    "lat": "vahndr"
   },
@@ -3353,7 +3353,7 @@ export const PRON = [
    "lat": "leurn"
   },
   "fr": {
-   "he": "אַפְּרַןדְר",
+   "he": "אַפְּרַנדְר",
    "ru": "апрандр",
    "lat": "ahprahndr"
   },
@@ -3373,7 +3373,7 @@ export const PRON = [
    "lat": "titch"
   },
   "fr": {
-   "he": "אַןסֶניֶה",
+   "he": "אַנסֶניֶה",
    "ru": "ансэнье",
    "lat": "ahnsehnyay"
   },
@@ -3453,7 +3453,7 @@ export const PRON = [
    "lat": "draïv"
   },
   "fr": {
-   "he": "קוֹןדְוִיר",
+   "he": "קוֹנדְוִיר",
    "ru": "кондюир",
    "lat": "kawndweer"
   },
@@ -3593,7 +3593,7 @@ export const PRON = [
    "lat": "fil"
   },
   "fr": {
-   "he": "סַןטִיר",
+   "he": "סַנטִיר",
    "ru": "сантир",
    "lat": "sahnteer"
   },
@@ -4173,7 +4173,7 @@ export const PRON = [
    "lat": "sin"
   },
   "fr": {
-   "he": "מֶןס",
+   "he": "מֶנס",
    "ru": "менс",
    "lat": "mans"
   },
@@ -4413,7 +4413,7 @@ export const PRON = [
    "lat": "sandé"
   },
   "fr": {
-   "he": "דִימַןשׁ",
+   "he": "דִימַנשׁ",
    "ru": "диманш",
    "lat": "deemahnsh"
   },
@@ -4433,7 +4433,7 @@ export const PRON = [
    "lat": "mandi"
   },
   "fr": {
-   "he": "לֶןדִי",
+   "he": "לֶנדִי",
    "ru": "ленди",
    "lat": "luhndee"
   },
@@ -4513,7 +4513,7 @@ export const PRON = [
    "lat": "fraïdi"
   },
   "fr": {
-   "he": "וַןדְרֶדִי",
+   "he": "וַנדְרֶדִי",
    "ru": "вандрэди",
    "lat": "vahndruhdee"
   },
@@ -4593,7 +4593,7 @@ export const PRON = [
    "lat": "sèkende"
   },
   "fr": {
-   "he": "לַה סֶגוֹןד",
+   "he": "לַה סֶגוֹנד",
    "ru": "ла сэгонд",
    "lat": "lah suhgawnd"
   },
@@ -5033,7 +5033,7 @@ export const PRON = [
    "lat": "storm"
   },
   "fr": {
-   "he": "לַה טַןפֶּט",
+   "he": "לַה טַנפֶּט",
    "ru": "ла танпэт",
    "lat": "lah tahnpeht"
   },
@@ -5053,7 +5053,7 @@ export const PRON = [
    "lat": "rénbo"
   },
   "fr": {
-   "he": "לַרְקַןסְיֶל",
+   "he": "לַרְקַנסְיֶל",
    "ru": "ларкансьэл",
    "lat": "lahrkahnsyehl"
   },
@@ -5153,7 +5153,7 @@ export const PRON = [
    "lat": "springue"
   },
   "fr": {
-   "he": "לֶה פְּרֶןטַן",
+   "he": "לֶה פְּרֶנטַן",
    "ru": "лэ прентан",
    "lat": "luh prantahn"
   },
@@ -5313,7 +5313,7 @@ export const PRON = [
    "lat": "sani"
   },
   "fr": {
-   "he": "אַןסוֹלֶיֶה",
+   "he": "אַנסוֹלֶיֶה",
    "ru": "ансолейе",
    "lat": "ahnsawlayyay"
   },
@@ -5393,7 +5393,7 @@ export const PRON = [
    "lat": "ouindi"
   },
   "fr": {
-   "he": "וַןטֶה",
+   "he": "וַנטֶה",
    "ru": "вантё",
    "lat": "vahntuh"
   },
@@ -5493,7 +5493,7 @@ export const PRON = [
    "lat": "kyoukembeur"
   },
   "fr": {
-   "he": "לֶה קוֹןקוֹןבְּר",
+   "he": "לֶה קוֹנקוֹנבְּר",
    "ru": "лэ конконбр",
    "lat": "luh kawnkawnbr"
   },
@@ -5653,7 +5653,7 @@ export const PRON = [
    "lat": "manki"
   },
   "fr": {
-   "he": "לֶה סֶןז׳",
+   "he": "לֶה סֶנז׳",
    "ru": "лэ сенж",
    "lat": "luh sanzh"
   },
@@ -6113,7 +6113,7 @@ export const PRON = [
    "lat": "stameke"
   },
   "fr": {
-   "he": "לֶה וַןטְר",
+   "he": "לֶה וַנטְר",
    "ru": "лэ вантр",
    "lat": "luh vahntr"
   },
@@ -6373,7 +6373,7 @@ export const PRON = [
    "lat": "bitouin"
   },
   "fr": {
-   "he": "אַןטְר",
+   "he": "אַנטְר",
    "ru": "антр",
    "lat": "ahntr"
   },
@@ -6613,7 +6613,7 @@ export const PRON = [
    "lat": "helo"
   },
   "fr": {
-   "he": "בּוֹןז׳וּר",
+   "he": "בּוֹנז׳וּר",
    "ru": "бонжур",
    "lat": "bawnzhoor"
   },
@@ -6813,7 +6813,7 @@ export const PRON = [
    "lat": "lèmpe"
   },
   "fr": {
-   "he": "לַה לַןפּ",
+   "he": "לַה לַנפּ",
    "ru": "ла ланп",
    "lat": "lah lahnp"
   },
@@ -7353,7 +7353,7 @@ export const PRON = [
    "lat": "bilde"
   },
   "fr": {
-   "he": "קוֹןסְטְרְוִיר",
+   "he": "קוֹנסְטְרְוִיר",
    "ru": "констрюир",
    "lat": "kawnstrweer"
   },
@@ -7493,7 +7493,7 @@ export const PRON = [
    "lat": "ouéte"
   },
   "fr": {
-   "he": "אַטַןדְר",
+   "he": "אַטַנדְר",
    "ru": "атандр",
    "lat": "ahtahndr"
   },
@@ -7513,7 +7513,7 @@ export const PRON = [
    "lat": "sènde"
   },
   "fr": {
-   "he": "אַןוְוַיֶה",
+   "he": "אַנוְוַיֶה",
    "ru": "анвуайе",
    "lat": "ahnvwahyay"
   },
@@ -7553,7 +7553,7 @@ export const PRON = [
    "lat": "ènseur"
   },
   "fr": {
-   "he": "רֶפּוֹןדְר",
+   "he": "רֶפּוֹנדְר",
    "ru": "репондр",
    "lat": "raypawndr"
   },
@@ -7573,7 +7573,7 @@ export const PRON = [
    "lat": "èske"
   },
   "fr": {
-   "he": "דֶמַןדֶה",
+   "he": "דֶמַנדֶה",
    "ru": "дэманде",
    "lat": "duhmahnday"
   },
@@ -7833,7 +7833,7 @@ export const PRON = [
    "lat": "neurse"
   },
   "fr": {
-   "he": "לֶןפִירְמְיֶר",
+   "he": "לֶנפִירְמְיֶר",
    "ru": "ленфирмьэр",
    "lat": "lanfeermyehr"
   },
@@ -7873,7 +7873,7 @@ export const PRON = [
    "lat": "faïrfaïteur"
   },
   "fr": {
-   "he": "לֶה פּוֹןפְּיֶה",
+   "he": "לֶה פּוֹנפְּיֶה",
    "ru": "лэ понпье",
    "lat": "luh pawnpyay"
   },
@@ -7993,7 +7993,7 @@ export const PRON = [
    "lat": "singeur"
   },
   "fr": {
-   "he": "לֶה שַׁןטֶר",
+   "he": "לֶה שַׁנטֶר",
    "ru": "лэ шантёр",
    "lat": "luh shahntuhr"
   },
@@ -8053,7 +8053,7 @@ export const PRON = [
    "lat": "saïentiste"
   },
   "fr": {
-   "he": "לֶה סְיַןטִיפִיק",
+   "he": "לֶה סְיַנטִיפִיק",
    "ru": "лэ сьантифик",
    "lat": "luh syahnteefeek"
   },
@@ -8073,7 +8073,7 @@ export const PRON = [
    "lat": "èndjenir"
   },
   "fr": {
-   "he": "לֶןז׳ֶנְיֶר",
+   "he": "לֶנז׳ֶנְיֶר",
    "ru": "ленженьёр",
    "lat": "lanzhaynyuhr"
   },
@@ -8113,7 +8113,7 @@ export const PRON = [
    "lat": "dènteste"
   },
   "fr": {
-   "he": "לֶה דַןטִיסְט",
+   "he": "לֶה דַנטִיסְט",
    "ru": "лэ дантист",
    "lat": "luh dahnteest"
   },
@@ -8133,7 +8133,7 @@ export const PRON = [
    "lat": "békeur"
   },
   "fr": {
-   "he": "לֶה בּוּלַןז׳ֶה",
+   "he": "לֶה בּוּלַנז׳ֶה",
    "ru": "лэ буланже",
    "lat": "luh boolahnzhay"
   },
@@ -8433,7 +8433,7 @@ export const PRON = [
    "lat": "songue"
   },
   "fr": {
-   "he": "לַה שַׁןסוֹן",
+   "he": "לַה שַׁנסוֹן",
    "ru": "ла шансон",
    "lat": "lah shahnsawn"
   },
@@ -8493,7 +8493,7 @@ export const PRON = [
    "lat": "dram"
   },
   "fr": {
-   "he": "לֶה טַןבּוּר",
+   "he": "לֶה טַנבּוּר",
    "ru": "лэ танбур",
    "lat": "luh tahnboor"
   },
@@ -8533,7 +8533,7 @@ export const PRON = [
    "lat": "pénte"
   },
   "fr": {
-   "he": "לַה פֶּןטיוּר",
+   "he": "לַה פֶּנטיוּר",
    "ru": "ла пентюр",
    "lat": "lah pantewr"
   },
@@ -8633,7 +8633,7 @@ export const PRON = [
    "lat": "seurdi"
   },
   "fr": {
-   "he": "טְרַןט",
+   "he": "טְרַנט",
    "ru": "трант",
    "lat": "trahnt"
   },
@@ -8653,7 +8653,7 @@ export const PRON = [
    "lat": "forti"
   },
   "fr": {
-   "he": "קַרַןט",
+   "he": "קַרַנט",
    "ru": "карант",
    "lat": "kahrahnt"
   },
@@ -8673,7 +8673,7 @@ export const PRON = [
    "lat": "fifti"
   },
   "fr": {
-   "he": "סֶןקַןט",
+   "he": "סֶנקַנט",
    "ru": "сенкант",
    "lat": "sankahnt"
   },
@@ -8853,7 +8853,7 @@ export const PRON = [
    "lat": "traïèngel"
   },
   "fr": {
-   "he": "לֶה טְרִייַןגְל",
+   "he": "לֶה טְרִייַנגְל",
    "ru": "лэ трийангл",
    "lat": "luh treeyahngl"
   },
@@ -8953,7 +8953,7 @@ export const PRON = [
    "lat": "nambeur"
   },
   "fr": {
-   "he": "לֶה נוֹןבְּר",
+   "he": "לֶה נוֹנבְּר",
    "ru": "лэ нонбр",
    "lat": "luh nawnbr"
   },
@@ -9033,7 +9033,7 @@ export const PRON = [
    "lat": "plése"
   },
   "fr": {
-   "he": "לַןדְרְוַה",
+   "he": "לַנדְרְוַה",
    "ru": "ландруа",
    "lat": "lahndrwah"
   },
@@ -9193,7 +9193,7 @@ export const PRON = [
    "lat": "vékéchen"
   },
   "fr": {
-   "he": "לֶה וַקַןס",
+   "he": "לֶה וַקַנס",
    "ru": "ле ваканс",
    "lat": "lay vahkahns"
   },
@@ -9253,7 +9253,7 @@ export const PRON = [
    "lat": "lèngouedj"
   },
   "fr": {
-   "he": "לַה לַןג",
+   "he": "לַה לַנג",
    "ru": "ла ланг",
    "lat": "lah lahng"
   },
@@ -9273,7 +9273,7 @@ export const PRON = [
    "lat": "oueurlde"
   },
   "fr": {
-   "he": "לֶה מוֹןד",
+   "he": "לֶה מוֹנד",
    "ru": "лэ монд",
    "lat": "luh mawnd"
   },
@@ -9413,7 +9413,7 @@ export const PRON = [
    "lat": "inteurnète"
   },
   "fr": {
-   "he": "אֶןטֶרְנֶט",
+   "he": "אֶנטֶרְנֶט",
    "ru": "ентэрнэт",
    "lat": "antehrneht"
   },
@@ -9533,7 +9533,7 @@ export const PRON = [
    "lat": "printeur"
   },
   "fr": {
-   "he": "לֶןפְּרִימַןט",
+   "he": "לֶנפְּרִימַנט",
    "ru": "ленпримант",
    "lat": "lanpreemahnt"
   },
@@ -9713,7 +9713,7 @@ export const PRON = [
    "lat": "bèndidj"
   },
   "fr": {
-   "he": "לֶה פַּןסְמַן",
+   "he": "לֶה פַּנסְמַן",
    "ru": "лэ пансман",
    "lat": "luh pahnsmahn"
   },
@@ -9733,7 +9733,7 @@ export const PRON = [
    "lat": "hèlsi"
   },
   "fr": {
-   "he": "אַן בּוֹן סַןטֶה",
+   "he": "אַן בּוֹן סַנטֶה",
    "ru": "ан бон санте",
    "lat": "ahn bawn sahntay"
   },
@@ -10173,7 +10173,7 @@ export const PRON = [
    "lat": "darke"
   },
   "fr": {
-   "he": "סוֹןבְּר",
+   "he": "סוֹנבְּר",
    "ru": "сонбр",
    "lat": "sawnbr"
   },
@@ -10253,7 +10253,7 @@ export const PRON = [
    "lat": "déndjeurese"
   },
   "fr": {
-   "he": "דַןז׳ְרֶה",
+   "he": "דַנז׳ְרֶה",
    "ru": "данжрё",
    "lat": "dahnzhruh"
   },
@@ -10273,7 +10273,7 @@ export const PRON = [
    "lat": "importente"
   },
   "fr": {
-   "he": "אֶןפּוֹרְטַן",
+   "he": "אֶנפּוֹרְטַן",
    "ru": "енпортан",
    "lat": "anpawrtahn"
   },
@@ -10413,7 +10413,7 @@ export const PRON = [
    "lat": "pèngouen"
   },
   "fr": {
-   "he": "לֶה פֶּןגְוֶן",
+   "he": "לֶה פֶּנגְוֶן",
    "ru": "лэ пенгуен",
    "lat": "luh pangwan"
   },
@@ -10813,7 +10813,7 @@ export const PRON = [
    "lat": "mèngo"
   },
   "fr": {
-   "he": "לַה מַןג",
+   "he": "לַה מַנג",
    "ru": "ла манг",
    "lat": "lah mahng"
   },
@@ -11013,7 +11013,7 @@ export const PRON = [
    "lat": "machroum"
   },
   "fr": {
-   "he": "לֶה שַׁןפִּיניוֹן",
+   "he": "לֶה שַׁנפִּיניוֹן",
    "ru": "лэ шанпиньон",
    "lat": "luh shahnpeenyawn"
   },
@@ -11193,7 +11193,7 @@ export const PRON = [
    "lat": "sèndouitch"
   },
   "fr": {
-   "he": "לֶה סַןדְוִיצ׳",
+   "he": "לֶה סַנדְוִיצ׳",
    "ru": "лэ сандуич",
    "lat": "luh sahndweech"
   },
@@ -11413,7 +11413,7 @@ export const PRON = [
    "lat": "bèdroum"
   },
   "fr": {
-   "he": "לַה שַׁןבְּר אַ קוּשֶׁה",
+   "he": "לַה שַׁנבְּר אַ קוּשֶׁה",
    "ru": "ла шанбр а куше",
    "lat": "lah shahnbr ah kooshay"
   },
@@ -11833,7 +11833,7 @@ export const PRON = [
    "lat": "bèlte"
   },
   "fr": {
-   "he": "לַה סֶןטיוּר",
+   "he": "לַה סֶנטיוּר",
    "ru": "ла сентюр",
    "lat": "lah santewr"
   },
@@ -12133,7 +12133,7 @@ export const PRON = [
    "lat": "touspéste"
   },
   "fr": {
-   "he": "לֶה דַןטִיפְרִיס",
+   "he": "לֶה דַנטִיפְרִיס",
    "ru": "лэ дантифрис",
    "lat": "luh dahnteefrees"
   },
@@ -12153,7 +12153,7 @@ export const PRON = [
    "lat": "chèmpou"
   },
   "fr": {
-   "he": "לֶה שַׁןפְּוֶן",
+   "he": "לֶה שַׁנפְּוֶן",
    "ru": "лэ шанпуен",
    "lat": "luh shahnpwan"
   },
@@ -12253,7 +12253,7 @@ export const PRON = [
    "lat": "ènseur"
   },
   "fr": {
-   "he": "לַה רֶפּוֹןס",
+   "he": "לַה רֶפּוֹנס",
    "ru": "ла репонс",
    "lat": "lah raypawns"
   },
@@ -12413,7 +12413,7 @@ export const PRON = [
    "lat": "saïense"
   },
   "fr": {
-   "he": "לַה סְיַןס",
+   "he": "לַה סְיַנס",
    "ru": "ла сьанс",
    "lat": "lah syahns"
   },
@@ -12673,7 +12673,7 @@ export const PRON = [
    "lat": "djangel"
   },
   "fr": {
-   "he": "לַה ז׳ֶןגְל",
+   "he": "לַה ז׳ֶנגְל",
    "ru": "ла женгл",
    "lat": "lah zhuhngl"
   },
@@ -12813,7 +12813,7 @@ export const PRON = [
    "lat": "plènte"
   },
   "fr": {
-   "he": "לַה פְּלַןט",
+   "he": "לַה פְּלַנט",
    "ru": "ла плант",
    "lat": "lah plahnt"
   },
@@ -12853,7 +12853,7 @@ export const PRON = [
    "lat": "brèntch"
   },
   "fr": {
-   "he": "לַה בְּרַןשׁ",
+   "he": "לַה בְּרַנשׁ",
    "ru": "ла бранш",
    "lat": "lah brahnsh"
   },
@@ -13013,7 +13013,7 @@ export const PRON = [
    "lat": "klaïm"
   },
   "fr": {
-   "he": "גְרֶןפֶּה",
+   "he": "גְרֶנפֶּה",
    "ru": "гренпе",
    "lat": "granpay"
   },
@@ -13133,7 +13133,7 @@ export const PRON = [
    "lat": "kaounte"
   },
   "fr": {
-   "he": "קוֹןטֶה",
+   "he": "קוֹנטֶה",
    "ru": "конте",
    "lat": "kawntay"
   },
@@ -13173,7 +13173,7 @@ export const PRON = [
    "lat": "pénte"
   },
   "fr": {
-   "he": "פֶּןדְר",
+   "he": "פֶּנדְר",
    "ru": "пендр",
    "lat": "pandr"
   },
@@ -13193,7 +13193,7 @@ export const PRON = [
    "lat": "plènte"
   },
   "fr": {
-   "he": "פְּלַןטֶה",
+   "he": "פְּלַנטֶה",
    "ru": "планте",
    "lat": "plahntay"
   },
@@ -13233,7 +13233,7 @@ export const PRON = [
    "lat": "fil"
   },
   "fr": {
-   "he": "רַןפְּלִיר",
+   "he": "רַנפְּלִיר",
    "ru": "ранплир",
    "lat": "rahnpleer"
   },
@@ -13273,7 +13273,7 @@ export const PRON = [
    "lat": "mikse"
   },
   "fr": {
-   "he": "מֶלַןז׳ֶה",
+   "he": "מֶלַנז׳ֶה",
    "ru": "меланже",
    "lat": "maylahnzhay"
   },
@@ -13333,7 +13333,7 @@ export const PRON = [
    "lat": "smèl"
   },
   "fr": {
-   "he": "סַןטִיר",
+   "he": "סַנטִיר",
    "ru": "сантир",
    "lat": "sahnteer"
   },
@@ -13353,7 +13353,7 @@ export const PRON = [
    "lat": "hir"
   },
   "fr": {
-   "he": "אַןטַןדְר",
+   "he": "אַנטַנדְר",
    "ru": "антандр",
    "lat": "ahntahndr"
   },
@@ -13393,7 +13393,7 @@ export const PRON = [
    "lat": "fol eslipe"
   },
   "fr": {
-   "he": "סַןדוֹרְמִיר",
+   "he": "סַנדוֹרְמִיר",
    "ru": "сандормир",
    "lat": "sahndawrmeer"
   },
@@ -13453,7 +13453,7 @@ export const PRON = [
    "lat": "andeurstènde"
   },
   "fr": {
-   "he": "קוֹןפְּרַןדְר",
+   "he": "קוֹנפְּרַנדְר",
    "ru": "конпрандр",
    "lat": "kawnprahndr"
   },
@@ -13633,7 +13633,7 @@ export const PRON = [
    "lat": "biguin"
   },
   "fr": {
-   "he": "קוֹמַןסֶה",
+   "he": "קוֹמַנסֶה",
    "ru": "комансе",
    "lat": "kawmahnsay"
   },
@@ -13673,7 +13673,7 @@ export const PRON = [
    "lat": "kentinyou"
   },
   "fr": {
-   "he": "קוֹןטִינְוֶה",
+   "he": "קוֹנטִינְוֶה",
    "ru": "континюе",
    "lat": "kawnteenway"
   },
@@ -13773,7 +13773,7 @@ export const PRON = [
    "lat": "ènteur"
   },
   "fr": {
-   "he": "אַןטְרֶה",
+   "he": "אַנטְרֶה",
    "ru": "антре",
    "lat": "ahntray"
   },
@@ -13933,7 +13933,7 @@ export const PRON = [
    "lat": "charpe"
   },
   "fr": {
-   "he": "פְּוֶןטיוּ",
+   "he": "פְּוֶנטיוּ",
    "ru": "пуентю",
    "lat": "pwantew"
   },
@@ -14153,7 +14153,7 @@ export const PRON = [
    "lat": "hol"
   },
   "fr": {
-   "he": "אַןטְיֶה",
+   "he": "אַנטְיֶה",
    "ru": "антье",
    "lat": "ahntyay"
   },
@@ -14253,7 +14253,7 @@ export const PRON = [
    "lat": "roude"
   },
   "fr": {
-   "he": "אֶןפּוֹלִי",
+   "he": "אֶנפּוֹלִי",
    "ru": "енполи",
    "lat": "anpawlee"
   },
@@ -14273,7 +14273,7 @@ export const PRON = [
    "lat": "kaïnde"
   },
   "fr": {
-   "he": "ז׳ַןטִי",
+   "he": "ז׳ַנטִי",
    "ru": "жанти",
    "lat": "zhahntee"
   },
@@ -14333,7 +14333,7 @@ export const PRON = [
    "lat": "klèveur"
   },
   "fr": {
-   "he": "אֶןטֶלִיז׳ַן",
+   "he": "אֶנטֶלִיז׳ַן",
    "ru": "ентелижан",
    "lat": "antayleezhahn"
   },
@@ -14473,7 +14473,7 @@ export const PRON = [
    "lat": "teguèzeur"
   },
   "fr": {
-   "he": "אַןסַןבְּל",
+   "he": "אַנסַנבְּל",
    "ru": "ансанбл",
    "lat": "ahnsahnbl"
   },
@@ -14553,7 +14553,7 @@ export const PRON = [
    "lat": "saïlente"
   },
   "fr": {
-   "he": "סִילַןסְיֶה",
+   "he": "סִילַנסְיֶה",
    "ru": "силансьё",
    "lat": "seelahnsyuh"
   },
@@ -14673,7 +14673,7 @@ export const PRON = [
    "lat": "bènke"
   },
   "fr": {
-   "he": "לַה בַּןק",
+   "he": "לַה בַּנק",
    "ru": "ла банк",
    "lat": "lah bahnk"
   },
@@ -14753,7 +14753,7 @@ export const PRON = [
    "lat": "faïeur stéchen"
   },
   "fr": {
-   "he": "לַה קַזֶרְן דֶה פּוֹןפְּיֶה",
+   "he": "לַה קַזֶרְן דֶה פּוֹנפְּיֶה",
    "ru": "ла казэрн дэ понпье",
    "lat": "lah kahzehrn duh pawnpyay"
   },
@@ -14993,7 +14993,7 @@ export const PRON = [
    "lat": "békeuri"
   },
   "fr": {
-   "he": "לַה בּוּלַןז׳ְרִי",
+   "he": "לַה בּוּלַנז׳ְרִי",
    "ru": "ла буланжри",
    "lat": "lah boolahnzhree"
   },
@@ -15073,7 +15073,7 @@ export const PRON = [
    "lat": "èmbyelense"
   },
   "fr": {
-   "he": "לַןבּיוּלַןס",
+   "he": "לַנבּיוּלַנס",
    "ru": "ланбюланс",
    "lat": "lahnbewlahns"
   },
@@ -15433,7 +15433,7 @@ export const PRON = [
    "lat": "tèmpretcheur"
   },
   "fr": {
-   "he": "לַה טַןפֶּרַטיוּר",
+   "he": "לַה טַנפֶּרַטיוּר",
    "ru": "ла танператюр",
    "lat": "lah tahnpayrahtewr"
   },
@@ -15453,7 +15453,7 @@ export const PRON = [
    "lat": "flade"
   },
   "fr": {
-   "he": "לִינוֹןדַסְיוֹן",
+   "he": "לִינוֹנדַסְיוֹן",
    "ru": "линондасьон",
    "lat": "leenawndahsyawn"
   },
@@ -15473,7 +15473,7 @@ export const PRON = [
    "lat": "eurskouéke"
   },
   "fr": {
-   "he": "לֶה טְרַןבְּלֶמַן דֶה טֶר",
+   "he": "לֶה טְרַנבְּלֶמַן דֶה טֶר",
    "ru": "лэ транблэман дэ тэр",
    "lat": "luh trahnbluhmahn duh tehr"
   },
@@ -15553,7 +15553,7 @@ export const PRON = [
    "lat": "chéde"
   },
   "fr": {
-   "he": "לוֹןבְּר",
+   "he": "לוֹנבְּר",
    "ru": "лонбр",
    "lat": "lawnbr"
   },
@@ -15633,7 +15633,7 @@ export const PRON = [
    "lat": "kanfedente"
   },
   "fr": {
-   "he": "קוֹןפְיַן",
+   "he": "קוֹנפְיַן",
    "ru": "конфьан",
    "lat": "kawnfyahn"
   },
@@ -15733,7 +15733,7 @@ export const PRON = [
    "lat": "kenfyouzde"
   },
   "fr": {
-   "he": "קוֹןפיוּ",
+   "he": "קוֹנפיוּ",
    "ru": "конфю",
    "lat": "kawnfew"
   },
@@ -15793,7 +15793,7 @@ export const PRON = [
    "lat": "oueuride"
   },
   "fr": {
-   "he": "אֶןקְיֶה",
+   "he": "אֶנקְיֶה",
    "ru": "енкьэ",
    "lat": "ankyeh"
   },
@@ -15813,7 +15813,7 @@ export const PRON = [
    "lat": "tangue"
   },
   "fr": {
-   "he": "לַה לַןג",
+   "he": "לַה לַנג",
    "ru": "ла ланг",
    "lat": "lah lahng"
   },
@@ -15853,7 +15853,7 @@ export const PRON = [
    "lat": "tchin"
   },
   "fr": {
-   "he": "לֶה מַןטוֹן",
+   "he": "לֶה מַנטוֹן",
    "ru": "лэ мантон",
    "lat": "luh mahntawn"
   },
@@ -16333,7 +16333,7 @@ export const PRON = [
    "lat": "eguènste"
   },
   "fr": {
-   "he": "קוֹןטְר",
+   "he": "קוֹנטְר",
    "ru": "контр",
    "lat": "kawntr"
   },
@@ -16533,7 +16533,7 @@ export const PRON = [
    "lat": "stil"
   },
   "fr": {
-   "he": "אַןקוֹר",
+   "he": "אַנקוֹר",
    "ru": "анкор",
    "lat": "ahnkawr"
   },
@@ -16553,7 +16553,7 @@ export const PRON = [
    "lat": "soun"
   },
   "fr": {
-   "he": "בְּיֶןטוֹ",
+   "he": "בְּיֶנטוֹ",
    "ru": "бьенто",
    "lat": "byantoh"
   },
@@ -16593,7 +16593,7 @@ export const PRON = [
    "lat": "sloli"
   },
   "fr": {
-   "he": "לַןטְמַן",
+   "he": "לַנטְמַן",
    "ru": "лантман",
    "lat": "lahntmahn"
   },
@@ -16833,7 +16833,7 @@ export const PRON = [
    "lat": "stréndjeur"
   },
   "fr": {
-   "he": "לֶטְרַןז׳ֶה",
+   "he": "לֶטְרַנז׳ֶה",
    "ru": "летранже",
    "lat": "laytrahnzhay"
   },
@@ -16853,7 +16853,7 @@ export const PRON = [
    "lat": "guèste"
   },
   "fr": {
-   "he": "לֶןוִיטֶה",
+   "he": "לֶנוִיטֶה",
    "ru": "ленвите",
    "lat": "lanveetay"
   },
@@ -16893,7 +16893,7 @@ export const PRON = [
    "lat": "tchaïlde"
   },
   "fr": {
-   "he": "לַןפַן",
+   "he": "לַנפַן",
    "ru": "ланфан",
    "lat": "lahnfahn"
   },
@@ -16953,7 +16953,7 @@ export const PRON = [
    "lat": "ankel"
   },
   "fr": {
-   "he": "לוֹןקְל",
+   "he": "לוֹנקְל",
    "ru": "лонкл",
    "lat": "lawnkl"
   },
@@ -16973,7 +16973,7 @@ export const PRON = [
    "lat": "ènte"
   },
   "fr": {
-   "he": "לַה טַןט",
+   "he": "לַה טַנט",
    "ru": "ла тант",
    "lat": "lah tahnt"
   },
@@ -17093,7 +17093,7 @@ export const PRON = [
    "lat": "fyouneurel"
   },
   "fr": {
-   "he": "לַןטֶרְמַן",
+   "he": "לַנטֶרְמַן",
    "ru": "лантэрман",
    "lat": "lahntehrmahn"
   },
@@ -17133,7 +17133,7 @@ export const PRON = [
    "lat": "invitéchen"
   },
   "fr": {
-   "he": "לֶןוִיטַסְיוֹן",
+   "he": "לֶנוִיטַסְיוֹן",
    "ru": "ленвитасьон",
    "lat": "lanveetahsyawn"
   },
@@ -17293,7 +17293,7 @@ export const PRON = [
    "lat": "smartouatch"
   },
   "fr": {
-   "he": "לַה מוֹןטְר קוֹנֶקְטֶה",
+   "he": "לַה מוֹנטְר קוֹנֶקְטֶה",
    "ru": "ла монтр конэкте",
    "lat": "lah mawntr kawnehktay"
   },
@@ -17613,7 +17613,7 @@ export const PRON = [
    "lat": "indjèkchen"
   },
   "fr": {
-   "he": "לֶןז׳ֶקְסְיוֹן",
+   "he": "לֶנז׳ֶקְסְיוֹן",
    "ru": "ленжэксьон",
    "lat": "lanzhehksyawn"
   },
@@ -17633,7 +17633,7 @@ export const PRON = [
    "lat": "pil"
   },
   "fr": {
-   "he": "לֶה קוֹןפְּרִימֶה",
+   "he": "לֶה קוֹנפְּרִימֶה",
    "ru": "лэ конприме",
    "lat": "luh kawnpreemay"
   },
@@ -17733,7 +17733,7 @@ export const PRON = [
    "lat": "èmbyelense"
   },
   "fr": {
-   "he": "לַןבּיוּלַןס",
+   "he": "לַנבּיוּלַנס",
    "ru": "ланбюланс",
    "lat": "lahnbewlahns"
   },
@@ -17793,7 +17793,7 @@ export const PRON = [
    "lat": "simptem"
   },
   "fr": {
-   "he": "לֶה סֶןפְּטוֹם",
+   "he": "לֶה סֶנפְּטוֹם",
    "ru": "лэ сенптом",
    "lat": "luh sanptohm"
   },
@@ -18073,7 +18073,7 @@ export const PRON = [
    "lat": "ènvelope"
   },
   "fr": {
-   "he": "לַןוְלוֹפּ",
+   "he": "לַנוְלוֹפּ",
    "ru": "ланвлоп",
    "lat": "lahnvlawp"
   },
@@ -18093,7 +18093,7 @@ export const PRON = [
    "lat": "stèmpe"
   },
   "fr": {
-   "he": "לֶה טֶןבְּר",
+   "he": "לֶה טֶנבְּר",
    "ru": "лэ тенбр",
    "lat": "luh tanbr"
   },
@@ -18493,7 +18493,7 @@ export const PRON = [
    "lat": "stréndj"
   },
   "fr": {
-   "he": "אֶטְרַןז׳",
+   "he": "אֶטְרַנז׳",
    "ru": "этранж",
    "lat": "aytrahnzh"
   },
@@ -18553,7 +18553,7 @@ export const PRON = [
    "lat": "éntchente"
   },
   "fr": {
-   "he": "אַןסְיֶן",
+   "he": "אַנסְיֶן",
    "ru": "ансьен",
    "lat": "ahnsyan"
   },
@@ -18693,7 +18693,7 @@ export const PRON = [
    "lat": "prinsèse"
   },
   "fr": {
-   "he": "לַה פְּרֶןסֶס",
+   "he": "לַה פְּרֶנסֶס",
    "ru": "ла пренсэс",
    "lat": "lah pransehs"
   },
@@ -18713,7 +18713,7 @@ export const PRON = [
    "lat": "prinse"
   },
   "fr": {
-   "he": "לֶה פְּרֶןס",
+   "he": "לֶה פְּרֶנס",
    "ru": "лэ пренс",
    "lat": "luh prans"
   },
@@ -18793,7 +18793,7 @@ export const PRON = [
    "lat": "mansteur"
   },
   "fr": {
-   "he": "לֶה מוֹןסְטְר",
+   "he": "לֶה מוֹנסְטְר",
    "ru": "лэ монстр",
    "lat": "luh mawnstr"
   },
@@ -19253,7 +19253,7 @@ export const PRON = [
    "lat": "trampete"
   },
   "fr": {
-   "he": "לַה טְרוֹןפֶּט",
+   "he": "לַה טְרוֹנפֶּט",
    "ru": "ла тронпэт",
    "lat": "lah trawnpeht"
   },
@@ -19313,7 +19313,7 @@ export const PRON = [
    "lat": "kanseurte"
   },
   "fr": {
-   "he": "לֶה קוֹןסֶר",
+   "he": "לֶה קוֹנסֶר",
    "ru": "лэ консэр",
    "lat": "luh kawnsehr"
   },
@@ -19573,7 +19573,7 @@ export const PRON = [
    "lat": "èdvèntcheur"
   },
   "fr": {
-   "he": "לַוַןטיוּר",
+   "he": "לַוַנטיוּר",
    "ru": "лавантюр",
    "lat": "lahvahntewr"
   },
@@ -19713,7 +19713,7 @@ export const PRON = [
    "lat": "invaïrenmente"
   },
   "fr": {
-   "he": "לַןוִירוֹנְמַן",
+   "he": "לַנוִירוֹנְמַן",
    "ru": "ланвиронман",
    "lat": "lahnveerawnmahn"
   },
@@ -20013,7 +20013,7 @@ export const PRON = [
    "lat": "pénte"
   },
   "fr": {
-   "he": "לַה פֶּןטיוּר",
+   "he": "לַה פֶּנטיוּר",
    "ru": "ла пентюр",
    "lat": "lah pantewr"
   },
@@ -20353,7 +20353,7 @@ export const PRON = [
    "lat": "péchense"
   },
   "fr": {
-   "he": "לַה פַּסְיַןס",
+   "he": "לַה פַּסְיַנס",
    "ru": "ла пасьанс",
    "lat": "lah pahsyahns"
   },
