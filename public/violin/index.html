@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>למד כינור!</title>
+<title>Learn Violin - Learn & Play</title>
+<link rel="stylesheet" href="/i18n/i18n.css">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -352,128 +353,129 @@ body{
 
 <!-- ══════════ MENU SCREEN ══════════ -->
 <div id="menuScreen" class="screen active">
-  <a href="/" class="home-link">🏠 ← עוֹד מִשְׂחָקִים בְּ״לְמַד וּשְׂחַק״</a>
+  <a href="/" class="home-link" data-ui="moreGames">🏠 ← More games</a>
   <div class="menu-icon">🎻</div>
-  <div class="menu-title">למד כינור</div>
-  <div class="menu-subtitle">לימוד מיקום אצבעות על הכינור - פוזיציה ראשונה</div>
+  <div class="menu-title" data-t="title">Learn Violin</div>
+  <div id="langPicker"></div>
+  <div class="menu-subtitle" data-t="subtitle">Finger positions</div>
 
-  <div class="section-label">📖 למד</div>
+  <div class="section-label" data-t="learnSection">📖 למד</div>
   <div class="mode-buttons">
     <div class="mode-btn" onclick="showLearn('all')">
       <span class="mode-icon">🎻</span>
-      <span class="mode-label-he">למד הכל</span>
+      <span class="mode-label-he" data-t="learnAll">למד הכל</span>
     </div>
     <div class="mode-btn" onclick="showLearn('G')">
       <span class="mode-icon" style="color:var(--str-g)">◉</span>
-      <span class="mode-label-he">מיתר סול</span>
+      <span class="mode-label-he" data-learn-string="G">מיתר סול</span>
     </div>
     <div class="mode-btn" onclick="showLearn('D')">
       <span class="mode-icon" style="color:var(--str-d)">◉</span>
-      <span class="mode-label-he">מיתר רה</span>
+      <span class="mode-label-he" data-learn-string="D">מיתר רה</span>
     </div>
     <div class="mode-btn" onclick="showLearn('A')">
       <span class="mode-icon" style="color:var(--str-a)">◉</span>
-      <span class="mode-label-he">מיתר לה</span>
+      <span class="mode-label-he" data-learn-string="A">מיתר לה</span>
     </div>
     <div class="mode-btn" onclick="showLearn('E')">
       <span class="mode-icon" style="color:var(--str-e)">◉</span>
-      <span class="mode-label-he">מיתר מי</span>
+      <span class="mode-label-he" data-learn-string="E">מיתר מי</span>
     </div>
   </div>
 
-  <div class="section-label">🎯 תרגול - תו בודד (10 סיבובים)</div>
+  <div class="section-label" data-t="practiceSection">🎯 תרגול - תו בודד (10 סיבובים)</div>
   <div class="mode-buttons">
     <div class="mode-btn" onclick="startGame('all')">
       <span class="mode-icon">🎼</span>
-      <span class="mode-label-he">כל המיתרים</span>
+      <span class="mode-label-he" data-t="allStrings">כל המיתרים</span>
     </div>
     <div class="mode-btn" onclick="startGame('G')">
       <span class="mode-icon" style="color:var(--str-g)">◉</span>
-      <span class="mode-label-he">סול</span>
+      <span class="mode-label-he" data-string="G">סול</span>
     </div>
     <div class="mode-btn" onclick="startGame('D')">
       <span class="mode-icon" style="color:var(--str-d)">◉</span>
-      <span class="mode-label-he">רה</span>
+      <span class="mode-label-he" data-string="D">רה</span>
     </div>
     <div class="mode-btn" onclick="startGame('A')">
       <span class="mode-icon" style="color:var(--str-a)">◉</span>
-      <span class="mode-label-he">לה</span>
+      <span class="mode-label-he" data-string="A">לה</span>
     </div>
     <div class="mode-btn" onclick="startGame('E')">
       <span class="mode-icon" style="color:var(--str-e)">◉</span>
-      <span class="mode-label-he">מי</span>
+      <span class="mode-label-he" data-string="E">מי</span>
     </div>
   </div>
 
-  <div class="section-label">🎯 מצב רצף - 10 תווים ברצף</div>
+  <div class="section-label" data-t="sequenceSection">🎯 מצב רצף - 10 תווים ברצף</div>
   <div class="mode-buttons">
     <div class="mode-btn" onclick="startSequence('all')">
       <span class="mode-icon">🎵</span>
-      <span class="mode-label-he">רצף כל המיתרים</span>
+      <span class="mode-label-he" data-t="sequenceAll">רצף כל המיתרים</span>
     </div>
     <div class="mode-btn" onclick="startSequence('G')">
       <span class="mode-icon">🎯</span>
-      <span class="mode-label-he">רצף סול</span>
+      <span class="mode-label-he" data-seq-string="G">רצף סול</span>
     </div>
     <div class="mode-btn" onclick="startSequence('D')">
       <span class="mode-icon">🎯</span>
-      <span class="mode-label-he">רצף רה</span>
+      <span class="mode-label-he" data-seq-string="D">רצף רה</span>
     </div>
     <div class="mode-btn" onclick="startSequence('A')">
       <span class="mode-icon">🎯</span>
-      <span class="mode-label-he">רצף לה</span>
+      <span class="mode-label-he" data-seq-string="A">רצף לה</span>
     </div>
     <div class="mode-btn" onclick="startSequence('E')">
       <span class="mode-icon">🎯</span>
-      <span class="mode-label-he">רצף מי</span>
+      <span class="mode-label-he" data-seq-string="E">רצף מי</span>
     </div>
   </div>
 
-  <div class="section-label">🎵 נגן שיר</div>
+  <div class="section-label" data-t="playSongSection">🎵 נגן שיר</div>
   <div class="mode-buttons">
     <div class="mode-btn" onclick="showSongList()">
       <span class="mode-icon">📂</span>
-      <span class="mode-label-he">נגן שירים</span>
+      <span class="mode-label-he" data-t="playSongs">נגן שירים</span>
     </div>
   </div>
 
   <div class="stats-box">
-    <div style="font-weight:700;font-size:.85rem">📊 סטטיסטיקות</div>
+    <div style="font-weight:700;font-size:.85rem" data-t="stats">📊 סטטיסטיקות</div>
     <div class="stat-row">
       <div class="stat">
         <div class="stat-num" id="statPlayed">0</div>
-        <div class="stat-label">משחקים</div>
+        <div class="stat-label" data-t="games">משחקים</div>
       </div>
       <div class="stat">
         <div class="stat-num" id="statCorrect">0</div>
-        <div class="stat-label">תשובות נכונות</div>
+        <div class="stat-label" data-t="correctAnswers">תשובות נכונות</div>
       </div>
       <div class="stat">
         <div class="stat-num" id="statStreak">0</div>
-        <div class="stat-label">רצף שיא</div>
+        <div class="stat-label" data-t="bestStreak">רצף שיא</div>
       </div>
     </div>
   </div>
-  <a href="https://forms.gle/xvJm6NVwngBcELEg9" target="_blank" style="display:block;width:100%;text-align:center;padding:12px;margin-top:12px;border-radius:14px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;font-size:.95rem;font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(139,92,246,.3);-webkit-tap-highlight-color:transparent">💬 שלחו לנו משוב · Send us feedback</a>
+  <a href="https://forms.gle/xvJm6NVwngBcELEg9" target="_blank" style="display:block;width:100%;text-align:center;padding:12px;margin-top:12px;border-radius:14px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;font-size:.95rem;font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(139,92,246,.3);-webkit-tap-highlight-color:transparent" data-ui="sendFeedback">💬 Send us feedback</a>
 </div>
 
 <!-- ══════════ LEARN SCREEN ══════════ -->
 <div id="learnScreen" class="screen">
   <div class="learn-header">
-    <button class="back-btn" onclick="goToMenu()">← חזרה</button>
-    <span class="learn-title" id="learnTitle">למד כינור 🎻</span>
+    <button class="back-btn" onclick="goToMenu()" data-t="back">← Back</button>
+    <span class="learn-title" id="learnTitle" data-t="learnTitle">Learn Violin 🎻</span>
     <span></span>
   </div>
 
   <div class="learn-string-tabs" id="learnStringTabs">
-    <div class="learn-string-tab active" onclick="switchLearnString('all')">כל המיתרים</div>
-    <div class="learn-string-tab" onclick="switchLearnString('G')" style="border-color:var(--str-g)">סול</div>
-    <div class="learn-string-tab" onclick="switchLearnString('D')" style="border-color:var(--str-d)">רה</div>
-    <div class="learn-string-tab" onclick="switchLearnString('A')" style="border-color:var(--str-a)">לה</div>
-    <div class="learn-string-tab" onclick="switchLearnString('E')" style="border-color:var(--str-e)">מי</div>
+    <div class="learn-string-tab active" onclick="switchLearnString('all')" data-t="allStrings">All strings</div>
+    <div class="learn-string-tab" onclick="switchLearnString('G')" style="border-color:var(--str-g)" data-string="G">סול</div>
+    <div class="learn-string-tab" onclick="switchLearnString('D')" style="border-color:var(--str-d)" data-string="D">רה</div>
+    <div class="learn-string-tab" onclick="switchLearnString('A')" style="border-color:var(--str-a)" data-string="A">לה</div>
+    <div class="learn-string-tab" onclick="switchLearnString('E')" style="border-color:var(--str-e)" data-string="E">מי</div>
   </div>
 
-  <div class="learn-hint">לחץ על תו בחמשה או על מיקום בלוח האצבעות כדי לשמוע אותו</div>
+  <div class="learn-hint" data-t="learnHint">Tap a note</div>
 
   <div class="learn-staff-container">
     <canvas id="learnCanvas" width="400" height="250"></canvas>
@@ -491,8 +493,8 @@ body{
 <!-- ══════════ SONG LIST SCREEN ══════════ -->
 <div id="songListScreen" class="screen">
   <div class="songlist-header">
-    <button class="back-btn" onclick="goToMenu()">← חזרה</button>
-    <span class="songlist-title">בחר שיר 🎵</span>
+    <button class="back-btn" onclick="goToMenu()" data-t="back">← Back</button>
+    <span class="songlist-title" data-t="chooseSong">Choose a song 🎵</span>
     <span></span>
   </div>
   <div id="songListContent"></div>
@@ -501,14 +503,14 @@ body{
 <!-- ══════════ GAME SCREEN ══════════ -->
 <div id="gameScreen" class="screen">
   <div class="game-header">
-    <button class="back-btn" id="gameBackBtn" onclick="handleGameBack()">← חזרה</button>
-    <button class="demo-btn" id="gameDemoBtn" onclick="toggleDemoFromGame()">▶ דמו</button>
+    <button class="back-btn" id="gameBackBtn" onclick="handleGameBack()" data-t="back">← Back</button>
+    <button class="demo-btn" id="gameDemoBtn" onclick="toggleDemoFromGame()" data-t="demo">▶ Demo</button>
     <span class="round-display" id="roundDisplay">1 / 10</span>
     <span class="score-display" id="scoreDisplay">⭐ 0</span>
   </div>
 
   <div class="staff-container">
-    <div class="staff-label" id="clefLabel">מפתח סול 𝄞</div>
+    <div class="staff-label" id="clefLabel" data-t="trebleClef">Treble clef 𝄞</div>
     <canvas id="staffCanvas" width="400" height="160"></canvas>
   </div>
 
@@ -530,37 +532,55 @@ body{
   <div class="result-card">
     <div class="result-emoji" id="resultEmoji">🎉</div>
     <div class="result-score" id="resultScore">8 / 10</div>
-    <div class="result-label" id="resultLabel">כל הכבוד!</div>
+    <div class="result-label" id="resultLabel" data-t="wellDone">Well done!</div>
     <div class="result-detail">
       <div class="rd">
         <div class="rd-num green" id="resCorrect">0</div>
-        <div class="rd-label">נכון ✓</div>
+        <div class="rd-label" data-t="correct">נכון ✓</div>
       </div>
       <div class="rd">
         <div class="rd-num red" id="resWrong">0</div>
-        <div class="rd-label">לא נכון ✗</div>
+        <div class="rd-label" data-t="wrong">לא נכון ✗</div>
       </div>
       <div class="rd">
         <div class="rd-num" id="resStreak" style="color:var(--orange)">0</div>
-        <div class="rd-label">רצף הכי טוב</div>
+        <div class="rd-label" data-t="bestStreakLabel">רצף הכי טוב</div>
       </div>
     </div>
   </div>
   <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px">
-    <button class="btn btn-primary" onclick="replayGame()">🔄 שחק שוב</button>
-    <button class="btn btn-orange" onclick="goToMenu()">🏠 תפריט</button>
+    <button class="btn btn-primary" onclick="replayGame()" data-t="playAgain">🔄 Play again</button>
+    <button class="btn btn-orange" onclick="goToMenu()" data-t="menu">🏠 Menu</button>
   </div>
 </div>
 
-<script>
-const NOTE_NAMES_HE = {
-  'C':'דו','D':'רה','E':'מי','F':'פה',
-  'G':'סול','A':'לה','B':'סי'
-};
-const STRING_NAMES_HE = { G:'סול', D:'רה', A:'לה', E:'מי' };
+<script type="module">
+import { getUI, getUiLanguage, applyUiDirection, languagePickerHTML } from '/i18n/i18n.js';
+import { VIOLIN_STRINGS, getGameStrings, getNoteNames } from '/i18n/games-i18n.js';
+const uiLang = getUiLanguage();
+const ui = getUI(uiLang);
+const T = getGameStrings(VIOLIN_STRINGS);
+applyUiDirection(uiLang);
+document.title = T.title + ' - Learn & Play';
+document.querySelectorAll('[data-ui]').forEach(el => { el.textContent = ui[el.dataset.ui]; });
+document.querySelectorAll('[data-t]').forEach(el => { el.textContent = T[el.dataset.t]; });
+document.querySelectorAll('[data-string]').forEach(el => { el.textContent = T.stringNames[el.dataset.string]; });
+document.querySelectorAll('[data-learn-string]').forEach(el => {
+  el.textContent = T.stringLabel(T.stringNames[el.dataset.learnString]);
+});
+document.querySelectorAll('[data-seq-string]').forEach(el => {
+  el.textContent = T.sequenceLabel(T.stringNames[el.dataset.seqString]);
+});
+document.getElementById('langPicker').innerHTML =
+  '<div class="lang-picker-label">' + ui.iSpeak + '</div>' + languagePickerHTML(uiLang);
+const songName = (s) => uiLang === 'he' ? s.nameHe : (T.songNamesEn[s.id] || s.nameHe);
+
+// Localized note/string names; old variable names kept for the game code.
+const NOTE_NAMES_HE = getNoteNames();
+const STRING_NAMES_HE = T.stringNames;
 const STRING_COLORS = { G:'var(--str-g)', D:'var(--str-d)', A:'var(--str-a)', E:'var(--str-e)' };
 const STRINGS = ['G','D','A','E'];
-const FINGER_LABELS = ['0 (פתוח)','1','2','3','4'];
+const FINGER_LABELS = [T.openFinger,'1','2','3','4'];
 
 const VIOLIN_NOTES = [
   {note:'G',octave:3,string:'G',finger:0,label:'G3'},
@@ -894,11 +914,11 @@ function buildFingerboard(containerId, onCellClick) {
 
   const labelsRow = document.createElement('div');
   labelsRow.className = 'fb-string-labels';
-  labelsRow.innerHTML = '<div class="fb-finger-header">אצבע</div>';
+  labelsRow.innerHTML = `<div class="fb-finger-header">${T.fingerWord}</div>`;
   STRINGS.forEach(s => {
     const lbl = document.createElement('div');
     lbl.className = 'fb-string-label lbl-' + s.toLowerCase();
-    lbl.textContent = 'מיתר ' + STRING_NAMES_HE[s];
+    lbl.textContent = T.stringLabel(STRING_NAMES_HE[s]);
     labelsRow.appendChild(lbl);
   });
   container.appendChild(labelsRow);
@@ -968,11 +988,11 @@ function showLearn(filter) {
   document.querySelectorAll('#learnStringTabs .learn-string-tab').forEach(t => t.classList.remove('active'));
   document.querySelectorAll('#learnStringTabs .learn-string-tab').forEach(t => {
     const txt = t.textContent.trim();
-    if ((filter === 'all' && txt === 'כל המיתרים') || txt === STRING_NAMES_HE[filter]) t.classList.add('active');
+    if ((filter === 'all' && txt === T.allStrings) || txt === STRING_NAMES_HE[filter]) t.classList.add('active');
   });
 
   document.getElementById('learnTitle').textContent =
-    filter === 'all' ? 'למד כינור 🎻' : `מיתר ${STRING_NAMES_HE[filter]} 🎻`;
+    filter === 'all' ? T.learnTitle : `${T.stringLabel(STRING_NAMES_HE[filter])} 🎻`;
   document.getElementById('learnSelectedText').textContent = '';
 
   buildFingerboard('learnFingerboard', onLearnCellClick);
@@ -995,7 +1015,7 @@ function showLearnNoteName(n) {
   const he = NOTE_NAMES_HE[n.note];
   const strHe = STRING_NAMES_HE[n.string];
   document.getElementById('learnSelectedText').textContent =
-    `${he} - מיתר ${strHe}, אצבע ${n.finger}`;
+    `${he} - ${T.stringLabel(strHe)}, ${T.fingerWord} ${n.finger}`;
 }
 
 function drawLearnStaff() {
@@ -1187,7 +1207,7 @@ function startGame(filter) {
 
   buildFingerboard('gameFingerboard', onGameCellClick);
 
-  const filterLabel = filter === 'all' ? 'כל המיתרים' : `מיתר ${STRING_NAMES_HE[filter]}`;
+  const filterLabel = filter === 'all' ? T.allStrings : T.stringLabel(STRING_NAMES_HE[filter]);
   document.getElementById('clefLabel').textContent = `🎻 ${filterLabel}`;
 
   showScreen('gameScreen');
@@ -1223,8 +1243,8 @@ function startSequence(filter) {
 
   buildFingerboard('gameFingerboard', onGameCellClick);
 
-  const filterLabel = filter === 'all' ? 'כל המיתרים' : `מיתר ${STRING_NAMES_HE[filter]}`;
-  document.getElementById('clefLabel').textContent = `🎵 רצף - ${filterLabel}`;
+  const filterLabel = filter === 'all' ? T.allStrings : T.stringLabel(STRING_NAMES_HE[filter]);
+  document.getElementById('clefLabel').textContent = T.sequenceTitle(filterLabel);
   document.getElementById('roundDisplay').textContent = '1 / 10';
   document.getElementById('scoreDisplay').textContent = '⭐ 0';
   document.getElementById('feedbackText').textContent = '';
@@ -1272,7 +1292,7 @@ function onGameCellClick(noteData, cellEl) {
   const isCorrect = (noteData.note === curr.note && noteData.octave === curr.octave);
   const he = NOTE_NAMES_HE[curr.note];
   const strHe = STRING_NAMES_HE[curr.string];
-  const fullName = `${he} - מיתר ${strHe}, אצבע ${curr.finger}`;
+  const fullName = `${he} - ${T.stringLabel(strHe)}, ${T.fingerWord} ${curr.finger}`;
 
   gameState.answered = true;
 
@@ -1283,7 +1303,7 @@ function onGameCellClick(noteData, cellEl) {
     if (gameState.streak > gameState.bestStreak) gameState.bestStreak = gameState.streak;
 
     cellEl.classList.add('correct-highlight');
-    document.getElementById('feedbackText').textContent = '🎉 !נכון! כל הכבוד';
+    document.getElementById('feedbackText').textContent = T.feedbackCorrect;
     document.getElementById('feedbackText').className = 'feedback-text correct';
     document.getElementById('feedbackNoteName').textContent = fullName;
     document.getElementById('scoreDisplay').textContent = `⭐ ${gameState.score}`;
@@ -1294,7 +1314,7 @@ function onGameCellClick(noteData, cellEl) {
     gameState.streak = 0;
 
     cellEl.classList.add('wrong-highlight');
-    document.getElementById('feedbackText').textContent = '❌ לא נכון... התשובה הנכונה:';
+    document.getElementById('feedbackText').textContent = T.feedbackWrong;
     document.getElementById('feedbackText').className = 'feedback-text wrong';
     document.getElementById('feedbackNoteName').textContent = fullName;
 
@@ -1309,7 +1329,7 @@ function onGameCellClickSequence(noteData, cellEl) {
   const isCorrect = (noteData.note === curr.note && noteData.octave === curr.octave);
   const he = NOTE_NAMES_HE[curr.note];
   const strHe = STRING_NAMES_HE[curr.string];
-  const fullName = `${he} - מיתר ${strHe}, אצבע ${curr.finger}`;
+  const fullName = `${he} - ${T.stringLabel(strHe)}, ${T.fingerWord} ${curr.finger}`;
 
   if (isCorrect) {
     if (gameState.seqFirstTry[gameState.seqIndex]) gameState.correct++;
@@ -1342,7 +1362,7 @@ function onGameCellClickSequence(noteData, cellEl) {
     cellEl.classList.add('wrong-highlight');
     document.getElementById('feedbackText').textContent = '❌ ' + fullName;
     document.getElementById('feedbackText').className = 'feedback-text wrong';
-    document.getElementById('feedbackNoteName').textContent = 'נסה שוב!';
+    document.getElementById('feedbackNoteName').textContent = T.tryAgain;
 
     highlightFbCell('gameFingerboard', curr.string, curr.finger, 'hint-highlight');
     setTimeout(() => playViolinTone(noteToFreq(curr.note, curr.octave), 1.5), 300);
@@ -1489,12 +1509,12 @@ function endGame() {
   if (window._saveViolinToCloud) window._saveViolinToCloud(stats);
 
   const pct = gameState.correct / gameState.totalRounds;
-  let emoji = '😊', label = 'לא רע!';
-  if (pct >= 1)       { emoji = '🏆'; label = '!מושלם'; }
-  else if (pct >= 0.8){ emoji = '🎉'; label = '!מעולה'; }
-  else if (pct >= 0.6){ emoji = '👏'; label = 'כל הכבוד!'; }
-  else if (pct >= 0.4){ emoji = '💪'; label = 'ממשיכים להתאמן!'; }
-  else                { emoji = '🎻'; label = 'נסה שוב, אתה יכול!'; }
+  let emoji = '😊', label = T.resultLabels[0];
+  if (pct >= 1)       { emoji = '🏆'; label = T.resultLabels[1]; }
+  else if (pct >= 0.8){ emoji = '🎉'; label = T.resultLabels[2]; }
+  else if (pct >= 0.6){ emoji = '👏'; label = T.resultLabels[3]; }
+  else if (pct >= 0.4){ emoji = '💪'; label = T.resultLabels[4]; }
+  else                { emoji = '🎻'; label = T.resultLabels[5]; }
 
   document.getElementById('resultEmoji').textContent = emoji;
   document.getElementById('resultScore').textContent = `${gameState.correct} / ${gameState.totalRounds}`;
@@ -1612,6 +1632,8 @@ function playViolinTone(freq, dur) {
 }
 
 /* ══════════ SONG LIST ══════════ */
+SONG_LEVELS.forEach((lv, i) => { lv.label = T.levelLabels[i]; lv.desc = T.levelDescs[i]; });
+
 function showSongList() {
   showScreen('songListScreen');
   const container = document.getElementById('songListContent');
@@ -1621,7 +1643,7 @@ function showSongList() {
     if (!songs.length) return;
     const section = document.createElement('div');
     section.className = 'songlist-section';
-    section.innerHTML = `<div class="songlist-section-title">${lv.emoji} שלב ${lv.level} - ${lv.label} <span style="font-weight:400;font-size:.55rem">(${lv.desc})</span></div>`;
+    section.innerHTML = `<div class="songlist-section-title">${lv.emoji} ${T.levelWord} ${lv.level} - ${lv.label} <span style="font-weight:400;font-size:.55rem">(${lv.desc})</span></div>`;
     const grid = document.createElement('div');
     grid.className = 'songlist-grid';
     songs.forEach(s => {
@@ -1630,14 +1652,14 @@ function showSongList() {
       const info = document.createElement('div');
       info.style.cssText = 'display:flex;align-items:center;gap:8px;flex:1;min-width:0;cursor:pointer';
       info.onclick = () => startSong(s);
-      info.innerHTML = `<span class="song-icon">${s.icon}</span><div class="song-info"><div class="song-name">${s.nameHe}</div></div>`;
+      info.innerHTML = `<span class="song-icon">${s.icon}</span><div class="song-info"><div class="song-name">${songName(s)}</div></div>`;
       card.appendChild(info);
       const meta = document.createElement('div');
       meta.className = 'song-meta';
-      meta.innerHTML = `<span class="song-notes-count">${s.notes.filter(x=>x.note!=='R').length} תווים</span>`;
+      meta.innerHTML = `<span class="song-notes-count">${s.notes.filter(x=>x.note!=='R').length} ${T.notesWord}</span>`;
       const demoBtn = document.createElement('button');
       demoBtn.className = 'song-demo-btn';
-      demoBtn.textContent = '▶ דמו';
+      demoBtn.textContent = T.demo;
       demoBtn.onclick = (e) => { e.stopPropagation(); demoPlaySong(s); };
       meta.appendChild(demoBtn);
       card.appendChild(meta);
@@ -1674,9 +1696,9 @@ function startSong(song) {
   const demoBtn = document.getElementById('gameDemoBtn');
   demoBtn.classList.add('visible');
   demoBtn.classList.remove('playing');
-  demoBtn.textContent = '▶ דמו';
+  demoBtn.textContent = T.demo;
 
-  document.getElementById('clefLabel').textContent = `🎵 ${song.nameHe}`;
+  document.getElementById('clefLabel').textContent = `🎵 ${songName(song)}`;
   document.getElementById('roundDisplay').textContent = `1 / ${gameState.totalRounds}`;
   document.getElementById('scoreDisplay').textContent = '⭐ 0';
   document.getElementById('feedbackText').textContent = '';
@@ -1693,7 +1715,7 @@ function onGameCellClickSong(noteData, cellEl) {
   const isCorrect = (noteData.note === curr.note && noteData.octave === curr.octave);
   const he = NOTE_NAMES_HE[curr.note];
   const strHe = STRING_NAMES_HE[curr.string];
-  const fullName = `${he} | ${strHe}, אצבע ${curr.finger}`;
+  const fullName = `${he} | ${strHe}, ${T.fingerWord} ${curr.finger}`;
 
   if (isCorrect) {
     if (gameState.seqFirstTry[gameState.seqIndex]) gameState.correct++;
@@ -1727,7 +1749,7 @@ function onGameCellClickSong(noteData, cellEl) {
     cellEl.classList.add('wrong-highlight');
     document.getElementById('feedbackText').textContent = '❌ ' + fullName;
     document.getElementById('feedbackText').className = 'feedback-text wrong';
-    document.getElementById('feedbackNoteName').textContent = 'נסה שוב!';
+    document.getElementById('feedbackNoteName').textContent = T.tryAgain;
 
     highlightFbCell('gameFingerboard', curr.string, curr.finger, 'hint-highlight');
     setTimeout(() => playViolinTone(noteToFreq(curr.note, curr.octave), 1.5), 300);
@@ -1762,7 +1784,7 @@ function skipRests() {
   const beatMs = 60000 / bpm;
   const restMs = durToBeats(curr.dur) * beatMs;
 
-  document.getElementById('feedbackNoteName').textContent = '🤫 הפסקה...';
+  document.getElementById('feedbackNoteName').textContent = T.rest;
   drawStaff();
 
   setTimeout(() => {
@@ -1972,10 +1994,10 @@ function demoPlaySong(song) {
   gameState.seqIndex = 0;
 
   const demoBtn = document.getElementById('gameDemoBtn');
-  demoBtn.textContent = '⏹ עצור';
+  demoBtn.textContent = T.stop;
   demoBtn.classList.add('playing');
 
-  document.getElementById('feedbackText').textContent = '🎵 מנגן דמו...';
+  document.getElementById('feedbackText').textContent = T.playingDemo;
   document.getElementById('feedbackText').className = 'feedback-text';
   document.getElementById('feedbackNoteName').textContent = '';
 
@@ -1997,7 +2019,7 @@ function demoPlayNext(song, idx) {
 
   if (sn.note === 'R') {
     drawStaff();
-    document.getElementById('feedbackNoteName').textContent = '🤫 הפסקה...';
+    document.getElementById('feedbackNoteName').textContent = T.rest;
   } else {
     drawStaff();
     highlightFbCell('gameFingerboard', sn.string, sn.finger, 'hint-highlight');
@@ -2015,7 +2037,7 @@ function finishDemo() {
   clearFbHighlights('gameFingerboard');
 
   const demoBtn = document.getElementById('gameDemoBtn');
-  demoBtn.textContent = '▶ דמו';
+  demoBtn.textContent = T.demo;
   demoBtn.classList.remove('playing');
 
   if (gameState.isSong && gameState.songData) {
@@ -2030,7 +2052,7 @@ function finishDemo() {
 
     document.getElementById('roundDisplay').textContent = `1 / ${gameState.totalRounds}`;
     document.getElementById('scoreDisplay').textContent = '⭐ 0';
-    document.getElementById('feedbackText').textContent = '🎮 !תורך לנגן';
+    document.getElementById('feedbackText').textContent = T.yourTurn;
     document.getElementById('feedbackText').className = 'feedback-text correct';
     document.getElementById('feedbackNoteName').textContent = '';
     drawStaff();
@@ -2064,6 +2086,7 @@ function handleGameBack() {
   }
 }
 
+Object.assign(window, { goToMenu, handleGameBack, replayGame, showLearn, showSongList, startGame, startSequence, switchLearnString, toggleDemoFromGame });
 updateStats();
 
 // --- Cloud Sync ---

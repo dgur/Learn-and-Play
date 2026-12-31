@@ -1,5 +1,8 @@
+@import url('/i18n/i18n.css');
 *{box-sizing:border-box;margin:0;padding:0}
-#game-root{width:100%;max-width:480px;height:100%;display:flex;flex-direction:column;align-items:center;--native-dir:rtl;--foreign-dir:ltr}
+/* Layout stays LTR for all UI languages (back left, next right, progress L→R).
+   Hebrew/RTL only applies to text via --native-dir on content, not chrome. */
+#game-root{width:100%;max-width:480px;height:100%;display:flex;flex-direction:column;align-items:center;direction:ltr;--native-dir:rtl;--foreign-dir:ltr}
 :root{
   --bg:#f0f4ff;--card:#fff;--primary:#4f6df5;--primary-dark:#3a56d4;
   --success:#22c55e;--danger:#ef4444;--text:#1e293b;--muted:#64748b;
@@ -26,6 +29,7 @@ body{
   animation:fadeIn .25s ease;
   overflow-y:auto;overflow-x:hidden;
   -webkit-overflow-scrolling:touch;
+  direction:ltr;
 }
 .screen.active{display:flex;flex-direction:column;align-items:center}
 @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
@@ -79,6 +83,8 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 }
 .word-card:active{transform:scale(.97)}
 .word-foreign{font-size:2.2rem;font-weight:800;color:var(--primary);margin-bottom:10px;direction:var(--foreign-dir)}
+.word-pron{font-size:1.15rem;color:#94a3b8;margin:-4px 0 10px;direction:var(--native-dir)}
+.pron-toggle{align-self:flex-end;background:var(--card);border:2px solid #e2e8f0;border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:700;color:var(--muted);cursor:pointer;margin:6px 0}
 .word-native{font-size:1.6rem;color:var(--muted);direction:var(--native-dir);opacity:0;transition:opacity .3s}
 .word-native.visible{opacity:1;animation:revealWord .4s ease-out}
 .tap-hint{font-size:1.6rem;color:#94a3b8;margin-top:12px}
@@ -97,7 +103,7 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 .btn:active{transform:scale(.94)}
 .btn-primary{background:var(--primary);color:#fff;box-shadow:0 4px 16px rgba(79,109,245,.3)}
 .btn-success{background:var(--success);color:#fff;box-shadow:0 4px 16px rgba(34,197,94,.3)}
-.btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px;direction:ltr}
 
 .quiz-emoji{font-size:4rem;line-height:1;margin-bottom:4px}
 .quiz-word{font-size:2rem;font-weight:800;color:var(--primary);margin:14px 0}
@@ -171,6 +177,7 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 .dict-emoji{font-size:2.2rem;line-height:1;flex-shrink:0;width:40px;text-align:center}
 .dict-words{flex:1;min-width:0}
 .dict-foreign{font-size:1.65rem;font-weight:800;color:var(--primary);direction:var(--foreign-dir)}
+.dict-pron{font-size:1.05rem;color:#94a3b8;direction:var(--native-dir)}
 .dict-native{font-size:1.5rem;font-weight:600;color:var(--muted);direction:var(--native-dir)}
 .dict-speak{background:none;border:none;font-size:1.3rem;cursor:pointer;padding:6px;-webkit-tap-highlight-color:transparent;opacity:.5}
 .dict-speak:active{opacity:1}
@@ -211,6 +218,7 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 .letter-card.active-letter{border-color:var(--primary);background:#eef2ff}
 .sentence-btn{background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;border:none;border-radius:var(--radius);padding:14px 24px;font-size:1rem;font-weight:700;cursor:pointer;margin-bottom:12px;box-shadow:0 4px 16px rgba(249,115,22,.3);-webkit-tap-highlight-color:transparent;width:100%}
 .sentence-btn:active{transform:scale(.95)}
+.sentence-btn.reverse{background:linear-gradient(135deg,#ec4899,#db2777);box-shadow:0 4px 16px rgba(236,72,153,.3)}
 .sentence-btn:disabled{opacity:.4;cursor:default}
 .sentence-foreign{font-size:1.8rem;font-weight:800;color:var(--primary);margin:16px 0;text-align:center;line-height:1.4;direction:var(--foreign-dir)}
 .sentence-opt{border:3px solid #e2e8f0;border-radius:var(--radius);padding:16px 12px;font-size:1.1rem;font-weight:600;cursor:pointer;background:var(--card);transition:all .15s;direction:var(--native-dir);text-align:center;-webkit-tap-highlight-color:transparent;width:100%}

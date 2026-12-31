@@ -1,86 +1,25 @@
-export const DEFAULT_UI = {
-  moreGames: '🏠 ← עוֹד מִשְׂחָקִים בְּ״לְמַד וּשְׂחַק״',
-  alphabetBtn: 'לִמּוּד אוֹתִיּוֹת',
-  mixBtn: '🔀 מבחן מעורבב',
-  sentenceBtn: '📝 מִבְחָן מִשְׁפָּטִים',
-  sendFeedback: '💬 שלחו לנו משוב · Send us feedback',
-  resetProgress: '🗑️ איפוס התקדמות',
-  back: '⬅ חֲזָרָה',
-  backToMenu: '⬅ חֲזָרָה לַתַּפְרִיט',
-  learnLetters: '📖 לִלְמוֹד אוֹתִיּוֹת',
-  abcQuizFwd: '📝 מִבְחָן: אוֹת ← שֵׁם',
-  abcQuizRev: '🔄 מִבְחָן: שֵׁם ← אוֹת',
-  abcDictionary: '📖 מִלּוֹן אוֹתִיּוֹת',
-  abcScore: '⭐ ניקוד:',
-  tapToHearLetter: 'לחץ על אות כדי לשמוע את השם שלה',
-  abcDictTitle: '📖 מִלּוֹן אוֹתִיּוֹת',
-  abcResultsTitle: '📊 תוצאות מבחן אותיות',
-  abcMenuBtn: '🔤 תַּפְרִיט אוֹתִיּוֹת',
-  homeBtn: '🏠 חזרה',
-  tapForTranslation: '👆 לחץ לתרגום',
-  prevWord: '⬅️ הקודם',
-  nextWord: 'הבא ➡️',
-  finishWord: 'סיום ✅',
-  dictTitle: '📖 מִלּוֹן',
-  learnWords: '📖 לִלְמוֹד מִלִּים',
-  dictionary: '📖 מִלּוֹן',
-  stageScore: '⭐ ניקוד שלב:',
-  sentenceQuizTitle: '📝 מִבְחָן מִשְׁפָּטִים',
-  sentenceResultsTitle: '📊 תּוֹצָאוֹת מִשְׁפָּטִים',
-  resultsTitle: '📊 תוצאות',
-  nextPageEncourage: '🌟 מעולה! אתה מוכן להמשיך!',
-  nextPageBtn: '➡️ לעמוד הבא - עוד מילים חדשות!',
-  stageMenuBtn: '🏠 תַּפְרִיט שָׁלָב',
-  feedbackLink: '💬 מה דעתכם על המשחק?',
-  paywallTitle: 'עוד 500 מילים בדרך!',
-  paywallSubtitle: 'שלבים 51-100 כוללים 500 מילים נוספות',
-  paywallSoon: '🚀 בקרוב!',
-  paywallSoonBody: 'התוכן הנוסף יהיה זמין בקרוב במחיר מיוחד.<br>נעדכן אתכם כשיהיה מוכן!',
-  paywallIncludes: 'מה יהיה כלול?',
-  paywallFeatures: '✅ כל 1000 המילים (100 שלבים)<br>✅ מבחנים מעורבבים<br>✅ ללא פרסומות<br>✅ גישה לכל החיים',
-  promoPrompt: 'יש לך קוד קופון?',
-  promoPlaceholder: 'הזן קוד קופון',
-  stageLocked: 'השלב נעול',
-  gotIt: 'הבנתי!',
-  loginTitle: 'שמור את ההתקדמות שלך! · Save your progress!',
-  loginBody: 'התחבר עם Google כדי לשמור את הציונים שלך ולהמשיך מכל מכשיר · Sign in with Google to save your scores',
-  loginGoogle: 'התחבר עם Google (Sign in)',
-  loginLater: 'אולי מאוחר יותר · Maybe later',
-  loginFailed: 'ההתחברות נכשלה · Login failed. Try again.',
-  loginConnecting: '...מתחבר · Signing in...',
-  share: '🔗 שתף',
-  promo10: '10 שלבים ראשונים נפתחו בהצלחה!',
-  promo20: '20 שלבים ראשונים נפתחו בהצלחה!',
-  promoAll: 'כל 100 השלבים נפתחו בהצלחה!',
-  promoInvalid: 'קוד לא תקין',
-  lockMsg: 'כדי לפתוח שלב {next}, צריך לצבור לפחות 7 נקודות במבחנים של שלב {prev}',
-  pointsLabel: 'נקודות',
-  wordsLabel: 'מילים',
-  mixQuizStages: '🔀 מִבְחָן מְעוֹרְבָּב: שלבים {start}-{end}',
-  sentenceQuizStages: '📝 מִבְחָן מִשְׁפָּטִים: שלבים {start}-{end}',
-  resetConfirm: '?האם אתה בטוח שברצונך למחוק את כל ההתקדמות',
-  stageLabel: 'שָׁלָב {n}',
-  dictTitlePrefix: '📖 מִלּוֹן - {cat}',
-  resultPerfect: '!מושלם! כל הכבוד',
-  resultGreat: '!עבודה מצוינת',
-  resultOk: 'לא רע, נסה שוב!',
-  resultRetry: 'בוא ננסה ללמוד שוב',
-  paymentLoginConfirm: 'כדי לבצע רכישה, יש להתחבר תחילה עם Google.\nTo make a purchase, please sign in with Google first.\n\nלהתחבר עכשיו? · Sign in now?',
-  paymentComingSoon: 'שירות התשלום יהיה זמין בקרוב!\nPayment service coming soon.\n\nנעדכן כשהשירות יהיה מוכן.',
-};
+import { getUI, languagePickerHTML } from '../i18n/i18n.js';
+import { UI_HE } from '../i18n/ui-he.js';
 
-export const DEFAULT_CHEERS = ['!נָכוֹן', '!יָפֶה', '!מְצוּיָן', '!מוּשְׁלָם', '!כּוֹל הַכָּבוֹד'];
+// Interface strings now live in public/i18n/ui-<code>.js, one file per UI
+// language. DEFAULT_UI is kept as a Hebrew alias for older imports.
+export const DEFAULT_UI = UI_HE;
+export const DEFAULT_CHEERS = UI_HE.cheers;
 
-export function getGameUI(lang) {
-  return { ...DEFAULT_UI, ...(lang.ui || {}) };
+export function getGameUI(lang, uiLang) {
+  // The interface follows the language the user picked, not the pair being
+  // learned. lang.ui in old data files is ignored.
+  return getUI(uiLang);
 }
 
-export function buildGameHTML(lang) {
-  const ui = getGameUI(lang);
+export function buildGameHTML(lang, uiLang) {
+  const ui = getGameUI(lang, uiLang);
   return `
 <!-- HOME SCREEN -->
 <div id="home" class="screen active">
   <a href="/" class="home-link">${ui.moreGames}</a>
+  <div class="lang-picker-label">${ui.iSpeak}</div>
+  ${languagePickerHTML(uiLang)}
   <h1>${lang.homeTitle}</h1>
   <h2>${lang.homeSubtitle}</h2>
   <div class="home-stats">
@@ -100,7 +39,8 @@ export function buildGameHTML(lang) {
     <button class="page-arrow" id="nextPageBottom" onclick="changePage(1)">▶</button>
   </div>
   <button class="mix-btn" id="mixBtn" onclick="startPageMixQuiz()" style="display:none">${ui.mixBtn}</button>
-  <button class="sentence-btn" id="sentenceBtn" onclick="startSentenceQuiz()">${ui.sentenceBtn}</button>
+  <button class="sentence-btn" id="sentenceBtn" onclick="startSentenceQuiz(false)">${ui.sentenceBtn}</button>
+  <button class="sentence-btn reverse" id="reverseSentenceBtn" onclick="startSentenceQuiz(true)">${ui.reverseSentenceBtn}</button>
   <div class="ad-container" id="adBannerHome"></div>
   <a href="https://forms.gle/xvJm6NVwngBcELEg9" target="_blank" style="display:block;width:100%;text-align:center;padding:12px;margin-top:12px;border-radius:14px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;font-size:.95rem;font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(139,92,246,.3);-webkit-tap-highlight-color:transparent">${ui.sendFeedback}</a>
   <button class="reset-btn" onclick="resetProgress()">${ui.resetProgress}</button>
@@ -173,8 +113,10 @@ export function buildGameHTML(lang) {
   <button class="back-btn" onclick="startLearn(currentStage)">${ui.backToMenu}</button>
   <div class="counter" id="learnCounter">1 / 10</div>
   <div class="progress-bar"><div class="fill" id="learnProgress"></div></div>
+  <button class="pron-toggle" id="pronToggle" onclick="togglePronHelp()"></button>
   <div class="word-card" id="wordCard" ontouchend="revealTranslation()" onclick="revealTranslation()">
     <div class="word-foreign" id="wordForeign"></div>
+    <div class="word-pron" id="wordPron"></div>
     <div class="word-icon" id="wordIcon"></div>
     <div class="word-native" id="wordNative"></div>
     <div class="tap-hint" id="tapHint">${ui.tapForTranslation}</div>
@@ -190,6 +132,7 @@ export function buildGameHTML(lang) {
 <div id="dictionary" class="screen">
   <button class="back-btn" onclick="startLearn(currentStage)">${ui.backToMenu}</button>
   <h1 id="dictTitle">${ui.dictTitle}</h1>
+  <button class="pron-toggle" id="pronToggleDict" onclick="togglePronHelp()"></button>
   <div class="dict-list" id="dictList"></div>
 </div>
 
@@ -218,12 +161,13 @@ export function buildGameHTML(lang) {
 <!-- SENTENCE QUIZ SCREEN -->
 <div id="sentenceQuiz" class="screen">
   <button class="back-btn" onclick="goHome()">${ui.back}</button>
-  <h2 style="margin-bottom:4px">${ui.sentenceQuizTitle}</h2>
+  <h2 id="sentenceQuizTitle" style="margin-bottom:4px">${ui.sentenceQuizTitle}</h2>
   <div class="counter" id="sentenceCounter">1 / 10</div>
   <div class="progress-bar"><div class="fill" id="sentenceProgress"></div></div>
   <div class="score-display" id="sentenceScore">✅ 0 / 0</div>
+  <div id="sentenceEmoji" class="quiz-emoji" style="display:none"></div>
   <div class="sentence-foreign" id="sentenceForeign"></div>
-  <button class="speak-btn" onclick="sayWord(document.getElementById('sentenceForeign').textContent)">🔊</button>
+  <button class="speak-btn" id="sentenceSpeakBtn">🔊</button>
   <div class="sentence-options" id="sentenceOptions"></div>
   <div class="correction" id="sentenceCorrection" style="display:none"></div>
 </div>

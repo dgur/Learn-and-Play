@@ -9,6 +9,7 @@
 <link rel="manifest" href="/manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/i18n/i18n.css">
 <title>למד ושחק - Learn & Play</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -145,97 +146,98 @@ body{
 
   <div class="logo">
     <div class="logo-icon">🎓</div>
-    <h1>למד ושחק</h1>
-    <h2>Learn & Play</h2>
+    <h1 data-i18n="appTitle">למד ושחק</h1>
+    <h2 data-i18n="appSubtitle">Learn & Play</h2>
+    <div id="langPicker"></div>
   </div>
 
   <div class="games-section">
-    <div class="section-title">בחר משחק:</div>
+    <div class="section-title" data-i18n="iWantToLearn">אני רוצה ללמוד:</div>
+    <div class="game-grid" id="targetGrid"></div>
+    <div class="section-title" data-i18n="chooseGame" style="margin-top:16px">בחר משחק:</div>
     <div class="game-grid">
-
-      <a class="game-card" href="/english/">
-        <div class="game-icon english">📚</div>
-        <div class="game-info">
-          <div class="game-title">למד אנגלית</div>
-          <div class="game-desc">1000 מילים באנגלית עם תרגום ומבחנים</div>
-        </div>
-        <span class="game-badge badge-free">חינם</span>
-      </a>
-
-      <a class="game-card" href="/hebrew/">
-        <div class="game-icon hebrew">א</div>
-        <div class="game-info">
-          <div class="game-title">Learn Hebrew · למד עברית</div>
-          <div class="game-desc">1000 Hebrew words with English translations and quizzes</div>
-        </div>
-        <span class="game-badge badge-free">חינם</span>
-      </a>
-
-      <a class="game-card" href="/russian/">
-        <div class="game-icon russian">📖</div>
-        <div class="game-info">
-          <div class="game-title">למד רוסית</div>
-          <div class="game-desc">1000 מילים ברוסית עם תרגום ומבחנים</div>
-        </div>
-        <span class="game-badge badge-free">חינם</span>
-      </a>
 
       <a class="game-card" href="/music/">
         <div class="game-icon music">🎵</div>
         <div class="game-info">
-          <div class="game-title">למד מוזיקה</div>
-          <div class="game-desc">לימוד תווים, פסנתר ו-24 שירים</div>
+          <div class="game-title" data-i18n="cardMusic">למד מוזיקה</div>
+          <div class="game-desc" data-i18n="cardMusicDesc">לימוד תווים, פסנתר ו-24 שירים</div>
         </div>
-        <span class="game-badge badge-free">חינם</span>
+        <span class="game-badge badge-free" data-i18n="free">חינם</span>
       </a>
 
       <a class="game-card" href="/violin/">
         <div class="game-icon violin">🎻</div>
         <div class="game-info">
-          <div class="game-title">למד כינור</div>
-          <div class="game-desc">לימוד מיקום אצבעות, תווים ושירים</div>
+          <div class="game-title" data-i18n="cardViolin">למד כינור</div>
+          <div class="game-desc" data-i18n="cardViolinDesc">לימוד מיקום אצבעות, תווים ושירים</div>
         </div>
-        <span class="game-badge badge-free">חינם</span>
+        <span class="game-badge badge-free" data-i18n="free">חינם</span>
       </a>
 
       <a class="game-card" href="/math/">
         <div class="game-icon math">🔢</div>
         <div class="game-info">
-          <div class="game-title">למד חשבון</div>
-          <div class="game-desc">תרגול חיבור, חיסור, כפל וסדר פעולות</div>
+          <div class="game-title" data-i18n="cardMath">למד חשבון</div>
+          <div class="game-desc" data-i18n="cardMathDesc">תרגול חיבור, חיסור, כפל וסדר פעולות</div>
         </div>
-        <span class="game-badge badge-free">חינם</span>
+        <span class="game-badge badge-free" data-i18n="free">חינם</span>
       </a>
 
     </div>
   </div>
 
   <div class="install-section" id="installSection">
-    <button class="install-btn" id="installBtn" onclick="installApp()">📲 התקן כאפליקציה</button>
-    <div class="install-hint">התקן על המסך הראשי לגישה מהירה ללא דפדפן</div>
+    <button class="install-btn" id="installBtn" onclick="installApp()" data-i18n="installApp">📲 התקן כאפליקציה</button>
+    <div class="install-hint" data-i18n="installHint">התקן על המסך הראשי לגישה מהירה ללא דפדפן</div>
   </div>
 
   <div class="share-section">
-    <button class="share-btn" onclick="shareApp()">🔗 שתף עם חברים</button>
+    <button class="share-btn" onclick="shareApp()" data-i18n="shareFriends">🔗 שתף עם חברים</button>
   </div>
 
   <div style="margin-top:8px;width:100%">
-    <a href="https://forms.gle/xvJm6NVwngBcELEg9" target="_blank" style="display:block;border:none;border-radius:18px;padding:12px 20px;font-size:.9rem;font-weight:700;cursor:pointer;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;box-shadow:0 4px 16px rgba(139,92,246,.3);-webkit-tap-highlight-color:transparent;width:100%;text-align:center;text-decoration:none">💬 שלחו לנו משוב · Send us feedback</a>
+    <a href="https://forms.gle/xvJm6NVwngBcELEg9" target="_blank" style="display:block;border:none;border-radius:18px;padding:12px 20px;font-size:.9rem;font-weight:700;cursor:pointer;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;box-shadow:0 4px 16px rgba(139,92,246,.3);-webkit-tap-highlight-color:transparent;width:100%;text-align:center;text-decoration:none" data-i18n="sendFeedback">💬 שלחו לנו משוב</a>
   </div>
 
   <div class="footer">
-    למד ושחק &copy; 2026<br>
-    <a href="/privacy/">מדיניות פרטיות</a>
+    <span data-i18n="appTitle">למד ושחק</span> &copy; 2026<br>
+    <a href="/privacy/" data-i18n="privacy">מדיניות פרטיות</a>
   </div>
 </div>
 
 <script type="module">
 import { userReadyPromise, loginWithGoogle, getLastLoginError, isLoggedIn, logoutGoogle } from '/lang-shared/firebase-config.js';
+import { getUI, getUiLanguage, applyUiDirection, languagePickerHTML } from '/i18n/i18n.js';
+import { LANGUAGES, languageName } from '/data/languages.js';
+
+const uiLang = getUiLanguage();
+const ui = getUI(uiLang);
+applyUiDirection(uiLang);
+document.title = ui.appTitle + ' - Learn & Play';
+document.querySelectorAll('[data-i18n]').forEach(el => {
+  const text = ui[el.dataset.i18n];
+  if (text) el.textContent = text;
+});
+document.getElementById('langPicker').innerHTML =
+  '<div class="lang-picker-label">' + ui.iSpeak + '</div>' + languagePickerHTML(uiLang);
+document.getElementById('loginText').textContent = ui.loginGoogle;
+// Target languages: every learnable language except the one the user speaks.
+document.getElementById('targetGrid').innerHTML = LANGUAGES
+  .filter((l) => l.code !== uiLang)
+  .map((l) => {
+    const name = languageName(l.code, uiLang);
+    return '<a class="game-card" href="/learn/?from=' + uiLang + '&to=' + l.code + '">' +
+      '<div class="game-icon">' + l.flag + '</div>' +
+      '<div class="game-info"><div class="game-title">' + ui.learnVerb + ' ' + name + '</div>' +
+      '<div class="game-desc">' + ui.cardDescPattern.replace('{lang}', name) + '</div></div>' +
+      '<span class="game-badge badge-free">' + ui.free + '</span></a>';
+  }).join('');
 
 window.handleLogin = async function() {
   const btn = document.getElementById('loginBtn');
   if (isLoggedIn()) return;
-  btn.querySelector('#loginText').textContent = '...מתחבר';
+  btn.querySelector('#loginText').textContent = ui.loginConnecting;
   const user = await loginWithGoogle();
   if (user) {
     updateLoginUI(user);
@@ -245,19 +247,20 @@ window.handleLogin = async function() {
   const err = getLastLoginError();
   if (err) {
     const t = btn.querySelector('#loginText');
-    if (t) t.textContent = 'ההתחברות נכשלה';
+    if (t) t.textContent = ui.loginFailedShort;
     setTimeout(() => {
-      if (t && t.textContent === 'ההתחברות נכשלה') t.innerHTML = 'התחבר עם Google <span class="logout-label">(Log in)</span>';
+      if (t && t.textContent === ui.loginFailedShort) t.textContent = ui.loginGoogle;
     }, 2500);
   }
 };
 
 window.handleLogout = async function() {
-  if (!confirm('Log out?\nהתנתק?')) return;
+  if (!confirm(ui.logoutConfirm)) return;
   await logoutGoogle();
   const btn = document.getElementById('loginBtn');
   btn.classList.remove('logged-in');
-  btn.innerHTML = '<span id="loginText">התחבר עם Google <span class="logout-label">(Log in)</span></span>';
+  btn.innerHTML = '<span id="loginText"></span>';
+  btn.querySelector('#loginText').textContent = ui.loginGoogle;
   btn.onclick = handleLogin;
 };
 
@@ -280,9 +283,9 @@ userReadyPromise.then(user => {
 
 window.shareApp = function() {
   const url = window.location.origin;
-  const text = 'משחק מעולה ללימוד אנגלית לילדים! נסו בחינם:';
+  const text = ui.shareTextHome;
   if (navigator.share) {
-    navigator.share({ title: 'למד ושחק - Learn & Play', text, url }).catch(() => {});
+    navigator.share({ title: ui.appTitle + ' - Learn & Play', text, url }).catch(() => {});
   } else {
     const waUrl = `https://wa.me/?text=${encodeURIComponent(text + '\n' + url)}`;
     window.open(waUrl, '_blank');
@@ -317,9 +320,9 @@ window.installApp = async function() {
   } else {
     const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
     if (isIOS) {
-      alert('להתקנה באייפון:\n\n1. לחץ על כפתור השיתוף ⬆️ בתחתית המסך\n2. גלול למטה ולחץ על "הוסף למסך הבית"');
+      alert(ui.installIOS);
     } else {
-      alert('להתקנה באנדרואיד:\n\n1. לחץ על ⋮ (שלוש נקודות) בפינה הימנית העליונה\n2. לחץ על "התקן אפליקציה" או "הוסף למסך הבית"');
+      alert(ui.installAndroid);
     }
   }
 };

@@ -1,4 +1,5 @@
-import { buildGameHTML, getGameUI, DEFAULT_CHEERS } from './game-template.js';
+import { buildGameHTML, getGameUI } from './game-template.js';
+import { getUiLanguage, applyUiDirection } from '../i18n/i18n.js';
 
 export function initGame(LANG) {
 
@@ -6,7 +7,8 @@ const WORDS = LANG.words;
 const CATS = LANG.categories;
 const ALPHABET = LANG.alphabet;
 const SENTENCES = LANG.sentences;
-const UI = getGameUI(LANG);
+const uiLang = getUiLanguage();
+const UI = getGameUI(LANG, uiLang);
 const nativeDir = (LANG.nativeLang && LANG.nativeLang.dir) || 'rtl';
 const foreignDir = LANG.dir || 'ltr';
 
@@ -29,7 +31,7 @@ const STAGE_COLORS = [
 ];
 const LETTER_COLORS = ['#ef4444','#3b82f6','#22c55e','#f97316','#8b5cf6','#ec4899'];
 const LETTER_BGS = ['#fef2f2','#eff6ff','#f0fdf4','#fff7ed','#f5f3ff','#fdf2f8','#fefce8','#f0fdfa','#fef2f2','#eff6ff','#f0fdf4','#fff7ed','#f5f3ff','#fdf2f8','#fefce8','#f0fdfa','#fef2f2','#eff6ff','#f0fdf4','#fff7ed','#f5f3ff','#fdf2f8','#fefce8','#f0fdfa','#fef2f2','#eff6ff','#f0fdf4','#fff7ed','#f5f3ff','#fdf2f8','#fefce8','#f0fdfa','#fef2f2'];
-const CHEERS = LANG.cheers && LANG.cheers.length ? LANG.cheers : DEFAULT_CHEERS;
+const CHEERS = UI.cheers;
 
 let FREE_STAGES = 50;
 let isPremium = false;
@@ -45,8 +47,30 @@ let shuffledQuiz = [];
 let isMixMode = false;
 let isReverse = false;
 let sentenceQuizData = [], sentenceIndex = 0, sentenceCorrect = 0, sentenceAnswered = false;
+let sentenceReverse = false, sentencePage = 0;
 let abcQuizLetters = [], abcQuizIndex = 0, abcQuizCorrect = 0, abcQuizAnswered = false;
 let abcQuizCurrentSound = '';
+// Pronunciation help: respelling under the foreign word in learn/dictionary
+// screens only (never in quizzes), on by default, toggle persisted.
+let pronHelpOn = true;
+try { pronHelpOn = localStorage.getItem('lp_pron_help') !== '0'; } catch {}
+function refreshPronToggle() {
+  const label = `🗣️ ${UI.pronHelp}: ${pronHelpOn ? '✓' : '✗'}`;
+  for (const id of ['pronToggle', 'pronToggleDict']) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = label;
+  }
+  const pron = document.getElementById('wordPron');
+  if (pron) pron.style.display = pronHelpOn && pron.textContent ? '' : 'none';
+}
+window.togglePronHelp = function() {
+  pronHelpOn = !pronHelpOn;
+  try { localStorage.setItem('lp_pron_help', pronHelpOn ? '1' : '0'); } catch {}
+  refreshPronToggle();
+  if (document.getElementById('dictionary')?.classList.contains('active')) {
+    window.showDictionary();
+  }
+};
 
 // --- Inject HTML ---
 const gameRoot = document.getElementById('game-root');
@@ -54,7 +78,8 @@ document.documentElement.style.setProperty('--native-dir', nativeDir);
 document.documentElement.style.setProperty('--foreign-dir', foreignDir);
 gameRoot.style.setProperty('--native-dir', nativeDir);
 gameRoot.style.setProperty('--foreign-dir', foreignDir);
-gameRoot.innerHTML = buildGameHTML(LANG);
+applyUiDirection(uiLang);
+gameRoot.innerHTML = buildGameHTML(LANG, uiLang);
 
 // --- Expose globals needed by inline onclick handlers ---
 window.currentStage = currentStage;
@@ -538,10 +563,13 @@ function renderStageGrid() {
   mb.textContent = UI.mixQuizStages.replace('{start}', pageStart + 1).replace('{end}', pageEnd);
   document.getElementById('abcBtn').style.display = currentPage === 0 ? '' : 'none';
   const sb = document.getElementById('sentenceBtn');
+  const rsb = document.getElementById('reverseSentenceBtn');
   if (SENTENCES[currentPage]) {
     sb.style.display = '';
     sb.textContent = UI.sentenceQuizStages.replace('{start}', pageStart + 1).replace('{end}', pageEnd);
-  } else { sb.style.display = 'none'; }
+    rsb.style.display = '';
+    rsb.textContent = UI.reverseSentenceQuizStages.replace('{start}', pageStart + 1).replace('{end}', pageEnd);
+  } else { sb.style.display = 'none'; rsb.style.display = 'none'; }
   document.querySelectorAll('.ad-container').forEach(el => {
     el.style.display = isPremium ? 'none' : '';
   });
@@ -594,6 +622,8 @@ window.startLearnGo = function() {
 function showLearnWord() {
   const w = stageWords[learnIndex];
   document.getElementById('wordForeign').textContent = w.foreign;
+  document.getElementById('wordPron').textContent = w.pron || '';
+  refreshPronToggle();
   document.getElementById('wordNative').textContent = '';
   document.getElementById('wordNative').classList.remove('visible');
   const icon = document.getElementById('wordIcon');
@@ -825,7 +855,8 @@ window.showDictionary = function() {
   stageWords.forEach(w => {
     const row = document.createElement('div');
     row.className = 'dict-row';
-    row.innerHTML = `<div class="dict-emoji">${w.em || ''}</div><div class="dict-words"><div class="dict-foreign">${w.foreign}</div><div class="dict-native">${w.native}</div></div>`;
+    const pronLine = pronHelpOn && w.pron ? `<div class="dict-pron">${w.pron}</div>` : '';
+    row.innerHTML = `<div class="dict-emoji">${w.em || ''}</div><div class="dict-words"><div class="dict-foreign">${w.foreign}</div>${pronLine}<div class="dict-native">${w.native}</div></div>`;
     const sp = document.createElement('button');
     sp.className = 'dict-speak';
     sp.textContent = '🔊';
@@ -833,16 +864,21 @@ window.showDictionary = function() {
     row.appendChild(sp);
     list.appendChild(row);
   });
+  refreshPronToggle();
   _showScreen('dictionary');
 };
 
 // --- Sentence Quiz ---
-window.startSentenceQuiz = function() {
+window.startSentenceQuiz = function(reverse) {
   const page = typeof currentPage !== 'undefined' ? currentPage : 0;
   if (!SENTENCES[page]) return;
+  sentenceReverse = !!reverse;
+  sentencePage = page;
   sentenceQuizData = [...SENTENCES[page]].sort(() => Math.random() - .5).slice(0, 10);
   sentenceIndex = 0;
   sentenceCorrect = 0;
+  document.getElementById('sentenceQuizTitle').textContent =
+    sentenceReverse ? UI.reverseSentenceQuizTitle : UI.sentenceQuizTitle;
   _showScreen('sentenceQuiz');
   showSentenceQuestion();
 };
@@ -851,14 +887,45 @@ function showSentenceQuestion() {
   sentenceAnswered = false;
   document.getElementById('sentenceCorrection').style.display = 'none';
   const s = sentenceQuizData[sentenceIndex];
-  document.getElementById('sentenceForeign').textContent = s.foreign;
+  const questionEl = document.getElementById('sentenceForeign');
+  questionEl.textContent = sentenceReverse ? s.native : s.foreign;
+  questionEl.style.direction = sentenceReverse ? nativeDir : foreignDir;
+  // Reverse mode mirrors the reverse word quiz: the emoji hints in the
+  // question only, never on the answer cards.
+  const emojiEl = document.getElementById('sentenceEmoji');
+  if (sentenceReverse && s.em) {
+    emojiEl.textContent = s.em;
+    emojiEl.style.display = '';
+  } else {
+    emojiEl.style.display = 'none';
+  }
+  document.getElementById('sentenceSpeakBtn').onclick = () =>
+    sentenceReverse ? sayNative(s.native) : sayWord(s.foreign);
   document.getElementById('sentenceCounter').textContent = `${sentenceIndex + 1} / ${sentenceQuizData.length}`;
   document.getElementById('sentenceProgress').style.width = `${((sentenceIndex + 1) / sentenceQuizData.length) * 100}%`;
   document.getElementById('sentenceScore').textContent = `✅ ${sentenceCorrect} / ${sentenceIndex}`;
 
   const cardBgs = ['#eff6ff', '#f0fdf4', '#fff7ed', '#fdf2f8'];
-  const correct = { native: s.native, em: s.em };
-  const options = [correct, ...s.wrong].sort(() => Math.random() - .5);
+  let options;
+  if (sentenceReverse) {
+    // Distractors are other sentences from the same page, in the foreign
+    // language and without emojis, so the child must read them.
+    const distractors = SENTENCES[sentencePage]
+      .filter((x) => x.foreign !== s.foreign)
+      .sort(() => Math.random() - .5)
+      .slice(0, 3)
+      .map((x) => ({ text: x.foreign, em: '' }));
+    options = [{ text: s.foreign, em: '' }, ...distractors].sort(() => Math.random() - .5);
+  } else {
+    // Distractors are other sentences from the same page.
+    const distractors = SENTENCES[sentencePage]
+      .filter((x) => x.native !== s.native)
+      .sort(() => Math.random() - .5)
+      .slice(0, 3)
+      .map((x) => ({ text: x.native, em: x.em }));
+    options = [{ text: s.native, em: s.em }, ...distractors].sort(() => Math.random() - .5);
+  }
+  const optionsDir = sentenceReverse ? foreignDir : nativeDir;
   const container = document.getElementById('sentenceOptions');
   container.innerHTML = '';
   container.className = 'sentence-options';
@@ -868,15 +935,16 @@ function showSentenceQuestion() {
   options.forEach((opt, idx) => {
     const card = document.createElement('div');
     card.className = 'quiz-card';
-    card.dir = nativeDir;
+    card.dir = optionsDir;
     card.style.background = cardBgs[idx % cardBgs.length];
-    card.innerHTML = `<div class="card-emoji">${opt.em || ''}</div><div class="card-text" style="font-size:1.4rem;direction:${nativeDir}">${opt.native}</div>`;
+    const emojiHtml = opt.em ? `<div class="card-emoji">${opt.em}</div>` : '';
+    card.innerHTML = `${emojiHtml}<div class="card-text" style="font-size:1.4rem;direction:${optionsDir}">${opt.text}</div>`;
     const sp = document.createElement('button');
     sp.className = 'card-speak';
     sp.textContent = '🔊';
-    sp.onclick = (e) => { e.stopPropagation(); sayNative(opt.native); };
+    sp.onclick = (e) => { e.stopPropagation(); sentenceReverse ? sayWord(opt.text) : sayNative(opt.text); };
     card.appendChild(sp);
-    card.onclick = () => pickSentenceAnswer(card, opt.native === s.native, s);
+    card.onclick = () => pickSentenceAnswer(card, opt.text === (sentenceReverse ? s.foreign : s.native), s);
     container.appendChild(card);
   });
 }
@@ -895,7 +963,7 @@ function pickSentenceAnswer(btn, isCorrect, sentence) {
     const cheer = CHEERS[Math.floor(Math.random() * CHEERS.length)];
     setTimeout(() => {
       const screen = document.getElementById('sentenceQuiz');
-      screen.querySelectorAll('.counter,.progress-bar,.score-display,.sentence-foreign,.speak-btn,.sentence-options,.sentence-correction').forEach(el => el.classList.add('quiz-dim'));
+      screen.querySelectorAll('.counter,.progress-bar,.score-display,.quiz-emoji,.sentence-foreign,.speak-btn,.sentence-options,.sentence-correction').forEach(el => el.classList.add('quiz-dim'));
       const overlay = document.createElement('div');
       overlay.className = 'spotlight-overlay';
       overlay.id = 'spotlightOverlay';
@@ -916,11 +984,11 @@ function pickSentenceAnswer(btn, isCorrect, sentence) {
     playWrong();
     document.querySelectorAll('.quiz-card').forEach(b => {
       const txt = b.querySelector('.card-text');
-      if (txt && txt.textContent === sentence.native) b.classList.add('show-correct');
+      if (txt && txt.textContent === (sentenceReverse ? sentence.foreign : sentence.native)) b.classList.add('show-correct');
     });
     setTimeout(() => {
       const screen = document.getElementById('sentenceQuiz');
-      screen.querySelectorAll('.counter,.progress-bar,.score-display,.sentence-foreign,.speak-btn,.sentence-options,.sentence-correction').forEach(el => el.classList.add('quiz-dim'));
+      screen.querySelectorAll('.counter,.progress-bar,.score-display,.quiz-emoji,.sentence-foreign,.speak-btn,.sentence-options,.sentence-correction').forEach(el => el.classList.add('quiz-dim'));
       const overlay = document.createElement('div');
       overlay.className = 'spotlight-overlay';
       overlay.id = 'spotlightOverlay';
