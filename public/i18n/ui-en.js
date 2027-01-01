@@ -62,6 +62,8 @@ export const UI_EN = {
   "lockMsg": "To unlock stage {next}, score at least 7 points on the quizzes in stage {prev}",
   "pointsLabel": "points",
   "wordsLabel": "words",
+  "secureLabel": "secure",
+  "myWords": "My words: {learned} learned · {secure} secure · {review} need review",
   "mixQuizStages": "🔀 Mixed quiz: stages {start}-{end}",
   "sentenceQuizStages": "📝 Sentence quiz: stages {start}-{end}",
   "reverseSentenceQuizStages": "🔄 Reverse sentence quiz: stages {start}-{end}",

@@ -61,6 +61,8 @@ export const UI_FR = {
   "lockMsg": "Pour déverrouiller l'étape {next}, marque au moins 7 points aux quiz de l'étape {prev}",
   "pointsLabel": "points",
   "wordsLabel": "mots",
+  "secureLabel": "sûrs",
+  "myWords": "Mes mots : {learned} appris · {secure} sûrs · {review} à revoir",
   "mixQuizStages": "🔀 Quiz mélangé : étapes {start}-{end}",
   "sentenceQuizStages": "📝 Quiz de phrases : étapes {start}-{end}",
   "reverseSentenceQuizStages": "🔄 Quiz de phrases inversé : étapes {start}-{end}",

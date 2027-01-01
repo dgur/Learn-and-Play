@@ -61,6 +61,8 @@ export const UI_HE = {
   "lockMsg": "כדי לפתוח שלב {next}, צריך לצבור לפחות 7 נקודות במבחנים של שלב {prev}",
   "pointsLabel": "נקודות",
   "wordsLabel": "מילים",
+  "secureLabel": "בטוחות",
+  "myWords": "המילים שלי: {learned} נלמדו · {secure} בטוחות · {review} צריכות חזרה",
   "mixQuizStages": "🔀 מִבְחָן מְעוֹרְבָּב: שלבים {start}-{end}",
   "sentenceQuizStages": "📝 מִבְחָן מִשְׁפָּטִים: שלבים {start}-{end}",
   "reverseSentenceQuizStages": "🔄 מִבְחָן מִשְׁפָּטִים הָפוּךְ: שלבים {start}-{end}",

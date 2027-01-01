@@ -28,6 +28,7 @@ export function buildGameHTML(lang, uiLang) {
     <div class="stat-badge points" id="totalScore">⭐ 0</div>
     <div class="stat-badge progress" id="progressBadge">📖 0/1000</div>
   </div>
+  <div class="my-words" id="myWordsSummary" style="display:none;text-align:center;font-size:.95rem;font-weight:700;color:var(--muted);margin:6px 0"></div>
   <div class="page-nav">
     <button class="page-arrow" id="prevPage" onclick="changePage(-1)">◀</button>
     <div class="page-dots" id="pageDots"></div>
