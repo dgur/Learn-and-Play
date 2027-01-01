@@ -10,10 +10,11 @@
 //   }},
 //   days: { 'YYYY-MM-DD': { newWords, reviews, correct, wrong, minutes } }
 // }
-// Status is derived: streak >= 3 correct in a row = secure; a mistake
-// resets the streak, dropping the word back to learning.
-
-export const SECURE_STREAK = 3;
+// Status is derived: one correct answer in the regular direction AND
+// one correct answer in the reverse direction (each since the last
+// mistake in that direction) = secure. A mistake resets that
+// direction's streak, dropping the word back to learning until it is
+// answered correctly in that direction again.
 
 export function emptyLearningState() {
   return { words: {}, days: {} };
@@ -116,7 +117,11 @@ export function addMinutes(state, minutes, date = todayKey()) {
 
 export function wordStatus(w) {
   if (!w || !w.seen) return 'new';
-  return w.streak >= SECURE_STREAK ? 'secure' : 'learning';
+  // Secure = correct once regular (fwd) and once reversed (rev), each
+  // since the last mistake in that direction (per-direction streak >= 1).
+  const fwdOk = !!(w.fwd && w.fwd.streak >= 1);
+  const revOk = !!(w.rev && w.rev.streak >= 1);
+  return fwdOk && revOk ? 'secure' : 'learning';
 }
 
 export function isSecure(state, id) {

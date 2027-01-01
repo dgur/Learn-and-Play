@@ -26,20 +26,32 @@ eq(s.days[D1].newWords, 2, 'newWords counted once per word');
 eq(wordStatus(s.words.dog), 'learning', 'seen but untested = learning');
 eq(wordStatus(s.words.nope), 'new', 'unseen = new');
 
-// Status transitions: 3 correct in a row = secure, mistake drops back.
+// Status transitions: 1 correct regular + 1 correct reversed = secure.
+// Repeated correct answers in one direction alone never secure a word,
+// and a mistake drops it back until that direction is correct again.
 s = emptyLearningState();
 recordAnswer(s, 'dog', true, 'fwd', D1);
 recordAnswer(s, 'dog', true, 'fwd', D1);
-eq(wordStatus(s.words.dog), 'learning', '2 in a row not yet secure');
+recordAnswer(s, 'dog', true, 'fwd', D1);
+eq(wordStatus(s.words.dog), 'learning', 'fwd only, however often, not secure');
 recordAnswer(s, 'dog', true, 'rev', D1);
-eq(wordStatus(s.words.dog), 'secure', '3 in a row = secure');
-eq(s.words.dog.fwd.correct, 2, 'direction fwd tracked');
+eq(wordStatus(s.words.dog), 'secure', 'once fwd + once rev = secure');
+eq(s.words.dog.fwd.correct, 3, 'direction fwd tracked');
 eq(s.words.dog.rev.correct, 1, 'direction rev tracked');
 recordAnswer(s, 'dog', false, 'fwd', D2);
-eq(wordStatus(s.words.dog), 'learning', 'mistake drops back to learning');
+eq(wordStatus(s.words.dog), 'learning', 'fwd mistake drops back to learning');
 eq(s.words.dog.streak, 0, 'streak reset');
+recordAnswer(s, 'dog', true, 'rev', D2);
+eq(wordStatus(s.words.dog), 'learning', 'rev correct alone does not re-secure after fwd mistake');
+recordAnswer(s, 'dog', true, 'fwd', D2);
+eq(wordStatus(s.words.dog), 'secure', 'fwd correct again re-secures');
+// Reverse-first order secures too.
+recordAnswer(s, 'cat', true, 'rev', D1);
+eq(wordStatus(s.words.cat), 'learning', 'rev only not secure');
+recordAnswer(s, 'cat', true, 'fwd', D1);
+eq(wordStatus(s.words.cat), 'secure', 'rev then fwd = secure');
 eq(s.words.dog.last, D2, 'last date updated');
-eq(s.days[D1], { newWords: 1, reviews: 3, correct: 3, wrong: 0, minutes: 0 }, 'day 1 counters');
+eq(s.days[D1], { newWords: 2, reviews: 6, correct: 6, wrong: 0, minutes: 0 }, 'day 1 counters');
 eq(s.days[D2].wrong, 1, 'day 2 wrong counter');
 
 // Daily minutes.
@@ -48,17 +60,18 @@ eq(s.days[D1].minutes, 7, 'minutes accumulate');
 
 // Answer without a word id still counts daily (sentence quiz fallback).
 recordAnswer(s, null, true, 'fwd', D2);
-eq(s.days[D2].reviews, 2, 'id-less answer counts daily');
+eq(s.days[D2].reviews, 4, 'id-less answer counts daily');
 
 // countDaily=false: per-word only (sentence with several matched words).
 const before = { ...s.days[D2] };
 recordAnswer(s, 'cat', true, 'fwd', D2, false);
 eq(s.days[D2].reviews, before.reviews, 'countDaily=false skips daily review');
-eq(s.words.cat.correct, 1, 'countDaily=false still records word');
+eq(s.words.cat.correct, 3, 'countDaily=false still records word');
 
 // Summary + secure count.
 s = emptyLearningState();
-for (let i = 0; i < 3; i++) recordAnswer(s, 'a', true, 'fwd', D1);
+recordAnswer(s, 'a', true, 'fwd', D1);
+recordAnswer(s, 'a', true, 'rev', D1);
 recordExposure(s, 'b', D1);
 recordAnswer(s, 'c', false, 'fwd', D1);
 eq(summarize(s, 1020), { learned: 3, secure: 1, needsReview: 2, total: 1020 }, 'summary');
@@ -81,6 +94,10 @@ check(m.words.cat && m.words.bird, 'merge keeps words from both sides');
 eq(m.days[D1].minutes, 9, 'merge minutes max');
 eq(m.days[D1].reviews, 2, 'merge reviews max, not sum');
 eq(mergeLearningStates(m, x), m, 'merge is idempotent / never decreases');
+// Secure can be completed across devices: fwd correct on one, rev on other.
+const p = emptyLearningState(); recordAnswer(p, 'dog', true, 'fwd', D1);
+const q = emptyLearningState(); recordAnswer(q, 'dog', true, 'rev', D1);
+eq(wordStatus(mergeLearningStates(p, q).words.dog), 'secure', 'merge completes fwd+rev secure');
 
 // Old/garbage data loads without throwing or losing shape.
 eq(normalizeLearningState(null), emptyLearningState(), 'null -> empty');
