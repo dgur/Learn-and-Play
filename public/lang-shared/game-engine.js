@@ -4,6 +4,9 @@ import {
   normalizeLearningState, recordExposure, recordAnswer, addMinutes,
   secureCount, summarize, mergeLearningStates,
 } from './learning-state.js';
+import {
+  isTileWord, createTileRound, tapTile, deleteLast, hintTileId, isClean,
+} from './letter-tiles.js';
 
 export function initGame(LANG) {
 
@@ -64,7 +67,7 @@ function refreshPronToggle() {
   const label = `🗣️ ${UI.pronHelp}: ${pronHelpOn ? '✓' : '✗'}`;
   const el = document.getElementById('pronToggle');
   if (el) { el.textContent = label; el.setAttribute('aria-pressed', String(pronHelpOn)); }
-  for (const id of ['wordPron', 'quizPron', 'sentencePron']) {
+  for (const id of ['wordPron', 'quizPron', 'sentencePron', 'tilesPron']) {
     const pron = document.getElementById(id);
     if (pron) pron.style.display = pronHelpOn && pron.textContent ? '' : 'none';
   }
@@ -1146,6 +1149,150 @@ function showSentenceResults() {
   document.getElementById('sentenceResultMsg').textContent = msg;
   _showScreen('sentenceResults');
   if (pct >= .8) bigConfetti();
+}
+
+// --- Letter Tiles (build the word) ---
+// Writing ladder step 2: picture + source word on top, empty slots,
+// shuffled letter tiles below. Production direction, so results record
+// as 'rev' in learning state; a build counts correct only when clean
+// (no wrong taps, no hint).
+let tilesWords = [], tilesIndex = 0, tilesClean = 0, tilesRound = null;
+
+window.startLetterTiles = function() {
+  if (!isStageFree(currentStage)) { _showScreen('paywall'); return; }
+  tilesWords = stageWords
+    .filter(w => isTileWord(w.foreign, LANG.code))
+    .sort(() => Math.random() - .5);
+  if (!tilesWords.length) return;
+  tilesIndex = 0; tilesClean = 0;
+  _showScreen('letterTiles');
+  showTilesWord();
+  if (window._trackEvent) window._trackEvent('letter_tiles_start', { stage: currentStage + 1 });
+};
+
+function showTilesWord() {
+  const w = tilesWords[tilesIndex];
+  tilesRound = createTileRound(w.foreign, LANG.code);
+  document.getElementById('tilesCorrection').style.display = 'none';
+  document.getElementById('tilesEmoji').textContent = w.em || '';
+  const nativeEl = document.getElementById('tilesNative');
+  nativeEl.textContent = w.native;
+  nativeEl.style.direction = nativeDir;
+  // Respelling of the target word in the learner's script, under the
+  // source word; it helps say it without giving away the spelling.
+  document.getElementById('tilesPron').textContent = w.pron || '';
+  refreshPronToggle();
+  document.getElementById('tilesSpeakBtn').onclick = () => sayNative(w.native);
+  document.getElementById('tilesCounter').textContent = `${tilesIndex + 1} / ${tilesWords.length}`;
+  document.getElementById('tilesProgress').style.width = `${((tilesIndex + 1) / tilesWords.length) * 100}%`;
+  document.getElementById('tilesScore').textContent = `✅ ${tilesClean} / ${tilesIndex}`;
+  renderTiles();
+}
+
+function renderTiles() {
+  const slots = document.getElementById('tileSlots');
+  slots.style.direction = foreignDir;
+  slots.innerHTML = '';
+  tilesRound.letters.forEach((_, i) => {
+    const slot = document.createElement('div');
+    const tileId = tilesRound.placed[i];
+    slot.className = 'tile-slot' + (tileId !== undefined ? ' filled' : '') +
+      (tilesRound.done ? ' done' : '');
+    slot.textContent = tileId !== undefined
+      ? tilesRound.tiles.find(t => t.id === tileId).letter : '';
+    slots.appendChild(slot);
+  });
+  const tray = document.getElementById('tileTray');
+  tray.style.direction = foreignDir;
+  tray.innerHTML = '';
+  tilesRound.tiles.forEach(tile => {
+    const btn = document.createElement('button');
+    btn.className = 'tile-btn' + (tilesRound.placed.includes(tile.id) ? ' used' : '');
+    btn.dataset.tile = tile.id;
+    btn.textContent = tile.letter;
+    btn.onclick = () => tilesTap(tile.id);
+    tray.appendChild(btn);
+  });
+}
+
+function tilesTap(tileId) {
+  const res = tapTile(tilesRound, tileId);
+  if (!res) return;
+  if (!res.correct) {
+    playWrong();
+    const btn = document.querySelector(`#tileTray .tile-btn[data-tile="${tileId}"]`);
+    if (btn) {
+      btn.classList.add('wrong');
+      setTimeout(() => btn.classList.remove('wrong'), 400);
+    }
+    return;
+  }
+  playClick();
+  renderTiles();
+  if (res.done) finishTilesWord();
+}
+
+window.tilesDelete = function() {
+  if (deleteLast(tilesRound) !== null) { playClick(); renderTiles(); }
+};
+
+window.tilesHint = function() {
+  const tileId = hintTileId(tilesRound);
+  if (tileId === null) return;
+  playClick();
+  if (tilesRound.placed.length === 0) {
+    // First-letter hint: fill it in.
+    tapTile(tilesRound, tileId);
+    renderTiles();
+    if (tilesRound.done) finishTilesWord();
+  } else {
+    const btn = document.querySelector(`#tileTray .tile-btn[data-tile="${tileId}"]`);
+    if (btn) {
+      btn.classList.add('hint');
+      setTimeout(() => btn.classList.remove('hint'), 1200);
+    }
+  }
+};
+
+function finishTilesWord() {
+  const w = tilesWords[tilesIndex];
+  const clean = isClean(tilesRound);
+  if (clean) tilesClean++;
+  learnAnswer(w, clean, 'rev');
+  renderTiles();
+  playCorrect();
+  bigConfetti();
+  const cheer = CHEERS[Math.floor(Math.random() * CHEERS.length)];
+  const cor = document.getElementById('tilesCorrection');
+  cor.style.display = '';
+  cor.innerHTML = `<div style="font-size:1.2rem;font-weight:800;color:var(--success)">${cheer}</div>` +
+    `<div>${w.em || ''} <span style="direction:${foreignDir};font-weight:900;color:var(--primary)">${w.foreign}</span></div>` +
+    pronLine(w.pron) +
+    `<div style="direction:${nativeDir}">${w.native}</div>`;
+  document.getElementById('tilesScore').textContent = `✅ ${tilesClean} / ${tilesIndex + 1}`;
+  sayWord(w.foreign);
+  setTimeout(() => sayNative(w.native), 1200);
+  setTimeout(() => {
+    if (!document.getElementById('letterTiles').classList.contains('active')) return;
+    if (tilesIndex < tilesWords.length - 1) { tilesIndex++; showTilesWord(); }
+    else showTilesResults();
+  }, 2800);
+}
+
+function showTilesResults() {
+  const pct = tilesClean / tilesWords.length;
+  let stars, msg;
+  if (pct === 1) { stars = '⭐⭐⭐'; msg = UI.resultPerfect; }
+  else if (pct >= .8) { stars = '⭐⭐'; msg = UI.resultGreat; }
+  else if (pct >= .5) { stars = '⭐'; msg = UI.resultOk; }
+  else { stars = ''; msg = UI.resultRetry; }
+  document.getElementById('tilesResultStars').textContent = stars;
+  document.getElementById('tilesResultScore').textContent = `${tilesClean} / ${tilesWords.length}`;
+  document.getElementById('tilesResultScore').style.color = pct >= .8 ? 'var(--success)' : pct >= .5 ? 'var(--primary)' : 'var(--danger)';
+  document.getElementById('tilesResultMsg').textContent = msg;
+  _showScreen('tilesResults');
+  if (pct >= .8) bigConfetti();
+  if (window._trackEvent) window._trackEvent('letter_tiles_complete', { stage: currentStage + 1, score: tilesClean });
 }
 
 // --- Touch ---

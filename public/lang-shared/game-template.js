@@ -152,6 +152,9 @@ export function buildGameHTML(lang, uiLang) {
     <button class="btn btn-purple" onclick="startQuiz(true)">${lang.quizReverseLabel} <span id="scoreRev" style="opacity:.8"></span></button>
   </div>
   <div class="btn-row">
+    <button class="btn btn-primary" style="background:#0ea5e9" onclick="startLetterTiles()">${ui.letterTilesBtn}</button>
+  </div>
+  <div class="btn-row">
     <button class="btn btn-primary" style="background:#f97316" onclick="showDictionary()">${ui.dictionary}</button>
   </div>
   <div class="btn-row">
@@ -197,6 +200,41 @@ export function buildGameHTML(lang, uiLang) {
   <button class="speak-btn" id="quizSpeak" onclick="isReverse?sayNative(document.getElementById('quizWord').textContent):sayWord(document.getElementById('quizWord').textContent)">🔊</button>
   <div class="quiz-options" id="quizOptions"></div>
   <div class="correction" id="correction" style="display:none"></div>
+</div>
+
+<!-- LETTER TILES SCREEN -->
+<div id="letterTiles" class="screen">
+  <button class="back-btn" onclick="startLearn(currentStage)">${ui.backToMenu}</button>
+  <h2 id="tilesTitle" style="margin-bottom:4px">${ui.letterTilesTitle}</h2>
+  <div class="counter" id="tilesCounter">1 / 10</div>
+  <div class="progress-bar"><div class="fill" id="tilesProgress"></div></div>
+  <div class="score-display" id="tilesScore">✅ 0 / 0</div>
+  <div id="tilesEmoji" class="quiz-emoji"></div>
+  <div class="quiz-word" id="tilesNative"></div>
+  <div class="word-pron" id="tilesPron"></div>
+  <div class="tiles-instruction">${ui.letterTilesInstruction}</div>
+  <div class="tile-slots" id="tileSlots"></div>
+  <div class="tile-tray" id="tileTray"></div>
+  <div class="btn-row">
+    <button class="btn btn-primary" id="tilesDeleteBtn" onclick="tilesDelete()" style="background:#94a3b8">${ui.letterTilesDelete}</button>
+    <button class="btn btn-primary" id="tilesHintBtn" onclick="tilesHint()" style="background:#f59e0b">${ui.letterTilesHint}</button>
+    <button class="speak-btn" id="tilesSpeakBtn">🔊</button>
+  </div>
+  <div class="correction" id="tilesCorrection" style="display:none"></div>
+</div>
+
+<!-- LETTER TILES RESULTS SCREEN -->
+<div id="tilesResults" class="screen">
+  <h1>${ui.letterTilesResultsTitle}</h1>
+  <div class="stars" id="tilesResultStars"></div>
+  <div class="result-score" id="tilesResultScore"></div>
+  <div class="result-msg" id="tilesResultMsg"></div>
+  <div class="btn-row">
+    <button class="btn btn-primary" onclick="startLearn(currentStage)">${ui.stageMenuBtn}</button>
+  </div>
+  <div style="margin-top:12px">
+    <button class="btn btn-primary" style="background:#64748b" onclick="goHome()">${ui.homeBtn}</button>
+  </div>
 </div>
 
 <!-- RESULTS SCREEN -->

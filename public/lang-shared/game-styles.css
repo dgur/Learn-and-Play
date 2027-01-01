@@ -233,3 +233,17 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 .pron-setting .pron-toggle{align-self:center}
 .pron-explain{font-size:.8rem;color:var(--muted);text-align:center;max-width:320px}
 .card-pron{font-size:.95rem;color:#94a3b8;direction:var(--native-dir);margin-top:2px}
+
+/* Letter tiles: build the word. Slots/tray direction is set inline to
+   the target language direction, so Hebrew builds right-to-left. */
+.tiles-instruction{color:var(--muted);font-weight:700;margin:2px 0 10px;text-align:center}
+.tile-slots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 18px;min-height:56px}
+.tile-slot{width:46px;height:56px;border:3px dashed #cbd5e1;border-radius:12px;background:var(--card);display:flex;align-items:center;justify-content:center;font-size:1.7rem;font-weight:900;color:var(--primary)}
+.tile-slot.filled{border-style:solid;border-color:var(--primary);background:#eff6ff;animation:pop .2s ease}
+.tile-slot.done{border-color:var(--success);background:#d1fae5;color:#15803d}
+.tile-tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
+.tile-btn{min-width:54px;height:60px;padding:0 10px;border:3px solid #e2e8f0;border-radius:14px;background:var(--card);box-shadow:var(--shadow);font-size:1.8rem;font-weight:900;color:var(--text);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s,opacity .12s}
+.tile-btn:active{transform:scale(.93)}
+.tile-btn.used{opacity:.18;pointer-events:none}
+.tile-btn.wrong{border-color:var(--danger);background:#fee2e2;animation:shake .3s ease}
+.tile-btn.hint{border-color:#f59e0b;background:#fef3c7;animation:pop .3s ease}
