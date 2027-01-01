@@ -78,6 +78,7 @@ export function buildLang(nativeCode, targetCode) {
     shareText: ui.shareTextPattern.replace('{lang}', targetName),
     shareTitle: `${ui.learnVerb} ${targetName}`,
     words: CONCEPTS.map((c, i) => ({
+      id: c.id,
       foreign: c.t[targetCode],
       native: c.t[nativeCode],
       em: c.em,
