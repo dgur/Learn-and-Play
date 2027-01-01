@@ -4,7 +4,7 @@
   "description": "Educational games for kids - Learn & Play",
   "private": true,
   "scripts": {
-    "test": "node tests/validate-lang-data.mjs && node tests/learning-state.mjs",
+    "test": "node tests/validate-lang-data.mjs && node tests/learning-state.mjs && node tests/parent-report.mjs",
     "start": "python3 -m http.server 8000 --directory public"
   }
 }
