@@ -21,6 +21,7 @@ export const UI_HE = {
   "homeBtn": "🏠 חזרה",
   "tapForTranslation": "👆 לחץ לתרגום",
   "pronHelp": "עזרת הגייה",
+  "pronHelpExplain": "מציג איך הוגים כל מילה באותיות שאתה קורא, בכל המשחקים",
   "prevWord": "⬅️ הקודם",
   "nextWord": "הבא ➡️",
   "finishWord": "סיום ✅",

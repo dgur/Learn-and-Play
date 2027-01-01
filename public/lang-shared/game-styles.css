@@ -228,3 +228,8 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 .sentence-opt.disabled{cursor:default;opacity:.7}
 .sentence-opt.show-correct{border-color:var(--success);background:#d1fae5}
 .sentence-options{display:flex;flex-direction:column;gap:10px;width:100%}
+
+.pron-setting{display:flex;flex-direction:column;align-items:center;gap:2px;margin:8px 0}
+.pron-setting .pron-toggle{align-self:center}
+.pron-explain{font-size:.8rem;color:var(--muted);text-align:center;max-width:320px}
+.card-pron{font-size:.95rem;color:#94a3b8;direction:var(--native-dir);margin-top:2px}

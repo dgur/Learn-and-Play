@@ -21,6 +21,7 @@ export const UI_FR = {
   "homeBtn": "🏠 Accueil",
   "tapForTranslation": "👆 Touche pour la traduction",
   "pronHelp": "Aide à la prononciation",
+  "pronHelpExplain": "Montre comment prononcer chaque mot avec des lettres que tu sais lire, dans tous les jeux",
   "prevWord": "⬅️ Précédent",
   "nextWord": "Suivant ➡️",
   "finishWord": "Terminé ✅",

@@ -88,8 +88,10 @@ check(buildGameHTML(buildLang('en', 'he'), 'he').includes(UI_HE.reverseSentenceB
   'Hebrew UI inside the Hebrew game');
 check(buildGameHTML(buildLang('he', 'en'), 'en').includes(UI_EN.reverseSentenceBtn),
   'English UI inside the English game');
-check(buildGameHTML(buildLang('he', 'en'), 'he').includes('lang-picker'),
-  'language picker is rendered in the game');
+check(!buildGameHTML(buildLang('he', 'en'), 'he').includes('lang-picker'),
+  'flag picker is not rendered in game screens (main screen only)');
+check(buildGameHTML(buildLang('he', 'en'), 'he').includes('pronToggle'),
+  'pronunciation toggle is on the language landing screen');
 
 // --- Generic concept dictionary ---
 const codes = LANGUAGES.map((l) => l.code);

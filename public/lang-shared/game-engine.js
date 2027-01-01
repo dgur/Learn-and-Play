@@ -50,18 +50,24 @@ let sentenceQuizData = [], sentenceIndex = 0, sentenceCorrect = 0, sentenceAnswe
 let sentenceReverse = false, sentencePage = 0;
 let abcQuizLetters = [], abcQuizIndex = 0, abcQuizCorrect = 0, abcQuizAnswered = false;
 let abcQuizCurrentSound = '';
-// Pronunciation help: respelling under the foreign word in learn/dictionary
-// screens only (never in quizzes), on by default, toggle persisted.
+// Pronunciation help: respelling under the foreign word everywhere it
+// appears (learn, dictionary, word and sentence quizzes, alphabet),
+// controlled by the single toggle on the language landing screen,
+// on by default, persisted.
 let pronHelpOn = true;
 try { pronHelpOn = localStorage.getItem('lp_pron_help') !== '0'; } catch {}
 function refreshPronToggle() {
   const label = `🗣️ ${UI.pronHelp}: ${pronHelpOn ? '✓' : '✗'}`;
-  for (const id of ['pronToggle', 'pronToggleDict']) {
-    const el = document.getElementById(id);
-    if (el) el.textContent = label;
+  const el = document.getElementById('pronToggle');
+  if (el) { el.textContent = label; el.setAttribute('aria-pressed', String(pronHelpOn)); }
+  for (const id of ['wordPron', 'quizPron', 'sentencePron']) {
+    const pron = document.getElementById(id);
+    if (pron) pron.style.display = pronHelpOn && pron.textContent ? '' : 'none';
   }
-  const pron = document.getElementById('wordPron');
-  if (pron) pron.style.display = pronHelpOn && pron.textContent ? '' : 'none';
+}
+// Small respelling line for answer cards, empty when the toggle is off.
+function pronLine(pron) {
+  return pronHelpOn && pron ? `<div class="card-pron">${pron}</div>` : '';
 }
 window.togglePronHelp = function() {
   pronHelpOn = !pronHelpOn;
@@ -69,6 +75,10 @@ window.togglePronHelp = function() {
   refreshPronToggle();
   if (document.getElementById('dictionary')?.classList.contains('active')) {
     window.showDictionary();
+  }
+  if (document.getElementById('alphabet')?.classList.contains('active')) {
+    document.getElementById('letterGrid').innerHTML = '';
+    buildAlphabetGrid();
   }
 };
 
@@ -350,7 +360,8 @@ function buildAlphabetGrid() {
     const card = document.createElement('div');
     card.className = 'letter-card';
     card.style.background = LETTER_BGS[i] || LETTER_BGS[0];
-    card.innerHTML = `<div class="letter-big" style="color:${color}">${l.upper}</div><div class="letter-small">${l.lower}</div><div class="letter-native">${l.native}</div><div class="letter-emoji">${l.em}</div><div class="letter-word">${l.word}</div><div class="letter-native">${l.wordNative}</div>`;
+    const exPron = WORDS.find(w => w.foreign === l.word)?.pron || '';
+    card.innerHTML = `<div class="letter-big" style="color:${color}">${l.upper}</div><div class="letter-small">${l.lower}</div><div class="letter-native">${l.native}</div><div class="letter-emoji">${l.em}</div><div class="letter-word">${l.word}</div>${pronLine(exPron)}<div class="letter-native">${l.wordNative}</div>`;
     card.onclick = () => {
       document.querySelectorAll('.letter-card').forEach(c => c.classList.remove('active-letter'));
       card.classList.add('active-letter');
@@ -369,7 +380,8 @@ window.showAbcDictionary = function() {
   ALPHABET.forEach(l => {
     const row = document.createElement('div');
     row.className = 'dict-row';
-    row.innerHTML = `<div class="dict-emoji">${l.em}</div><div class="dict-words"><div class="dict-foreign" style="font-size:1.8rem">${l.upper} ${l.lower}</div><div class="dict-native">${l.native} — ${l.word} (${l.wordNative})</div></div>`;
+    const exPron = WORDS.find(w => w.foreign === l.word)?.pron || '';
+    row.innerHTML = `<div class="dict-emoji">${l.em}</div><div class="dict-words"><div class="dict-foreign" style="font-size:1.8rem">${l.upper} ${l.lower}</div>${pronHelpOn && exPron ? `<div class="dict-pron">${exPron}</div>` : ''}<div class="dict-native">${l.native} — ${l.word} (${l.wordNative})</div></div>`;
     const sp = document.createElement('button');
     sp.className = 'dict-speak';
     sp.textContent = '🔊';
@@ -689,6 +701,8 @@ function showQuizQuestion() {
   const qEl = document.getElementById('quizWord');
   qEl.textContent = isReverse ? w.native : w.foreign;
   qEl.style.direction = isReverse ? nativeDir : foreignDir;
+  document.getElementById('quizPron').textContent = isReverse ? '' : (w.pron || '');
+  refreshPronToggle();
   const emojiEl = document.getElementById('quizEmoji');
   if (isReverse && w.em) {
     emojiEl.textContent = w.em;
@@ -715,7 +729,7 @@ function showQuizQuestion() {
     const dir = isReverse ? foreignDir : nativeDir;
     card.dir = dir;
     const emojiHtml = isReverse ? '' : `<div class="card-emoji">${opt.em || ''}</div>`;
-    card.innerHTML = `${emojiHtml}<div class="card-text" style="direction:${dir}">${text}</div>`;
+    card.innerHTML = `${emojiHtml}<div class="card-text" style="direction:${dir}">${text}</div>${isReverse ? pronLine(opt.pron) : ''}`;
     const sp = document.createElement('button');
     sp.className = 'card-speak';
     sp.textContent = '🔊';
@@ -750,7 +764,7 @@ function pickAnswer(btn, isCorrect, word) {
       const spot = document.createElement('div');
       spot.className = 'spotlight-card';
       spot.id = 'spotlightCard';
-      spot.innerHTML = `<div style="font-size:1.4rem;font-weight:800;color:var(--success);margin-bottom:8px">${cheer}</div><div class="card-emoji">${word.em || ''}</div><div class="card-foreign">${word.foreign}</div><div class="card-native">${word.native}</div>`;
+      spot.innerHTML = `<div style="font-size:1.4rem;font-weight:800;color:var(--success);margin-bottom:8px">${cheer}</div><div class="card-emoji">${word.em || ''}</div><div class="card-foreign">${word.foreign}</div>${pronLine(word.pron)}<div class="card-native">${word.native}</div>`;
       document.body.appendChild(spot);
       bigConfetti();
       sayNative(cheer.replace('!', ''));
@@ -776,7 +790,7 @@ function pickAnswer(btn, isCorrect, word) {
       const spot = document.createElement('div');
       spot.className = 'spotlight-card';
       spot.id = 'spotlightCard';
-      spot.innerHTML = `<div class="card-emoji">${word.em || ''}</div><div class="card-foreign">${word.foreign}</div><div class="card-native">${word.native}</div>`;
+      spot.innerHTML = `<div class="card-emoji">${word.em || ''}</div><div class="card-foreign">${word.foreign}</div>${pronLine(word.pron)}<div class="card-native">${word.native}</div>`;
       document.body.appendChild(spot);
       sayWord(word.foreign);
       setTimeout(() => sayNative(word.native), 1200);
@@ -855,8 +869,8 @@ window.showDictionary = function() {
   stageWords.forEach(w => {
     const row = document.createElement('div');
     row.className = 'dict-row';
-    const pronLine = pronHelpOn && w.pron ? `<div class="dict-pron">${w.pron}</div>` : '';
-    row.innerHTML = `<div class="dict-emoji">${w.em || ''}</div><div class="dict-words"><div class="dict-foreign">${w.foreign}</div>${pronLine}<div class="dict-native">${w.native}</div></div>`;
+    const dictPron = pronHelpOn && w.pron ? `<div class="dict-pron">${w.pron}</div>` : '';
+    row.innerHTML = `<div class="dict-emoji">${w.em || ''}</div><div class="dict-words"><div class="dict-foreign">${w.foreign}</div>${dictPron}<div class="dict-native">${w.native}</div></div>`;
     const sp = document.createElement('button');
     sp.className = 'dict-speak';
     sp.textContent = '🔊';
@@ -890,6 +904,8 @@ function showSentenceQuestion() {
   const questionEl = document.getElementById('sentenceForeign');
   questionEl.textContent = sentenceReverse ? s.native : s.foreign;
   questionEl.style.direction = sentenceReverse ? nativeDir : foreignDir;
+  document.getElementById('sentencePron').textContent = sentenceReverse ? '' : (s.pron || '');
+  refreshPronToggle();
   // Reverse mode mirrors the reverse word quiz: the emoji hints in the
   // question only, never on the answer cards.
   const emojiEl = document.getElementById('sentenceEmoji');
@@ -914,8 +930,8 @@ function showSentenceQuestion() {
       .filter((x) => x.foreign !== s.foreign)
       .sort(() => Math.random() - .5)
       .slice(0, 3)
-      .map((x) => ({ text: x.foreign, em: '' }));
-    options = [{ text: s.foreign, em: '' }, ...distractors].sort(() => Math.random() - .5);
+      .map((x) => ({ text: x.foreign, em: '', pron: x.pron }));
+    options = [{ text: s.foreign, em: '', pron: s.pron }, ...distractors].sort(() => Math.random() - .5);
   } else {
     // Distractors are other sentences from the same page.
     const distractors = SENTENCES[sentencePage]
@@ -938,7 +954,7 @@ function showSentenceQuestion() {
     card.dir = optionsDir;
     card.style.background = cardBgs[idx % cardBgs.length];
     const emojiHtml = opt.em ? `<div class="card-emoji">${opt.em}</div>` : '';
-    card.innerHTML = `${emojiHtml}<div class="card-text" style="font-size:1.4rem;direction:${optionsDir}">${opt.text}</div>`;
+    card.innerHTML = `${emojiHtml}<div class="card-text" style="font-size:1.4rem;direction:${optionsDir}">${opt.text}</div>${sentenceReverse ? pronLine(opt.pron) : ''}`;
     const sp = document.createElement('button');
     sp.className = 'card-speak';
     sp.textContent = '🔊';
@@ -972,7 +988,7 @@ function pickSentenceAnswer(btn, isCorrect, sentence) {
       const spot = document.createElement('div');
       spot.className = 'spotlight-card';
       spot.id = 'spotlightCard';
-      spot.innerHTML = `<div style="font-size:1.4rem;font-weight:800;color:var(--success);margin-bottom:8px">${cheer}</div><div class="card-emoji">${sentence.em || ''}</div><div class="card-foreign">${sentence.foreign}</div><div class="card-native">${sentence.native}</div>`;
+      spot.innerHTML = `<div style="font-size:1.4rem;font-weight:800;color:var(--success);margin-bottom:8px">${cheer}</div><div class="card-emoji">${sentence.em || ''}</div><div class="card-foreign">${sentence.foreign}</div>${pronLine(sentence.pron)}<div class="card-native">${sentence.native}</div>`;
       document.body.appendChild(spot);
       bigConfetti();
       sayNative(cheer.replace('!', ''));
@@ -996,7 +1012,7 @@ function pickSentenceAnswer(btn, isCorrect, sentence) {
       const spot = document.createElement('div');
       spot.className = 'spotlight-card';
       spot.id = 'spotlightCard';
-      spot.innerHTML = `<div class="card-emoji">${sentence.em || ''}</div><div class="card-foreign">${sentence.foreign}</div><div class="card-native">${sentence.native}</div>`;
+      spot.innerHTML = `<div class="card-emoji">${sentence.em || ''}</div><div class="card-foreign">${sentence.foreign}</div>${pronLine(sentence.pron)}<div class="card-native">${sentence.native}</div>`;
       document.body.appendChild(spot);
       sayWord(sentence.foreign);
       setTimeout(() => sayNative(sentence.native), 1200);
@@ -1036,6 +1052,7 @@ document.addEventListener('touchmove', e => {
 }, { passive: true });
 
 // --- Init ---
+refreshPronToggle();
 renderStageGrid();
 
 // --- Firebase ---

@@ -20,6 +20,10 @@ export function buildGameHTML(lang, uiLang) {
   <a href="/" class="home-link">${ui.moreGames}</a>
   <h1>${lang.homeTitle}</h1>
   <h2>${lang.homeSubtitle}</h2>
+  <div class="pron-setting">
+    <button class="pron-toggle" id="pronToggle" onclick="togglePronHelp()" aria-pressed="true"></button>
+    <div class="pron-explain">${ui.pronHelpExplain}</div>
+  </div>
   <div class="home-stats">
     <div class="stat-badge points" id="totalScore">⭐ 0</div>
     <div class="stat-badge progress" id="progressBadge">📖 0/1000</div>
@@ -111,7 +115,6 @@ export function buildGameHTML(lang, uiLang) {
   <button class="back-btn" onclick="startLearn(currentStage)">${ui.backToMenu}</button>
   <div class="counter" id="learnCounter">1 / 10</div>
   <div class="progress-bar"><div class="fill" id="learnProgress"></div></div>
-  <button class="pron-toggle" id="pronToggle" onclick="togglePronHelp()"></button>
   <div class="word-card" id="wordCard" ontouchend="revealTranslation()" onclick="revealTranslation()">
     <div class="word-foreign" id="wordForeign"></div>
     <div class="word-pron" id="wordPron"></div>
@@ -130,7 +133,6 @@ export function buildGameHTML(lang, uiLang) {
 <div id="dictionary" class="screen">
   <button class="back-btn" onclick="startLearn(currentStage)">${ui.backToMenu}</button>
   <h1 id="dictTitle">${ui.dictTitle}</h1>
-  <button class="pron-toggle" id="pronToggleDict" onclick="togglePronHelp()"></button>
   <div class="dict-list" id="dictList"></div>
 </div>
 
@@ -165,6 +167,7 @@ export function buildGameHTML(lang, uiLang) {
   <div class="score-display" id="sentenceScore">✅ 0 / 0</div>
   <div id="sentenceEmoji" class="quiz-emoji" style="display:none"></div>
   <div class="sentence-foreign" id="sentenceForeign"></div>
+  <div class="word-pron" id="sentencePron"></div>
   <button class="speak-btn" id="sentenceSpeakBtn">🔊</button>
   <div class="sentence-options" id="sentenceOptions"></div>
   <div class="correction" id="sentenceCorrection" style="display:none"></div>
@@ -189,6 +192,7 @@ export function buildGameHTML(lang, uiLang) {
   <div class="score-display" id="quizScore">✅ 0 / 0</div>
   <div id="quizEmoji" class="quiz-emoji" style="display:none"></div>
   <div class="quiz-word" id="quizWord"></div>
+  <div class="word-pron" id="quizPron"></div>
   <button class="speak-btn" id="quizSpeak" onclick="isReverse?sayNative(document.getElementById('quizWord').textContent):sayWord(document.getElementById('quizWord').textContent)">🔊</button>
   <div class="quiz-options" id="quizOptions"></div>
   <div class="correction" id="correction" style="display:none"></div>

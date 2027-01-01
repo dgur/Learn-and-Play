@@ -22,6 +22,7 @@ export const UI_EN = {
   "homeBtn": "🏠 Home",
   "tapForTranslation": "👆 Tap for translation",
   "pronHelp": "Pronunciation help",
+  "pronHelpExplain": "Shows how to say each word in letters you can read, in every game",
   "prevWord": "⬅️ Previous",
   "nextWord": "Next ➡️",
   "finishWord": "Done ✅",
