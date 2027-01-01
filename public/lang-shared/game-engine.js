@@ -1,5 +1,9 @@
 import { buildGameHTML, getGameUI } from './game-template.js';
 import { getUiLanguage, applyUiDirection } from '../i18n/i18n.js';
+import {
+  normalizeLearningState, recordExposure, recordAnswer, addMinutes,
+  secureCount, summarize, mergeLearningStates,
+} from './learning-state.js';
 
 export function initGame(LANG) {
 
@@ -151,6 +155,41 @@ function loadProgress() {
 function saveProgress(data) {
   localStorage.setItem(PROGRESS_KEY, JSON.stringify(data));
 }
+
+// --- Learning state (Stage B): per-word state + daily counters ---
+// Stored alongside (never instead of) the existing progress key, so
+// progress saved before this feature loads untouched.
+const LEARNING_KEY = LANG.storagePrefix + '_learning_state';
+let learningState = loadLearningState();
+let cloudSaveTimer = null;
+function loadLearningState() {
+  try { return normalizeLearningState(JSON.parse(localStorage.getItem(LEARNING_KEY))); }
+  catch { return normalizeLearningState(null); }
+}
+function saveLearningState() {
+  try { localStorage.setItem(LEARNING_KEY, JSON.stringify(learningState)); } catch {}
+  // Debounced cloud save alongside stage progress.
+  if (window._saveToCloud) {
+    clearTimeout(cloudSaveTimer);
+    cloudSaveTimer = setTimeout(() => window._saveToCloud(loadProgress()), 3000);
+  }
+}
+function learnExposure(word) {
+  if (!word) return;
+  recordExposure(learningState, word.id);
+  saveLearningState();
+}
+function learnAnswer(word, isCorrect, direction) {
+  recordAnswer(learningState, word && word.id, isCorrect, direction);
+  saveLearningState();
+}
+// Daily minutes: one tick per minute while the page is visible.
+setInterval(() => {
+  if (document.visibilityState === 'visible') {
+    addMinutes(learningState, 1);
+    saveLearningState();
+  }
+}, 60000);
 
 function getStageTotal(progress, i) {
   const s = progress[i];
@@ -540,8 +579,11 @@ function renderStageGrid() {
     const cat = CATS[i] || '';
     const catParts = cat.match(/^(\S+)\s(.+)$/);
     const catHtml = catParts ? `<span class="stage-emoji">${catParts[1]}</span> ${catParts[2]}` : cat;
+    const secure = secureCount(learningState,
+      WORDS.slice(i * STAGE_SIZE, i * STAGE_SIZE + STAGE_SIZE).map(w => w.id));
     btn.innerHTML = `<span class="stage-num">${i + 1}</span><span class="stage-cat">${catHtml}</span>` +
-      (total > 0 ? `<span class="stage-score">${total}/${STAGE_SIZE * 2}</span>` : '');
+      (total > 0 ? `<span class="stage-score">${total}/${STAGE_SIZE * 2}</span>` : '') +
+      (secure > 0 ? `<span class="stage-score">✓ ${secure}/${STAGE_SIZE} ${UI.secureLabel}</span>` : '');
     if (!isStageFree(i)) {
       btn.classList.add('locked');
       const overlay = document.createElement('div');
@@ -578,6 +620,15 @@ function renderStageGrid() {
   document.getElementById('totalScore').textContent = `⭐ ${totalPts} ${UI.pointsLabel}`;
   const unlockedWords = completed * STAGE_SIZE;
   document.getElementById('progressBadge').textContent = `📖 ${unlockedWords}/${WORDS.length} ${UI.wordsLabel}`;
+  const sum = summarize(learningState, WORDS.length);
+  const mw = document.getElementById('myWordsSummary');
+  if (mw) {
+    mw.style.display = sum.learned > 0 ? '' : 'none';
+    mw.textContent = UI.myWords
+      .replace('{learned}', sum.learned)
+      .replace('{secure}', sum.secure)
+      .replace('{review}', sum.needsReview);
+  }
   const pageStart = currentPage * STAGES_PER_PAGE;
   const pageEnd = Math.min(pageStart + STAGES_PER_PAGE, TOTAL_STAGES);
   const mb = document.getElementById('mixBtn');
@@ -600,6 +651,8 @@ function renderStageGrid() {
 window.resetProgress = function() {
   if (confirm(UI.resetConfirm)) {
     localStorage.removeItem(PROGRESS_KEY);
+    localStorage.removeItem(LEARNING_KEY);
+    learningState = normalizeLearningState(null);
     goHome();
   }
 };
@@ -648,6 +701,7 @@ window.startLearnGo = function() {
 
 function showLearnWord() {
   const w = stageWords[learnIndex];
+  learnExposure(w);
   document.getElementById('wordForeign').textContent = w.foreign;
   document.getElementById('wordPron').textContent = w.pron || '';
   refreshPronToggle();
@@ -777,6 +831,7 @@ function showQuizQuestion() {
 function pickAnswer(btn, isCorrect, word) {
   if (quizAnswered) return;
   quizAnswered = true;
+  learnAnswer(word, isCorrect, isReverse ? 'rev' : 'fwd');
   document.querySelectorAll('.quiz-opt,.quiz-card').forEach(b => b.classList.add('disabled'));
 
   if (isCorrect) {
@@ -1001,6 +1056,20 @@ function showSentenceQuestion() {
 function pickSentenceAnswer(btn, isCorrect, sentence) {
   if (sentenceAnswered) return;
   sentenceAnswered = true;
+  // Daily counters always; per-word state for concept words that appear
+  // in the foreign sentence (token match, same idea as respelling).
+  const tokens = new Set(sentence.foreign.toLowerCase()
+    .split(/\s+/).map(t => t.replace(/^[.,!?;:"'()]+|[.,!?;:"'()]+$/g, '')));
+  const matched = WORDS.filter(w => tokens.has(w.foreign.toLowerCase()));
+  if (matched.length) {
+    // One answer = one daily review, however many words matched.
+    matched.forEach((w, i) => recordAnswer(
+      learningState, w.id, isCorrect, sentenceReverse ? 'rev' : 'fwd',
+      undefined, i === 0));
+    saveLearningState();
+  } else {
+    learnAnswer(null, isCorrect, sentenceReverse ? 'rev' : 'fwd');
+  }
   document.querySelectorAll('.quiz-card').forEach(b => b.classList.add('disabled'));
 
   if (isCorrect) {
@@ -1109,6 +1178,10 @@ renderStageGrid();
     }
     async function syncProgress() {
       const cloudData = await loadCloudProgress(LANG.firebaseGameId);
+      if (cloudData && cloudData.learning) {
+        learningState = mergeLearningStates(learningState, cloudData.learning);
+        try { localStorage.setItem(LEARNING_KEY, JSON.stringify(learningState)); } catch {}
+      }
       if (cloudData && cloudData.stages) {
         const merged = { ...loadProgress() };
         for (const [k, v] of Object.entries(cloudData.stages)) {
@@ -1124,7 +1197,7 @@ renderStageGrid();
     }
 
     window._saveToCloud = async function(data) {
-      await saveCloudProgress(LANG.firebaseGameId, { stages: data, updatedAt: new Date().toISOString() });
+      await saveCloudProgress(LANG.firebaseGameId, { stages: data, learning: learningState, updatedAt: new Date().toISOString() });
     };
 
     // Re-sync whenever the signed-in user changes, not only on first
