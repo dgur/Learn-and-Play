@@ -575,8 +575,8 @@ applyUiDirection(uiLang);
 document.title = T.title + ' - Learn & Play';
 document.querySelectorAll('[data-ui]').forEach(el => { el.textContent = ui[el.dataset.ui]; });
 document.querySelectorAll('[data-t]').forEach(el => { el.textContent = T[el.dataset.t]; });
-const songName = (s) => uiLang === 'he' ? s.nameHe : s.name;
-const songNameAlt = (s) => uiLang === 'he' ? s.name : s.nameHe;
+const songName = (s) => uiLang === 'he' ? s.nameHe : (T.songNames[s.id] || s.name);
+const songNameAlt = (s) => uiLang === 'he' ? s.name : (uiLang === 'ru' ? s.name : s.nameHe);
 
 // Localized note names (Hebrew do-re-mi, English C-D-E). The old variable
 // names are kept so the rest of the game code is unchanged.

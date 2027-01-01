@@ -570,7 +570,7 @@ document.querySelectorAll('[data-learn-string]').forEach(el => {
 document.querySelectorAll('[data-seq-string]').forEach(el => {
   el.textContent = T.sequenceLabel(T.stringNames[el.dataset.seqString]);
 });
-const songName = (s) => uiLang === 'he' ? s.nameHe : (T.songNamesEn[s.id] || s.nameHe);
+const songName = (s) => uiLang === 'he' ? s.nameHe : (T.songNames[s.id] || T.songNamesEn[s.id] || s.nameHe);
 
 // Localized note/string names; old variable names kept for the game code.
 const NOTE_NAMES_HE = getNoteNames();

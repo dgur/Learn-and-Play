@@ -1,10 +1,10 @@
 // Strings for the standalone games (math, music, violin).
-// Per Daniel's decision these are translated to Hebrew and English only
-// for now; any other UI language falls back to English.
+// Translated to Hebrew, English and Russian; any other UI language
+// falls back to English.
 import { getUiLanguage } from './i18n.js';
 
 export function getGameStrings(table) {
-  return getUiLanguage() === 'he' ? table.he : table.en;
+  return table[getUiLanguage()] || table.en;
 }
 
 export const MATH_STRINGS = {
@@ -44,6 +44,24 @@ export const MATH_STRINGS = {
     resultRetry: 'More practice needed, do not give up!',
     resetConfirm: 'Delete all progress?',
   },
+  ru: {
+    title: '🔢 Учим математику!',
+    subtitle: 'Тренируем счёт весело',
+    stageWord: 'Уровень',
+    nextAfter: (n) => `Какое число идёт после ${n}?`,
+    prevBefore: (n) => `Какое число идёт перед ${n}?`,
+    even: 'Чётное',
+    odd: 'Нечётное',
+    evenOrOdd: (n) => `${n} — чётное или нечётное?`,
+    pages: ['🎒 Задания для первого класса', '📐 Базовая математика', '📝 Счёт столбиком и порядок действий'],
+    stageNames: ['Сложение до 10','Вычитание до 10','Сложение до 20','Вычитание до 20','Следующее число','Предыдущее число','Чётное или нечётное','Сложение — найди недостающее','Вычитание — найди недостающее','Простые последовательности','Сложение однозначных','Вычитание однозначных','Двузначное + однозначное','Двузначное − однозначное','Сложение двузначных','Вычитание двузначных','Умножение однозначных','Деление однозначных','Двузначное × однозначное','Смешанные примеры','Сложение столбиком (без перехода)','Вычитание столбиком (без займа)','Сложение столбиком (с переходом)','Вычитание столбиком (с займом)','Простые скобки','Умножение перед сложением','Вычитание и умножение','Смешанный порядок действий','Деление в выражениях','Всё вперемешку'],
+    stageDescs: ['Сумма до 10','Вычитаем до 10','Сумма до 20','Вычитаем до 20','Что идёт дальше?','Что было перед?','Чётное / нечётное','___ + b = c','___ − b = c','Найди следующее в ряду','a + b (1-9)','a − b (1-9)','(10-99) + (1-9)','(10-99) − (1-9)','(10-99) + (10-99)','(10-99) − (10-99)','a × b (2-9)','a ÷ b (ответ 1-9)','(10-20) × (2-9)','Все виды','3 цифры, без перехода','3 цифры, без займа','3 цифры, с переходом','3 цифры, с займом','(a + b) × c','a + b × c','a − b × c','(a+b)×c − d','a ÷ b + c × d','Все виды!'],
+    resultPerfect: 'Идеально! Молодец!',
+    resultGreat: 'Почти идеально, здорово!',
+    resultOk: 'Неплохо, попробуй лучше!',
+    resultRetry: 'Нужно ещё потренироваться, не сдавайся!',
+    resetConfirm: 'Удалить весь прогресс?',
+  },
 };
 
 // Note names differ by country: Hebrew uses do-re-mi, English uses C-D-E.
@@ -54,9 +72,12 @@ export const NOTE_NAMES = {
   en: { C: 'C', D: 'D', E: 'E', F: 'F', G: 'G', A: 'A', B: 'B',
         'C#': 'C sharp', 'D#': 'D sharp', 'F#': 'F sharp', 'G#': 'G sharp', 'A#': 'A sharp',
         Db: 'D flat', Eb: 'E flat', Gb: 'G flat', Ab: 'A flat', Bb: 'B flat' },
+  ru: { C: 'до', D: 'ре', E: 'ми', F: 'фа', G: 'соль', A: 'ля', B: 'си',
+        'C#': 'до-диез', 'D#': 'ре-диез', 'F#': 'фа-диез', 'G#': 'соль-диез', 'A#': 'ля-диез',
+        Db: 'ре-бемоль', Eb: 'ми-бемоль', Gb: 'соль-бемоль', Ab: 'ля-бемоль', Bb: 'си-бемоль' },
 };
 export function getNoteNames() {
-  return getUiLanguage() === 'he' ? NOTE_NAMES.he : NOTE_NAMES.en;
+  return NOTE_NAMES[getUiLanguage()] || NOTE_NAMES.en;
 }
 
 const MUSIC_COMMON_HE = {
@@ -90,6 +111,22 @@ const MUSIC_COMMON_EN = {
   resultLabels: ['Not bad!', 'Perfect!', 'Excellent!', 'Well done!', 'Keep practicing!', 'Try again, you can do it!'],
 };
 
+const MUSIC_COMMON_RU = {
+  stats: '📊 Статистика', games: 'Игр', correctAnswers: 'Правильных ответов',
+  bestStreak: 'Лучшая серия', back: '← Назад', chooseSong: 'Выбери песню 🎵',
+  demo: '▶ Демо', stop: '⏹ Стоп', fingers: '🖐 Пальцы', hideFingers: '🖐 Скрыть',
+  wellDone: 'Молодец!', correct: 'Верно ✓', wrong: 'Неверно ✗',
+  bestStreakLabel: 'Лучшая серия', playAgain: '🔄 Играть ещё раз', menu: '🏠 Меню',
+  feedbackCorrect: '🎉 Верно! Молодец!',
+  feedbackWrong: '❌ Не совсем... Правильный ответ:',
+  tryAgain: 'Попробуй ещё раз!', rest: '🤫 Пауза...',
+  playingDemo: '🎵 Играет демо...', yourTurn: '🎮 Твоя очередь играть!',
+  tapNoteToHear: 'Нажми на ноту, чтобы услышать её',
+  notesWord: 'нот', levelWord: 'Уровень', notesBtn: '👁 Ноты',
+  octave: (n) => `Октава ${n}`,
+  resultLabels: ['Неплохо!', 'Идеально!', 'Отлично!', 'Молодец!', 'Продолжай тренироваться!', 'Попробуй ещё раз, у тебя получится!'],
+};
+
 export const MUSIC_STRINGS = {
   he: {
     ...MUSIC_COMMON_HE,
@@ -111,6 +148,7 @@ export const MUSIC_STRINGS = {
     notesView: (name) => `👁 ${name} - תצוגת תווים`,
     levelLabels: ['מתחיל','צעד ראשון','מתקדם קצת','בדרך','אמצע הדרך','מתמקצע','מנגן','מומחה','וירטואוז','אמן'],
     levelDescs: ['3 תווים בלבד','5 תווים, דו עד סול','סולם מלא, תווים ארוכים','שירים ארוכים יותר','קפיצות + מפתח פה','שירים מפורסמים + מפתח פה','דפוסים מורכבים','קלאסיקות גדולות','שני אוקטבות, דיאזים + פה','יצירות קלאסיות עם דיאזים'],
+    songNames: {},
   },
   en: {
     ...MUSIC_COMMON_EN,
@@ -132,6 +170,43 @@ export const MUSIC_STRINGS = {
     notesView: (name) => `👁 ${name} — notes view`,
     levelLabels: ['Beginner','First step','Getting there','On the way','Halfway','Skilled','Player','Expert','Virtuoso','Artist'],
     levelDescs: ['Only 3 notes','5 notes, C to G','Full scale, long notes','Longer songs','Jumps + bass clef','Famous songs + bass clef','Complex patterns','Great classics','Two octaves, sharps + bass','Classical pieces with sharps'],
+    songNames: {},
+  },
+  ru: {
+    ...MUSIC_COMMON_RU,
+    title: 'Учим ноты!', learnNotes: 'Учить ноты',
+    learnTreble: 'Скрипичный ключ', learnBass: 'Басовый ключ',
+    practiceOne: 'Тренировка — одна нота', treble: 'Скрипичный ключ', bass: 'Басовый ключ',
+    both: 'Оба', sequenceMode: 'Режим цепочки — 10 нот подряд',
+    sequenceTreble: 'Цепочка: скрипичный', sequenceBass: 'Цепочка: басовый',
+    playSong: 'Сыграть песню', chooseSongToPlay: 'Выбери песню',
+    trebleShort: '𝄞 Скрипичный', bassShort: '𝄢 Басовый',
+    basic: 'Основные', sharps: 'Диезы ♯', flats: 'Бемоли ♭',
+    learnHint: 'Нажми на ноту на нотном стане или на клавишу пианино, чтобы услышать её',
+    sequenceTrebleTitle: 'Режим цепочки — скрипичный ключ  𝄞',
+    sequenceBassTitle: 'Режим цепочки — басовый ключ  𝄢',
+    trebleTitle: 'Скрипичный ключ  𝄞', bassTitle: 'Басовый ключ  𝄢',
+    learnTrebleTitle: 'Учим скрипичный ключ  𝄞', learnBassTitle: 'Учим басовый ключ  𝄢',
+    onLine: '(на линейке)', inSpace: '(между линейками)',
+    tapToFlip: 'нажми, чтобы перевернуть',
+    notesView: (name) => `👁 ${name} — вид нот`,
+    levelLabels: ['Новичок','Первый шаг','Уже лучше','В пути','Половина пути','Умелый','Игрок','Эксперт','Виртуоз','Артист'],
+    levelDescs: ['Только 3 ноты','5 нот, от до до соль','Полная гамма, длинные ноты','Песни подлиннее','Скачки + басовый ключ','Известные песни + басовый ключ','Сложные узоры','Великая классика','Две октавы, диезы + басовый','Классические пьесы с диезами'],
+    songNames: {
+      hotcross: 'Горячие булочки', rainrain: 'Дождик, дождик, уходи',
+      mary: 'У Мэри был барашек', auclair: 'При свете луны',
+      lightly: 'Греби легко', london: 'Лондонский мост',
+      oldmac: 'Старик Макдональд', jingle: 'Джингл беллс',
+      rowrow: 'Греби, греби на лодке', frere: 'Братец Яков',
+      twinkle: 'Звёздочка', yankee: 'Янки Дудл',
+      susanna: 'О, Сюзанна', saints: 'Когда святые маршируют',
+      ode: 'Ода к радости', cancan: 'Канкан',
+      lavender: 'Лаванда синяя', morning: 'Утро (Григ)',
+      furelise: 'К Элизе', odefull: 'Ода к радости (полная)',
+      tetris: 'Коробейники (Тетрис)',
+      'bass-hotcross': 'Горячие булочки (басовый)',
+      'bass-mary': 'Мэри (басовый)', 'bass-ode': 'Ода к радости (басовый)',
+    },
   },
 };
 
@@ -157,6 +232,7 @@ export const VIOLIN_STRINGS = {
     levelLabels: ['מתחיל', 'צעד ראשון', 'מתקדם'],
     levelDescs: ['מיתר רה בלבד', 'מיתר רה + סול', 'כל המיתרים'],
     songNamesEn: {},
+    songNames: {},
   },
   en: {
     ...MUSIC_COMMON_EN,
@@ -188,6 +264,50 @@ export const VIOLIN_STRINGS = {
       baabaa: 'Baa Baa Black Sheep', jinglebells: 'Jingle Bells',
       rowrow: 'Row Row Row Your Boat', saints: 'When the Saints',
       yankee: 'Yankee Doodle',
+    },
+    songNames: {
+      hotcross: 'Горячие булочки', marylittle: 'У Мэри был барашек',
+      auclair: 'При свете луны', marching: 'Марш',
+      lightlyrow: 'Греби легко', folksong: 'Народная песня',
+      odetojoy: 'Ода к радости', frere: 'Братец Яков',
+      londonbridge: 'Лондонский мост', gotellaunt: 'Расскажи тёте Роде',
+      merrily: 'Весело катимся', twinkle: 'Звёздочка',
+      baabaa: 'Чёрная овечка', jinglebells: 'Джингл беллс',
+      rowrow: 'Греби, греби на лодке', saints: 'Когда святые маршируют',
+      yankee: 'Янки Дудл',
+    },
+  },
+  ru: {
+    ...MUSIC_COMMON_RU,
+    title: 'Учим скрипку',
+    subtitle: 'Положение пальцев на скрипке — первая позиция',
+    learnSection: '📖 Учить', learnAll: 'Учить всё',
+    practiceSection: '🎯 Тренировка — одна нота (10 раундов)',
+    sequenceSection: '🎯 Режим цепочки — 10 нот подряд',
+    playSongSection: '🎵 Сыграть песню', playSongs: 'Играть песни',
+    allStrings: 'Все струны',
+    stringNames: { G: 'соль', D: 'ре', A: 'ля', E: 'ми' },
+    stringWord: 'струна', fingerWord: 'палец', openFinger: '0 (открытая)',
+    stringLabel: (name) => `Струна ${name}`,
+    sequenceAll: 'Цепочка: все струны',
+    sequenceLabel: (name) => `Цепочка: ${name}`,
+    learnTitle: 'Учим скрипку 🎻',
+    learnHint: 'Нажми на ноту на нотном стане или на место на грифе, чтобы услышать её',
+    trebleClef: 'Скрипичный ключ 𝄞',
+    sequenceTitle: (label) => `🎵 Цепочка — ${label}`,
+    levelLabels: ['Новичок', 'Первый шаг', 'Продвинутый'],
+    levelDescs: ['Только струна ре', 'Струны ре + соль', 'Все струны'],
+    songNamesEn: {},
+    songNames: {
+      hotcross: 'Горячие булочки', marylittle: 'У Мэри был барашек',
+      auclair: 'При свете луны', marching: 'Марш',
+      lightlyrow: 'Греби легко', folksong: 'Народная песня',
+      odetojoy: 'Ода к радости', frere: 'Братец Яков',
+      londonbridge: 'Лондонский мост', gotellaunt: 'Расскажи тёте Роде',
+      merrily: 'Весело катимся', twinkle: 'Звёздочка',
+      baabaa: 'Чёрная овечка', jinglebells: 'Джингл беллс',
+      rowrow: 'Греби, греби на лодке', saints: 'Когда святые маршируют',
+      yankee: 'Янки Дудл',
     },
   },
 };
