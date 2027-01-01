@@ -77,7 +77,7 @@ export const UI_EN = {
   "paymentLoginConfirm": "To make a purchase, please sign in with Google first.\n\nSign in now?",
   "paymentComingSoon": "Payment service coming soon!\n\nWe will update you when it is ready.",
   "appTitle": "Learn & Play",
-  "appSubtitle": "למד ושחק",
+  "appSubtitle": "Learn languages through play",
   "chooseGame": "Choose a game:",
   "free": "Free",
   "iSpeak": "I speak:",

@@ -88,6 +88,15 @@ check(enKeys.every((k) => {
 }), 'every Russian UI string is non-empty (no silent English fallback)');
 check(getUI('de').sentenceBtn === UI_EN.sentenceBtn,
   'unknown UI language falls back to English');
+// No Hebrew UI text in non-Hebrew interfaces (the subtitle under the
+// homepage title used to be the Hebrew brand name in English/French).
+for (const [name, ui] of [['en', UI_EN], ['fr', UI_FR], ['ru', UI_RU]]) {
+  const hebrewKeys = Object.entries(ui)
+    .filter(([, v]) => (Array.isArray(v) ? v.join(' ') : String(v)).match(/[֐-׿]/))
+    .map(([k]) => k);
+  check(hebrewKeys.length === 0,
+    `${name} UI contains Hebrew text in: ${hebrewKeys.join(', ')}`);
+}
 for (const l of UI_LANGUAGES) {
   check(languagePickerHTML(l.code).includes(l.flag), `picker shows ${l.code} flag`);
 }

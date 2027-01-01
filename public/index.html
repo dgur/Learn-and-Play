@@ -214,7 +214,7 @@ import { LANGUAGES, languageName } from '/data/languages.js';
 const uiLang = getUiLanguage();
 const ui = getUI(uiLang);
 applyUiDirection(uiLang);
-document.title = ui.appTitle + ' - Learn & Play';
+document.title = ui.appTitle === 'Learn & Play' ? ui.appTitle : ui.appTitle + ' - Learn & Play';
 document.querySelectorAll('[data-i18n]').forEach(el => {
   const text = ui[el.dataset.i18n];
   if (text) el.textContent = text;
@@ -285,7 +285,7 @@ window.shareApp = function() {
   const url = window.location.origin;
   const text = ui.shareTextHome;
   if (navigator.share) {
-    navigator.share({ title: ui.appTitle + ' - Learn & Play', text, url }).catch(() => {});
+    navigator.share({ title: document.title, text, url }).catch(() => {});
   } else {
     const waUrl = `https://wa.me/?text=${encodeURIComponent(text + '\n' + url)}`;
     window.open(waUrl, '_blank');
