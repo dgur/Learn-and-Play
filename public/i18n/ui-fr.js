@@ -86,6 +86,7 @@ export const UI_FR = {
   "privacy": "Politique de confidentialité",
   "shareTextHome": "Un super jeu d'apprentissage des langues pour les enfants ! Essaie-le gratuitement :",
   "logoutConfirm": "Se déconnecter ?",
+  "logoutLabel": "Se déconnecter",
   "loginFailedShort": "La connexion a échoué",
   "installIOS": "Pour installer sur iPhone :\n\n1. Touche le bouton de partage ⬆️ en bas\n2. Fais défiler et touche « Sur l'écran d'accueil »",
   "installAndroid": "Pour installer sur Android :\n\n1. Touche ⋮ (trois points) dans le coin supérieur\n2. Touche « Installer l'application » ou « Ajouter à l'écran d'accueil »",

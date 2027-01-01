@@ -9,14 +9,16 @@
 import { UI_HE } from './ui-he.js';
 import { UI_EN } from './ui-en.js';
 import { UI_FR } from './ui-fr.js';
+import { UI_RU } from './ui-ru.js';
 
 export const UI_LANGUAGES = [
   { code: 'he', flag: '🇮🇱', name: 'עברית', dir: 'rtl' },
   { code: 'en', flag: '🇺🇸', name: 'English', dir: 'ltr' },
   { code: 'fr', flag: '🇫🇷', name: 'Français', dir: 'ltr' },
+  { code: 'ru', flag: '🇷🇺', name: 'Русский', dir: 'ltr' },
 ];
 
-const UI_STRINGS = { he: UI_HE, en: UI_EN, fr: UI_FR };
+const UI_STRINGS = { he: UI_HE, en: UI_EN, fr: UI_FR, ru: UI_RU };
 export const FALLBACK_UI_LANG = 'en';
 const STORAGE_KEY = 'lp_ui_lang';
 

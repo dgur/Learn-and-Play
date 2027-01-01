@@ -87,6 +87,7 @@ export const UI_EN = {
   "privacy": "Privacy policy",
   "shareTextHome": "A great language-learning game for kids! Try it free:",
   "logoutConfirm": "Log out?",
+  "logoutLabel": "Log out",
   "loginFailedShort": "Login failed",
   "installIOS": "To install on iPhone:\n\n1. Tap the share button ⬆️ at the bottom\n2. Scroll down and tap \"Add to Home Screen\"",
   "installAndroid": "To install on Android:\n\n1. Tap ⋮ (three dots) in the top corner\n2. Tap \"Install app\" or \"Add to Home screen\"",

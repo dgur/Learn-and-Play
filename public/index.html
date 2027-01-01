@@ -272,7 +272,7 @@ function updateLoginUI(user) {
     btn.classList.add('logged-in');
     btn.innerHTML = (photo ? `<img class="user-avatar" src="${photo}" alt="">` : '') +
       `<span id="loginText">${name.split(' ')[0]}</span>` +
-      `<span class="logout-label">(Log out)</span>`;
+      `<span class="logout-label">(${ui.logoutLabel})</span>`;
     btn.onclick = handleLogout;
   }
 }
