@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#4f6df5">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="stylesheet" href="/i18n/i18n.css">
+<title>Parent report - Learn & Play</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f0f4ff;--card:#fff;--primary:#4f6df5;--success:#22c55e;--warn:#f59e0b;--text:#1e293b;--muted:#64748b;--radius:18px;--shadow:0 4px 24px rgba(0,0,0,.08)}
+body{font-family:-apple-system,system-ui,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.container{width:100%;max-width:640px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:1.4rem;color:var(--primary);text-align:center;margin:8px 0 14px}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:12px}
+.card h2{font-size:1rem;margin-bottom:10px}
+.pair-tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:12px}
+.pair-tab{border:2px solid #e2e8f0;background:var(--card);border-radius:999px;padding:8px 14px;font-size:.9rem;font-weight:700;cursor:pointer;color:var(--text)}
+.pair-tab.active{border-color:var(--primary);color:var(--primary)}
+.periods{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.period{text-align:center}
+.period h3{font-size:.85rem;color:var(--muted);margin-bottom:8px}
+.stat{font-size:1.3rem;font-weight:800}
+.stat-label{font-size:.7rem;color:var(--muted);margin-bottom:6px}
+.streak{text-align:center;font-size:1rem;font-weight:700;margin-top:10px}
+.words-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;margin-bottom:10px}
+details{margin-top:8px}
+summary{cursor:pointer;font-weight:700;font-size:.9rem;padding:6px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{background:#eef2ff;border-radius:999px;padding:4px 10px;font-size:.85rem}
+.chip.review{background:#fef3c7}
+.weak-list{list-style:none}
+.weak-list li{padding:5px 0;border-bottom:1px solid #f1f5f9;font-size:.95rem}
+.weak-list li:last-child{border-bottom:none}
+.chart-toggle{display:flex;gap:8px;margin-bottom:10px}
+.chart{display:flex;align-items:flex-end;gap:3px;height:110px;direction:ltr}
+.bar-wrap{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bar{width:100%;max-width:26px;background:linear-gradient(180deg,#4f6df5,#7c3aed);border-radius:4px 4px 0 0;min-height:2px}
+.bar-label{font-size:.55rem;color:var(--muted);margin-top:3px}
+.gate{text-align:center;padding:28px 16px}
+.gate input{font-size:1.2rem;width:90px;text-align:center;padding:8px;border:2px solid #e2e8f0;border-radius:12px;margin:12px 0}
+.gate button,.home-link{display:inline-block;border:none;border-radius:14px;padding:12px 22px;font-size:1rem;font-weight:700;background:var(--primary);color:#fff;cursor:pointer;text-decoration:none}
+.gate .wrong{color:#dc2626;font-size:.85rem;min-height:1.2em}
+.empty{text-align:center;color:var(--muted);padding:24px 12px}
+.back{display:block;text-align:center;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1 id="title"></h1>
+  <div id="root"></div>
+  <a class="back" href="/" id="backLink"></a>
+</div>
+<script type="module">
+import { getUI, getUiLanguage, applyUiDirection } from '/i18n/i18n.js';
+import { LANGUAGES, languageName } from '/data/languages.js';
+import { CONCEPTS } from '/data/concepts.js';
+import { normalizeLearningState } from '/lang-shared/learning-state.js';
+import {
+  periodStats, activeStreak, chartSeries, wordLists, weakWords,
+  weakStages, isReportOpen,
+} from '/lang-shared/parent-report.js';
+
+const uiLang = getUiLanguage();
+const ui = getUI(uiLang);
+applyUiDirection(uiLang);
+document.title = ui.parentReportTitle.replace(/^[^ ]+ /, '') + ' - Learn & Play';
+document.getElementById('title').textContent = ui.parentReportTitle;
+document.getElementById('backLink').textContent = ui.backToMenu;
+const root = document.getElementById('root');
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
+  ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fill = (tpl, vars) => tpl.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
+
+// Storage prefixes per pair: legacy pairs keep theirs (see build-lang.js),
+// generic pairs use "<from>_<to>".
+const LEGACY_PREFIX = { 'he>en': 'eng', 'en>he': 'heb', 'he>ru': 'rus' };
+function pairState(from, to) {
+  const prefix = LEGACY_PREFIX[`${from}>${to}`] || `${from}_${to}`;
+  try {
+    return normalizeLearningState(JSON.parse(localStorage.getItem(prefix + '_learning_state')));
+  } catch { return normalizeLearningState(null); }
+}
+const pairs = [];
+for (const a of LANGUAGES) for (const b of LANGUAGES) {
+  if (a.code === b.code) continue;
+  const state = pairState(a.code, b.code);
+  if (Object.keys(state.words).length || Object.keys(state.days).length) {
+    pairs.push({ from: a.code, to: b.code, state });
+  }
+}
+// Pairs the child speaks first, then the rest.
+pairs.sort((x, y) => (y.from === uiLang) - (x.from === uiLang));
+
+let selected = 0;
+let chartDays = 7;
+
+function statBlock(label, stats) {
+  const acc = stats.accuracy === null ? '—' : stats.accuracy + '%';
+  const rows = [
+    [stats.minutes, ui.reportMinutes],
+    [stats.newWords, ui.reportNewWords],
+    [stats.reviews, ui.reportReviews],
+    [acc, ui.reportAccuracy],
+    [stats.activeDays, ui.reportActiveDays],
+  ].map(([v, l]) => `<div class="stat">${v}</div><div class="stat-label">${esc(l)}</div>`).join('');
+  return `<div class="period"><h3>${esc(label)}</h3>${rows}</div>`;
+}
+
+function wordChips(ids, from, to, cls) {
+  const byId = new Map(CONCEPTS.map((c) => [c.id, c]));
+  return ids.map((id) => {
+    const c = byId.get(id);
+    if (!c) return '';
+    return `<span class="chip ${cls}">${esc(c.em)} ${esc(c.t[to] || id)} · ${esc(c.t[from] || '')}</span>`;
+  }).join('');
+}
+
+function renderReport() {
+  if (!isReportOpen()) { root.innerHTML = ''; return; } // premium gate lands here later
+  if (!pairs.length) {
+    root.innerHTML = `<div class="card empty">${esc(ui.reportEmpty)}</div>`;
+    return;
+  }
+  const { from, to, state } = pairs[selected];
+  const tabs = pairs.map((p, i) =>
+    `<button class="pair-tab${i === selected ? ' active' : ''}" data-pair="${i}">` +
+    `${esc(fill(ui.reportPair, { from: languageName(p.from, uiLang), to: languageName(p.to, uiLang) }))}</button>`
+  ).join('');
+  const lists = wordLists(state);
+  const byId = new Map(CONCEPTS.map((c) => [c.id, c]));
+  const weak = weakWords(state, 10);
+  const stages = weakStages(state, CONCEPTS.map((c) => c.id));
+  const series = chartSeries(state, chartDays);
+  const maxReviews = Math.max(1, ...series.map((d) => d.reviews));
+  const bars = series.map((d) => {
+    const h = Math.max(2, Math.round((d.reviews / maxReviews) * 84));
+    const label = chartDays === 7 ? d.date.slice(8) : '';
+    return `<div class="bar-wrap" title="${d.date}: ${d.reviews}">` +
+      `<div class="bar" style="height:${h}px"></div><div class="bar-label">${label}</div></div>`;
+  }).join('');
+  const weakItems = [
+    ...weak.map((w) => {
+      const c = byId.get(w.id);
+      const word = c ? `${c.em} ${c.t[to] || w.id} · ${c.t[from] || ''}` : w.id;
+      return `<li>${esc(fill(ui.reportWeakWord, { word, wrong: w.wrong }))}</li>`;
+    }),
+    ...stages.map((s) => `<li>${esc(fill(ui.reportWeakStage, { n: s.stage, secure: s.secure, total: s.total }))}</li>`),
+  ].join('');
+
+  root.innerHTML = `
+    <div class="pair-tabs">${tabs}</div>
+    <div class="card">
+      <div class="periods">
+        ${statBlock(ui.reportToday, periodStats(state, 1))}
+        ${statBlock(ui.reportWeek, periodStats(state, 7))}
+        ${statBlock(ui.reportMonth, periodStats(state, 30))}
+      </div>
+      <div class="streak">🔥 ${esc(ui.reportStreak)}: ${activeStreak(state)}</div>
+    </div>
+    <div class="card">
+      <h2>${esc(ui.reportWordsTitle)}</h2>
+      <div class="words-grid">
+        <div><div class="stat">${lists.learned.length}</div><div class="stat-label">${esc(ui.reportLearned)}</div></div>
+        <div><div class="stat">${lists.secure.length}</div><div class="stat-label">${esc(ui.reportSecure)}</div></div>
+        <div><div class="stat">${lists.needsReview.length}</div><div class="stat-label">${esc(ui.reportNeedReview)}</div></div>
+      </div>
+      <details><summary>✅ ${esc(ui.reportSecure)} (${lists.secure.length})</summary>
+        <div class="chips">${wordChips(lists.secure, from, to, '')}</div></details>
+      <details><summary>🔁 ${esc(ui.reportNeedReview)} (${lists.needsReview.length})</summary>
+        <div class="chips">${wordChips(lists.needsReview, from, to, 'review')}</div></details>
+    </div>
+    <div class="card">
+      <h2>${esc(ui.reportWeakTitle)}</h2>
+      ${weakItems ? `<ul class="weak-list">${weakItems}</ul>` : `<div class="empty">${esc(ui.reportNoWeak)}</div>`}
+    </div>
+    <div class="card">
+      <h2>${esc(chartDays === 7 ? ui.reportChartTitle : ui.reportChart30)}</h2>
+      <div class="chart-toggle">
+        <button class="pair-tab${chartDays === 7 ? ' active' : ''}" data-days="7">${esc(ui.reportChartTitle)}</button>
+        <button class="pair-tab${chartDays === 30 ? ' active' : ''}" data-days="30">${esc(ui.reportChart30)}</button>
+      </div>
+      <div class="chart">${bars}</div>
+    </div>`;
+  root.querySelectorAll('[data-pair]').forEach((b) =>
+    b.addEventListener('click', () => { selected = Number(b.dataset.pair); renderReport(); }));
+  root.querySelectorAll('[data-days]').forEach((b) =>
+    b.addEventListener('click', () => { chartDays = Number(b.dataset.days); renderReport(); }));
+}
+
+// Lightweight parent gate: one multiplication question, remembered for
+// the browser session so parents are not asked on every visit.
+function renderGate() {
+  const a = 6 + Math.floor(Math.random() * 4);
+  const b = 3 + Math.floor(Math.random() * 7);
+  root.innerHTML = `<div class="card gate">
+    <h2>${esc(ui.parentGateTitle)}</h2>
+    <div>${esc(fill(ui.parentGateAsk, { a, b }))}</div>
+    <input id="gateInput" type="number" inputmode="numeric" autocomplete="off">
+    <div class="wrong" id="gateWrong"></div>
+    <button id="gateBtn">${esc(ui.parentGateBtn)}</button>
+  </div>`;
+  const check = () => {
+    if (Number(document.getElementById('gateInput').value) === a * b) {
+      try { sessionStorage.setItem('lp_parent_ok', '1'); } catch { /* ignore */ }
+      renderReport();
+    } else {
+      document.getElementById('gateWrong').textContent = ui.parentGateWrong;
+    }
+  };
+  document.getElementById('gateBtn').addEventListener('click', check);
+  document.getElementById('gateInput').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') check();
+  });
+}
+
+let gatePassed = false;
+try { gatePassed = sessionStorage.getItem('lp_parent_ok') === '1'; } catch { /* ignore */ }
+if (gatePassed) renderReport(); else renderGate();
+</script>
+</body>
+</html>
