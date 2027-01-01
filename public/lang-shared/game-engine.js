@@ -431,7 +431,9 @@ function showAbcQuestion() {
   document.getElementById('abcQuizProgress').style.width = `${((abcQuizIndex + 1) / abcQuizLetters.length) * 100}%`;
   document.getElementById('abcQuizScore').textContent = `✅ ${abcQuizCorrect} / ${abcQuizIndex}`;
 
-  const others = ALPHABET.filter(l => l.upper !== letter.upper).sort(() => Math.random() - .5).slice(0, 3);
+  const abcKey = (l) => isAbcReverse ? l.upper : l.native;
+  const others = pickDistinct(
+    ALPHABET.filter(l => l.upper !== letter.upper), 3, abcKey, [abcKey(letter)]);
   const options = [letter, ...others].sort(() => Math.random() - .5);
 
   const container = document.getElementById('abcQuizOptions');
@@ -683,18 +685,37 @@ window.nextWord = function() {
 };
 
 // --- Quiz ---
+// Pick up to n items whose answer text is distinct from the correct
+// answer and from each other, so no two cards ever show the same text.
+function pickDistinct(pool, n, keyFn, excludeKeys) {
+  const seen = new Set(excludeKeys);
+  const out = [];
+  for (const item of [...pool].sort(() => Math.random() - .5)) {
+    const key = keyFn(item);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(item);
+    if (out.length >= n) break;
+  }
+  return out;
+}
+
 function getSmartDistractors(w) {
+  // Answer text depends on direction; dedupe on that, not only on the
+  // foreign word (different words can share a translation).
+  const answerKey = (x) => isReverse ? x.foreign : x.native;
+  const exclude = [answerKey(w), w.foreign];
   const sameStage = stageWords.filter(x => x.foreign !== w.foreign);
   const stageIdx = WORDS.indexOf(stageWords[0]);
   const pageStart = Math.floor(stageIdx / (STAGE_SIZE * 10)) * STAGE_SIZE * 10;
   const pageEnd = Math.min(pageStart + STAGE_SIZE * 10, WORDS.length);
   const sameTopic = WORDS.slice(pageStart, pageEnd).filter(x => x.foreign !== w.foreign && !stageWords.includes(x));
-  const fromStage = sameStage.sort(() => Math.random() - .5).slice(0, 2);
-  const fromTopic = sameTopic.sort(() => Math.random() - .5).slice(0, 1);
-  const result = [...fromStage, ...fromTopic];
-  while (result.length < 3) {
-    const fallback = WORDS.filter(x => x.foreign !== w.foreign && !result.includes(x)).sort(() => Math.random() - .5)[0];
-    if (fallback) result.push(fallback);
+  const result = pickDistinct(sameStage, 2, answerKey, exclude);
+  result.push(...pickDistinct(sameTopic, 3 - result.length, answerKey,
+    [...exclude, ...result.map(answerKey)]));
+  if (result.length < 3) {
+    result.push(...pickDistinct(WORDS, 3 - result.length, answerKey,
+      [...exclude, ...result.map(answerKey)]));
   }
   return result;
 }
@@ -940,18 +961,16 @@ function showSentenceQuestion() {
   if (sentenceReverse) {
     // Distractors are other sentences from the same page, in the foreign
     // language and without emojis, so the child must read them.
-    const distractors = SENTENCES[sentencePage]
-      .filter((x) => x.foreign !== s.foreign)
-      .sort(() => Math.random() - .5)
-      .slice(0, 3)
+    const distractors = pickDistinct(
+      SENTENCES[sentencePage].filter((x) => x.foreign !== s.foreign),
+      3, (x) => x.foreign, [s.foreign])
       .map((x) => ({ text: x.foreign, em: '', pron: x.pron }));
     options = [{ text: s.foreign, em: '', pron: s.pron }, ...distractors].sort(() => Math.random() - .5);
   } else {
     // Distractors are other sentences from the same page.
-    const distractors = SENTENCES[sentencePage]
-      .filter((x) => x.native !== s.native)
-      .sort(() => Math.random() - .5)
-      .slice(0, 3)
+    const distractors = pickDistinct(
+      SENTENCES[sentencePage].filter((x) => x.native !== s.native),
+      3, (x) => x.native, [s.native])
       .map((x) => ({ text: x.native, em: x.em }));
     options = [{ text: s.native, em: s.em }, ...distractors].sort(() => Math.random() - .5);
   }
