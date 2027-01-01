@@ -30,15 +30,34 @@ const googleProvider = new GoogleAuthProvider();
 let currentUser = null;
 let onUserReady = null;
 let userReadySettled = false;
+const userListeners = new Set();
+
+// NOTE: `currentUser` as a named export is a live binding, but callers that
+// destructure the module namespace get a snapshot (null at import time).
+// Always read the user through getCurrentUser()/isLoggedIn(), and use
+// onUserChanged() to react to sign-in/sign-out after the first settle
+// (e.g. anonymous first, Google login later).
+function getCurrentUser() { return currentUser; }
+function onUserChanged(cb) {
+  userListeners.add(cb);
+  return () => userListeners.delete(cb);
+}
+function notifyUserChanged(user) {
+  for (const cb of userListeners) {
+    try { cb(user); } catch (e) { console.error('User listener failed:', e); }
+  }
+}
 
 const userReadyPromise = new Promise(resolve => { onUserReady = resolve; });
 
 function settleUserReady(user) {
+  const changed = currentUser !== user;
   currentUser = user;
   if (!userReadySettled) {
     userReadySettled = true;
     onUserReady(user);
   }
+  if (changed) notifyUserChanged(user);
 }
 
 let lastLoginError = null;
@@ -95,7 +114,7 @@ async function initAuth() {
     if (user) {
       settleUserReady(user);
     } else {
-      currentUser = null;
+      settleUserReady(null);
       try {
         await signInAnonymously(auth);
       } catch (e) {
@@ -148,7 +167,7 @@ function isLoggedIn() {
 async function logoutGoogle() {
   try {
     await signOut(auth);
-    currentUser = null;
+    settleUserReady(null);
   } catch (e) {
     console.error('Logout failed:', e);
   }
@@ -192,7 +211,7 @@ async function loadPremiumStatus() {
 }
 
 export {
-  auth, db, currentUser, userReadyPromise,
+  auth, db, currentUser, getCurrentUser, onUserChanged, userReadyPromise,
   loginWithGoogle, getLastLoginError, isLoggedIn, logoutGoogle,
   loadCloudProgress, saveCloudProgress, loadPremiumStatus,
   trackEvent

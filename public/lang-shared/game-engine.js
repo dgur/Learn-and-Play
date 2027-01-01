@@ -1059,20 +1059,32 @@ renderStageGrid();
 (async function initFirebase() {
   try {
     const fb = await import('/lang-shared/firebase-config.js');
-    const { userReadyPromise, loginWithGoogle, getLastLoginError, isLoggedIn, logoutGoogle, loadCloudProgress, saveCloudProgress, loadPremiumStatus, trackEvent } = fb;
+    const { userReadyPromise, onUserChanged, loginWithGoogle, getLastLoginError, isLoggedIn, logoutGoogle, loadCloudProgress, saveCloudProgress, loadPremiumStatus, trackEvent } = fb;
     window._trackEvent = trackEvent;
     window._isLoggedIn = isLoggedIn;
     window._loginWithGoogle = loginWithGoogle;
     window._getLastLoginError = getLastLoginError;
     window._logoutGoogle = logoutGoogle;
 
+    // Cloud stages use the same shape as local progress:
+    // { [stage]: { fwd, rev } } (legacy entries may be plain numbers).
+    // Merge per direction, keeping the best score from either side.
+    function normalizeStage(v) {
+      if (typeof v === 'number') return { fwd: v, rev: 0 };
+      if (v && typeof v === 'object') return { fwd: v.fwd || 0, rev: v.rev || v.heb || 0 };
+      return { fwd: 0, rev: 0 };
+    }
     async function syncProgress() {
       const cloudData = await loadCloudProgress(LANG.firebaseGameId);
       if (cloudData && cloudData.stages) {
-        const local = loadProgress();
-        let merged = { ...local };
+        const merged = { ...loadProgress() };
         for (const [k, v] of Object.entries(cloudData.stages)) {
-          if (!merged[k] || v > merged[k]) merged[k] = parseInt(v);
+          const cloud = normalizeStage(v);
+          const local = normalizeStage(merged[k]);
+          merged[k] = {
+            fwd: Math.max(local.fwd, cloud.fwd),
+            rev: Math.max(local.rev, cloud.rev),
+          };
         }
         saveProgress(merged);
       }
@@ -1082,12 +1094,21 @@ renderStageGrid();
       await saveCloudProgress(LANG.firebaseGameId, { stages: data, updatedAt: new Date().toISOString() });
     };
 
-    const user = await userReadyPromise;
-    if (user) {
+    // Re-sync whenever the signed-in user changes, not only on first
+    // settle: anonymous sign-in usually settles first, and a later Google
+    // login (or logout) must refresh premium status and cloud progress.
+    let syncingForUid = null;
+    async function syncForUser(user) {
+      const uid = user ? user.uid : null;
+      if (uid === syncingForUid) return;
+      syncingForUid = uid;
+      if (!user) { isPremium = false; renderStageGrid(); return; }
       isPremium = await loadPremiumStatus();
       await syncProgress();
       renderStageGrid();
     }
+    if (onUserChanged) onUserChanged(syncForUser);
+    syncForUser(await userReadyPromise);
 
     window.handlePayment = async function(method) {
       if (window._isLoggedIn && !window._isLoggedIn()) {
