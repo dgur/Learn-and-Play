@@ -106,13 +106,21 @@ Object.defineProperty(window, 'isReverse', {
 const PROMO_KEY = LANG.storagePrefix + '_promo_stages';
 const PROGRESS_KEY = LANG.storagePrefix + '_game_progress';
 
+// Free limit stays at 50 stages = 500 words for now (Daniel's kids use
+// the app). Promo codes can only raise the limit, never lower it.
+const DEFAULT_FREE_STAGES = 50;
 function loadPromoLevel() {
-  try { return parseInt(localStorage.getItem(PROMO_KEY)) || 50; } catch { return 50; }
+  try {
+    return Math.max(DEFAULT_FREE_STAGES, parseInt(localStorage.getItem(PROMO_KEY)) || 0);
+  } catch { return DEFAULT_FREE_STAGES; }
 }
 function savePromoLevel(n) {
-  localStorage.setItem(PROMO_KEY, n.toString());
-  FREE_STAGES = n;
+  FREE_STAGES = Math.max(DEFAULT_FREE_STAGES, n);
+  try { localStorage.setItem(PROMO_KEY, FREE_STAGES.toString()); } catch {}
 }
+// Single gate for every entry point into stage content.
+function isStageFree(i) { return isPremium || i < FREE_STAGES; }
+function isPageFree(page) { return isStageFree(page * STAGES_PER_PAGE); }
 FREE_STAGES = loadPromoLevel();
 
 function migrateProgress(progress) {
@@ -532,7 +540,7 @@ function renderStageGrid() {
     const catHtml = catParts ? `<span class="stage-emoji">${catParts[1]}</span> ${catParts[2]}` : cat;
     btn.innerHTML = `<span class="stage-num">${i + 1}</span><span class="stage-cat">${catHtml}</span>` +
       (total > 0 ? `<span class="stage-score">${total}/${STAGE_SIZE * 2}</span>` : '');
-    if (i >= FREE_STAGES && !isPremium) {
+    if (!isStageFree(i)) {
       btn.classList.add('locked');
       const overlay = document.createElement('div');
       overlay.className = 'locked-overlay';
@@ -595,10 +603,14 @@ window.resetProgress = function() {
 };
 
 window.startPageMixQuiz = function() {
+  if (!isPageFree(currentPage)) { _showScreen('paywall'); return; }
   const pool = [];
   const start = currentPage * STAGES_PER_PAGE;
   const end = Math.min(start + STAGES_PER_PAGE, TOTAL_STAGES);
-  for (let i = start; i < end; i++) pool.push(...WORDS.slice(i * STAGE_SIZE, i * STAGE_SIZE + STAGE_SIZE));
+  for (let i = start; i < end; i++) {
+    if (!isStageFree(i)) continue;
+    pool.push(...WORDS.slice(i * STAGE_SIZE, i * STAGE_SIZE + STAGE_SIZE));
+  }
   if (pool.length < 10) return;
   isMixMode = true; isReverse = Math.random() > 0.5;
   stageWords = pool.sort(() => Math.random() - .5).slice(0, 10);
@@ -609,6 +621,7 @@ window.startPageMixQuiz = function() {
 
 // --- Learn ---
 function startLearn(stage) {
+  if (!isStageFree(stage)) { _showScreen('paywall'); return; }
   currentStage = stage; isMixMode = false;
   stageWords = WORDS.slice(stage * STAGE_SIZE, stage * STAGE_SIZE + STAGE_SIZE);
   document.getElementById('stageMenuTitle').textContent = UI.stageLabel.replace('{n}', stage + 1);
@@ -886,6 +899,7 @@ window.showDictionary = function() {
 window.startSentenceQuiz = function(reverse) {
   const page = typeof currentPage !== 'undefined' ? currentPage : 0;
   if (!SENTENCES[page]) return;
+  if (!isPageFree(page)) { _showScreen('paywall'); return; }
   sentenceReverse = !!reverse;
   sentencePage = page;
   sentenceQuizData = [...SENTENCES[page]].sort(() => Math.random() - .5).slice(0, 10);
