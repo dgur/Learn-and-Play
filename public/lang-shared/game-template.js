@@ -1,4 +1,4 @@
-import { getUI, languagePickerHTML } from '../i18n/i18n.js';
+import { getUI } from '../i18n/i18n.js';
 import { UI_HE } from '../i18n/ui-he.js';
 
 // Interface strings now live in public/i18n/ui-<code>.js, one file per UI
@@ -18,8 +18,6 @@ export function buildGameHTML(lang, uiLang) {
 <!-- HOME SCREEN -->
 <div id="home" class="screen active">
   <a href="/" class="home-link">${ui.moreGames}</a>
-  <div class="lang-picker-label">${ui.iSpeak}</div>
-  ${languagePickerHTML(uiLang)}
   <h1>${lang.homeTitle}</h1>
   <h2>${lang.homeSubtitle}</h2>
   <div class="home-stats">

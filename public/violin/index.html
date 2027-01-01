@@ -356,7 +356,6 @@ body{
   <a href="/" class="home-link" data-ui="moreGames">🏠 ← More games</a>
   <div class="menu-icon">🎻</div>
   <div class="menu-title" data-t="title">Learn Violin</div>
-  <div id="langPicker"></div>
   <div class="menu-subtitle" data-t="subtitle">Finger positions</div>
 
   <div class="section-label" data-t="learnSection">📖 למד</div>
@@ -555,7 +554,7 @@ body{
 </div>
 
 <script type="module">
-import { getUI, getUiLanguage, applyUiDirection, languagePickerHTML } from '/i18n/i18n.js';
+import { getUI, getUiLanguage, applyUiDirection } from '/i18n/i18n.js';
 import { VIOLIN_STRINGS, getGameStrings, getNoteNames } from '/i18n/games-i18n.js';
 const uiLang = getUiLanguage();
 const ui = getUI(uiLang);
@@ -571,8 +570,6 @@ document.querySelectorAll('[data-learn-string]').forEach(el => {
 document.querySelectorAll('[data-seq-string]').forEach(el => {
   el.textContent = T.sequenceLabel(T.stringNames[el.dataset.seqString]);
 });
-document.getElementById('langPicker').innerHTML =
-  '<div class="lang-picker-label">' + ui.iSpeak + '</div>' + languagePickerHTML(uiLang);
 const songName = (s) => uiLang === 'he' ? s.nameHe : (T.songNamesEn[s.id] || s.nameHe);
 
 // Localized note/string names; old variable names kept for the game code.

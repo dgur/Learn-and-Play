@@ -169,7 +169,6 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
   <a href="/" class="home-link" data-ui="moreGames">🏠 ← More games</a>
   <h1 id="mathTitle">🔢 Learn Math!</h1>
   <h2 id="mathSubtitle">Math practice</h2>
-  <div id="langPicker"></div>
   <div class="total-score" id="totalScore">⭐ 0 / 200</div>
   <div class="page-nav">
     <button class="page-arrow" id="prevPage" onclick="changePage(-1)">◀</button>
@@ -213,7 +212,7 @@ h2{font-size:1.1rem;color:var(--muted);margin-bottom:12px;text-align:center}
 </div>
 
 <script type="module">
-import { getUI, getUiLanguage, applyUiDirection, languagePickerHTML } from '/i18n/i18n.js';
+import { getUI, getUiLanguage, applyUiDirection } from '/i18n/i18n.js';
 import { MATH_STRINGS, getGameStrings } from '/i18n/games-i18n.js';
 const uiLang = getUiLanguage();
 const ui = getUI(uiLang);
@@ -223,8 +222,6 @@ document.title = T.title + ' - Learn & Play';
 document.querySelectorAll('[data-ui]').forEach(el => { el.textContent = ui[el.dataset.ui]; });
 document.getElementById('mathTitle').textContent = T.title;
 document.getElementById('mathSubtitle').textContent = T.subtitle;
-document.getElementById('langPicker').innerHTML =
-  '<div class="lang-picker-label">' + ui.iSpeak + '</div>' + languagePickerHTML(uiLang);
 
 function rand(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;

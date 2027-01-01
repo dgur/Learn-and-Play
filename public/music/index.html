@@ -401,7 +401,6 @@ body{
   <a href="/" class="home-link" data-ui="moreGames">🏠 ← More games</a>
   <div class="menu-icon">🎵</div>
   <div class="menu-title" data-t="title">Learn Notes!</div>
-  <div id="langPicker"></div>
 
   <div style="font-size:.88rem;font-weight:800;color:var(--muted)" data-t="learnNotes">למד את התווים</div>
   <div class="clef-buttons">
@@ -567,7 +566,7 @@ body{
 </div>
 
 <script type="module">
-import { getUI, getUiLanguage, applyUiDirection, languagePickerHTML } from '/i18n/i18n.js';
+import { getUI, getUiLanguage, applyUiDirection } from '/i18n/i18n.js';
 import { MUSIC_STRINGS, getGameStrings, getNoteNames } from '/i18n/games-i18n.js';
 const uiLang = getUiLanguage();
 const ui = getUI(uiLang);
@@ -576,8 +575,6 @@ applyUiDirection(uiLang);
 document.title = T.title + ' - Learn & Play';
 document.querySelectorAll('[data-ui]').forEach(el => { el.textContent = ui[el.dataset.ui]; });
 document.querySelectorAll('[data-t]').forEach(el => { el.textContent = T[el.dataset.t]; });
-document.getElementById('langPicker').innerHTML =
-  '<div class="lang-picker-label">' + ui.iSpeak + '</div>' + languagePickerHTML(uiLang);
 const songName = (s) => uiLang === 'he' ? s.nameHe : s.name;
 const songNameAlt = (s) => uiLang === 'he' ? s.name : s.nameHe;
 
