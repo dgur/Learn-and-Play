@@ -5,6 +5,7 @@ import { getGameUI, buildGameHTML } from '../public/lang-shared/game-template.js
 import { UI_HE } from '../public/i18n/ui-he.js';
 import { UI_EN } from '../public/i18n/ui-en.js';
 import { UI_FR } from '../public/i18n/ui-fr.js';
+import { UI_RU } from '../public/i18n/ui-ru.js';
 import { getUI, languagePickerHTML, UI_LANGUAGES } from '../public/i18n/i18n.js';
 import { CONCEPTS } from '../public/data/concepts.js';
 import { CATEGORIES } from '../public/data/categories.js';
@@ -77,6 +78,14 @@ check(getUI('en').sentenceBtn.includes('Sentence'), 'English UI strings load');
 check(getUI('fr').sentenceBtn === UI_FR.sentenceBtn, 'French UI strings load');
 check(JSON.stringify(Object.keys(UI_FR).sort()) === JSON.stringify(enKeys),
   'French UI keys match English');
+check(getUI('ru').sentenceBtn === UI_RU.sentenceBtn, 'Russian UI strings load');
+check(JSON.stringify(Object.keys(UI_RU).sort()) === JSON.stringify(enKeys),
+  `Russian UI keys match English: missing ${enKeys.filter((k) => !(k in UI_RU))}, ` +
+  `extra ${Object.keys(UI_RU).filter((k) => !enKeys.includes(k))}`);
+check(enKeys.every((k) => {
+  const v = UI_RU[k];
+  return Array.isArray(v) ? v.length > 0 && v.every(Boolean) : !!v;
+}), 'every Russian UI string is non-empty (no silent English fallback)');
 check(getUI('de').sentenceBtn === UI_EN.sentenceBtn,
   'unknown UI language falls back to English');
 for (const l of UI_LANGUAGES) {
@@ -88,6 +97,10 @@ check(buildGameHTML(buildLang('en', 'he'), 'he').includes(UI_HE.reverseSentenceB
   'Hebrew UI inside the Hebrew game');
 check(buildGameHTML(buildLang('he', 'en'), 'en').includes(UI_EN.reverseSentenceBtn),
   'English UI inside the English game');
+check(buildGameHTML(buildLang('ru', 'en'), 'ru').includes(UI_RU.reverseSentenceBtn),
+  'Russian UI inside a game for Russian speakers');
+check(buildGameHTML(buildLang('ru', 'en'), 'ru').includes(UI_RU.pronHelpExplain),
+  'Russian pronunciation-help explanation on the landing screen');
 check(!buildGameHTML(buildLang('he', 'en'), 'he').includes('lang-picker'),
   'flag picker is not rendered in game screens (main screen only)');
 check(buildGameHTML(buildLang('he', 'en'), 'he').includes('pronToggle'),
@@ -140,12 +153,15 @@ for (const [from, to] of [['en', 'ru'], ['ru', 'en'], ['ru', 'he'], ['he', 'fr']
   check(built.alphabet.length >= 22, `new pair ${from}->${to} has an alphabet`);
 }
 
-// --- Standalone games: Hebrew/English string parity ---
+// --- Standalone games: Hebrew/English/Russian string parity ---
 for (const [name, table] of Object.entries({ math: MATH_STRINGS, music: MUSIC_STRINGS, violin: VIOLIN_STRINGS })) {
   check(JSON.stringify(Object.keys(table.he).sort()) === JSON.stringify(Object.keys(table.en).sort()),
     `${name}: Hebrew/English string keys match`);
+  check(JSON.stringify(Object.keys(table.ru).sort()) === JSON.stringify(Object.keys(table.en).sort()),
+    `${name}: Russian string keys match English`);
 }
-check(NOTE_NAMES.he.C === 'דו' && NOTE_NAMES.en.C === 'C', 'note names differ by language');
+check(NOTE_NAMES.he.C === 'דו' && NOTE_NAMES.en.C === 'C' && NOTE_NAMES.ru.C === 'до',
+  'note names differ by language');
 
 // --- Pronunciation help: every pair gets a respelling in the native script ---
 check(PRON.length === CONCEPTS.length, 'pronunciation entries align with concepts');
